@@ -1,0 +1,8295 @@
+{
+  "533": {
+    "cca3": "ABW",
+    "ccn3": "533",
+    "name_en": "Aruba",
+    "name_sk": "Aruba",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [],
+    "currencies": {
+      "AWG": {
+        "name": "Aruban florin",
+        "symbol": "ƒ"
+      }
+    },
+    "landlocked": false,
+    "population": 107566,
+    "area": 180,
+    "capital": [
+      "Oranjestad"
+    ],
+    "languages": {
+      "nld": "Dutch",
+      "pap": "Papiamento"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "004": {
+    "cca3": "AFG",
+    "ccn3": "004",
+    "name_en": "Afghanistan",
+    "name_sk": "Afganistan",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "borders": [
+      "IRN",
+      "PAK",
+      "TKM",
+      "UZB",
+      "TJK",
+      "CHN"
+    ],
+    "currencies": {
+      "AFN": {
+        "name": "Afghan afghani",
+        "symbol": "؋"
+      }
+    },
+    "landlocked": true,
+    "population": 43844000,
+    "area": 652230,
+    "capital": [
+      "Kabul"
+    ],
+    "languages": {
+      "prs": "Dari",
+      "pus": "Pashto",
+      "tuk": "Turkmen"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "024": {
+    "cca3": "AGO",
+    "ccn3": "024",
+    "name_en": "Angola",
+    "name_sk": "Angola",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "borders": [
+      "COG",
+      "COD",
+      "ZMB",
+      "NAM"
+    ],
+    "currencies": {
+      "AOA": {
+        "name": "Angolan kwanza",
+        "symbol": "Kz"
+      }
+    },
+    "landlocked": false,
+    "population": 36170961,
+    "area": 1246700,
+    "capital": [
+      "Luanda"
+    ],
+    "languages": {
+      "por": "Portuguese"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "660": {
+    "cca3": "AIA",
+    "ccn3": "660",
+    "name_en": "Anguilla",
+    "name_sk": "Anguilla",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [],
+    "currencies": {
+      "XCD": {
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 16010,
+    "area": 91,
+    "capital": [
+      "The Valley"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "248": {
+    "cca3": "ALA",
+    "ccn3": "248",
+    "name_en": "Åland Islands",
+    "name_sk": "Alandy",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "borders": [],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 30654,
+    "area": 1580,
+    "capital": [
+      "Mariehamn"
+    ],
+    "languages": {
+      "swe": "Swedish"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "008": {
+    "cca3": "ALB",
+    "ccn3": "008",
+    "name_en": "Albania",
+    "name_sk": "Albánsko",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "borders": [
+      "MNE",
+      "GRC",
+      "MKD",
+      "UNK"
+    ],
+    "currencies": {
+      "ALL": {
+        "name": "Albanian lek",
+        "symbol": "L"
+      }
+    },
+    "landlocked": false,
+    "population": 2363314,
+    "area": 28748,
+    "capital": [
+      "Tirana"
+    ],
+    "languages": {
+      "sqi": "Albanian"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "020": {
+    "cca3": "AND",
+    "ccn3": "020",
+    "name_en": "Andorra",
+    "name_sk": "Andorra",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "borders": [
+      "FRA",
+      "ESP"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": true,
+    "population": 88406,
+    "area": 468,
+    "capital": [
+      "Andorra la Vella"
+    ],
+    "languages": {
+      "cat": "Catalan"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "784": {
+    "cca3": "ARE",
+    "ccn3": "784",
+    "name_en": "United Arab Emirates",
+    "name_sk": "Arabské emiráty",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "borders": [
+      "OMN",
+      "SAU"
+    ],
+    "currencies": {
+      "AED": {
+        "name": "United Arab Emirates dirham",
+        "symbol": "د.إ"
+      }
+    },
+    "landlocked": false,
+    "population": 11294243,
+    "area": 83600,
+    "capital": [
+      "Abu Dhabi"
+    ],
+    "languages": {
+      "ara": "Arabic"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "032": {
+    "cca3": "ARG",
+    "ccn3": "032",
+    "name_en": "Argentina",
+    "name_sk": "Argentína",
+    "region": "Americas",
+    "subregion": "South America",
+    "borders": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "PRY",
+      "URY"
+    ],
+    "currencies": {
+      "ARS": {
+        "name": "Argentine peso",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 46735004,
+    "area": 2780400,
+    "capital": [
+      "Buenos Aires"
+    ],
+    "languages": {
+      "grn": "Guaraní",
+      "spa": "Spanish"
+    },
+    "continents": [
+      "South America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "051": {
+    "cca3": "ARM",
+    "ccn3": "051",
+    "name_en": "Armenia",
+    "name_sk": "Arménsko",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "borders": [
+      "AZE",
+      "GEO",
+      "IRN",
+      "TUR"
+    ],
+    "currencies": {
+      "AMD": {
+        "name": "Armenian dram",
+        "symbol": "֏"
+      }
+    },
+    "landlocked": true,
+    "population": 3076200,
+    "area": 29743,
+    "capital": [
+      "Yerevan"
+    ],
+    "languages": {
+      "hye": "Armenian"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "016": {
+    "cca3": "ASM",
+    "ccn3": "016",
+    "name_en": "American Samoa",
+    "name_sk": "Americká Samoa",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "borders": [],
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 49710,
+    "area": 199,
+    "capital": [
+      "Pago Pago"
+    ],
+    "languages": {
+      "eng": "English",
+      "smo": "Samoan"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "010": {
+    "cca3": "ATA",
+    "ccn3": "010",
+    "name_en": "Antarctica",
+    "name_sk": "Antarktída",
+    "region": "Antarctic",
+    "subregion": "",
+    "borders": [],
+    "currencies": {},
+    "landlocked": false,
+    "population": 1300,
+    "area": 14000000,
+    "capital": [],
+    "languages": {},
+    "continents": [
+      "Antarctica"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "260": {
+    "cca3": "ATF",
+    "ccn3": "260",
+    "name_en": "French Southern and Antarctic Lands",
+    "name_sk": "Francúzske juŽné a antarktické územia",
+    "region": "Antarctic",
+    "subregion": "",
+    "borders": [],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 400,
+    "area": 7747,
+    "capital": [
+      "Port-aux-Français"
+    ],
+    "languages": {
+      "fra": "French"
+    },
+    "continents": [
+      "Antarctica"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "028": {
+    "cca3": "ATG",
+    "ccn3": "028",
+    "name_en": "Antigua and Barbuda",
+    "name_sk": "Antigua a Barbuda",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [],
+    "currencies": {
+      "XCD": {
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 103603,
+    "area": 442,
+    "capital": [
+      "Saint John's"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "036": {
+    "cca3": "AUS",
+    "ccn3": "036",
+    "name_en": "Australia",
+    "name_sk": "Austrália",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "borders": [],
+    "currencies": {
+      "AUD": {
+        "name": "Australian dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 27536874,
+    "area": 7692024,
+    "capital": [
+      "Canberra"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "040": {
+    "cca3": "AUT",
+    "ccn3": "040",
+    "name_en": "Austria",
+    "name_sk": "Rakúsko",
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "borders": [
+      "CZE",
+      "DEU",
+      "HUN",
+      "ITA",
+      "LIE",
+      "SVK",
+      "SVN",
+      "CHE"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": true,
+    "population": 9200931,
+    "area": 83871,
+    "capital": [
+      "Vienna"
+    ],
+    "languages": {
+      "deu": "German"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "031": {
+    "cca3": "AZE",
+    "ccn3": "031",
+    "name_en": "Azerbaijan",
+    "name_sk": "AzerbajǇan",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "borders": [
+      "ARM",
+      "GEO",
+      "IRN",
+      "RUS",
+      "TUR"
+    ],
+    "currencies": {
+      "AZN": {
+        "name": "Azerbaijani manat",
+        "symbol": "₼"
+      }
+    },
+    "landlocked": true,
+    "population": 10241722,
+    "area": 86600,
+    "capital": [
+      "Baku"
+    ],
+    "languages": {
+      "aze": "Azerbaijani"
+    },
+    "continents": [
+      "Europe",
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "108": {
+    "cca3": "BDI",
+    "ccn3": "108",
+    "name_en": "Burundi",
+    "name_sk": "Burundi",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "borders": [
+      "COD",
+      "RWA",
+      "TZA"
+    ],
+    "currencies": {
+      "BIF": {
+        "name": "Burundian franc",
+        "symbol": "Fr"
+      }
+    },
+    "landlocked": true,
+    "population": 12332788,
+    "area": 27834,
+    "capital": [
+      "Gitega"
+    ],
+    "languages": {
+      "fra": "French",
+      "run": "Kirundi"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "056": {
+    "cca3": "BEL",
+    "ccn3": "056",
+    "name_en": "Belgium",
+    "name_sk": "Belgicko",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "borders": [
+      "FRA",
+      "DEU",
+      "LUX",
+      "NLD"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 11825551,
+    "area": 30528,
+    "capital": [
+      "Brussels"
+    ],
+    "languages": {
+      "deu": "German",
+      "fra": "French",
+      "nld": "Dutch"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "204": {
+    "cca3": "BEN",
+    "ccn3": "204",
+    "name_en": "Benin",
+    "name_sk": "Benin",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "borders": [
+      "BFA",
+      "NER",
+      "NGA",
+      "TGO"
+    ],
+    "currencies": {
+      "XOF": {
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "landlocked": false,
+    "population": 13224860,
+    "area": 112622,
+    "capital": [
+      "Porto-Novo"
+    ],
+    "languages": {
+      "fra": "French"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "854": {
+    "cca3": "BFA",
+    "ccn3": "854",
+    "name_en": "Burkina Faso",
+    "name_sk": "Burkina Faso",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "borders": [
+      "BEN",
+      "CIV",
+      "GHA",
+      "MLI",
+      "NER",
+      "TGO"
+    ],
+    "currencies": {
+      "XOF": {
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "landlocked": true,
+    "population": 24070553,
+    "area": 272967,
+    "capital": [
+      "Ouagadougou"
+    ],
+    "languages": {
+      "fra": "French"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "050": {
+    "cca3": "BGD",
+    "ccn3": "050",
+    "name_en": "Bangladesh",
+    "name_sk": "Bangladéš",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "borders": [
+      "MMR",
+      "IND"
+    ],
+    "currencies": {
+      "BDT": {
+        "name": "Bangladeshi taka",
+        "symbol": "৳"
+      }
+    },
+    "landlocked": false,
+    "population": 169828911,
+    "area": 147570,
+    "capital": [
+      "Dhaka"
+    ],
+    "languages": {
+      "ben": "Bengali"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "100": {
+    "cca3": "BGR",
+    "ccn3": "100",
+    "name_en": "Bulgaria",
+    "name_sk": "Bulharsko",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "borders": [
+      "GRC",
+      "MKD",
+      "ROU",
+      "SRB",
+      "TUR"
+    ],
+    "currencies": {
+      "BGN": {
+        "name": "Bulgarian lev",
+        "symbol": "лв"
+      }
+    },
+    "landlocked": false,
+    "population": 6437360,
+    "area": 110879,
+    "capital": [
+      "Sofia"
+    ],
+    "languages": {
+      "bul": "Bulgarian"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "048": {
+    "cca3": "BHR",
+    "ccn3": "048",
+    "name_en": "Bahrain",
+    "name_sk": "Bahrajn",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "borders": [],
+    "currencies": {
+      "BHD": {
+        "name": "Bahraini dinar",
+        "symbol": ".د.ب"
+      }
+    },
+    "landlocked": false,
+    "population": 1594654,
+    "area": 765,
+    "capital": [
+      "Manama"
+    ],
+    "languages": {
+      "ara": "Arabic"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "044": {
+    "cca3": "BHS",
+    "ccn3": "044",
+    "name_en": "Bahamas",
+    "name_sk": "Bahamy",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [],
+    "currencies": {
+      "BSD": {
+        "name": "Bahamian dollar",
+        "symbol": "$"
+      },
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 398165,
+    "area": 13943,
+    "capital": [
+      "Nassau"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "070": {
+    "cca3": "BIH",
+    "ccn3": "070",
+    "name_en": "Bosnia and Herzegovina",
+    "name_sk": "Bosna a Hercegovina",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "borders": [
+      "HRV",
+      "MNE",
+      "SRB"
+    ],
+    "currencies": {
+      "BAM": {
+        "name": "Bosnia and Herzegovina convertible mark",
+        "symbol": "KM"
+      }
+    },
+    "landlocked": false,
+    "population": 3422000,
+    "area": 51209,
+    "capital": [
+      "Sarajevo"
+    ],
+    "languages": {
+      "bos": "Bosnian",
+      "hrv": "Croatian",
+      "srp": "Serbian"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "652": {
+    "cca3": "BLM",
+    "ccn3": "652",
+    "name_en": "Saint Barthélemy",
+    "name_sk": "Svätý Bartolomej",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 10562,
+    "area": 21,
+    "capital": [
+      "Gustavia"
+    ],
+    "languages": {
+      "fra": "French"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "654": {
+    "cca3": "SHN",
+    "ccn3": "654",
+    "name_en": "Saint Helena, Ascension and Tristan da Cunha",
+    "name_sk": "Svätá Helena (zámorské územie)",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "borders": [],
+    "currencies": {
+      "GBP": {
+        "name": "Pound sterling",
+        "symbol": "£"
+      },
+      "SHP": {
+        "name": "Saint Helena pound",
+        "symbol": "£"
+      }
+    },
+    "landlocked": false,
+    "population": 5651,
+    "area": 394,
+    "capital": [
+      "Jamestown"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "112": {
+    "cca3": "BLR",
+    "ccn3": "112",
+    "name_en": "Belarus",
+    "name_sk": "Bielorusko",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "borders": [
+      "LVA",
+      "LTU",
+      "POL",
+      "RUS",
+      "UKR"
+    ],
+    "currencies": {
+      "BYN": {
+        "name": "Belarusian ruble",
+        "symbol": "Br"
+      }
+    },
+    "landlocked": true,
+    "population": 9109280,
+    "area": 207600,
+    "capital": [
+      "Minsk"
+    ],
+    "languages": {
+      "bel": "Belarusian",
+      "rus": "Russian"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "084": {
+    "cca3": "BLZ",
+    "ccn3": "084",
+    "name_en": "Belize",
+    "name_sk": "Belize",
+    "region": "Americas",
+    "subregion": "Central America",
+    "borders": [
+      "GTM",
+      "MEX"
+    ],
+    "currencies": {
+      "BZD": {
+        "name": "Belize dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 417634,
+    "area": 22966,
+    "capital": [
+      "Belmopan"
+    ],
+    "languages": {
+      "bjz": "Belizean Creole",
+      "eng": "English",
+      "spa": "Spanish"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "060": {
+    "cca3": "BMU",
+    "ccn3": "060",
+    "name_en": "Bermuda",
+    "name_sk": "Bermudy",
+    "region": "Americas",
+    "subregion": "North America",
+    "borders": [],
+    "currencies": {
+      "BMD": {
+        "name": "Bermudian dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 64055,
+    "area": 54,
+    "capital": [
+      "Hamilton"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "068": {
+    "cca3": "BOL",
+    "ccn3": "068",
+    "name_en": "Bolivia",
+    "name_sk": "Bolívia",
+    "region": "Americas",
+    "subregion": "South America",
+    "borders": [
+      "ARG",
+      "BRA",
+      "CHL",
+      "PRY",
+      "PER"
+    ],
+    "currencies": {
+      "BOB": {
+        "name": "Bolivian boliviano",
+        "symbol": "Bs."
+      }
+    },
+    "landlocked": true,
+    "population": 11365333,
+    "area": 1098581,
+    "capital": [
+      "Sucre"
+    ],
+    "languages": {
+      "aym": "Aymara",
+      "grn": "Guaraní",
+      "que": "Quechua",
+      "spa": "Spanish"
+    },
+    "continents": [
+      "South America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "535": {
+    "cca3": "BES",
+    "ccn3": "535",
+    "name_en": "Caribbean Netherlands",
+    "name_sk": "Bonaire, Sint Eustatius a Saba",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [],
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 31980,
+    "area": 328,
+    "capital": [
+      "Kralendijk"
+    ],
+    "languages": {
+      "eng": "English",
+      "nld": "Dutch",
+      "pap": "Papiamento"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "076": {
+    "cca3": "BRA",
+    "ccn3": "076",
+    "name_en": "Brazil",
+    "name_sk": "Brazília",
+    "region": "Americas",
+    "subregion": "South America",
+    "borders": [
+      "ARG",
+      "BOL",
+      "COL",
+      "GUF",
+      "GUY",
+      "PRY",
+      "PER",
+      "SUR",
+      "URY",
+      "VEN"
+    ],
+    "currencies": {
+      "BRL": {
+        "name": "Brazilian real",
+        "symbol": "R$"
+      }
+    },
+    "landlocked": false,
+    "population": 213421037,
+    "area": 8515767,
+    "capital": [
+      "Brasília"
+    ],
+    "languages": {
+      "por": "Portuguese"
+    },
+    "continents": [
+      "South America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "052": {
+    "cca3": "BRB",
+    "ccn3": "052",
+    "name_en": "Barbados",
+    "name_sk": "Barbados",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [],
+    "currencies": {
+      "BBD": {
+        "name": "Barbadian dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 267800,
+    "area": 430,
+    "capital": [
+      "Bridgetown"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "096": {
+    "cca3": "BRN",
+    "ccn3": "096",
+    "name_en": "Brunei",
+    "name_sk": "Brunej",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "borders": [
+      "MYS"
+    ],
+    "currencies": {
+      "BND": {
+        "name": "Brunei dollar",
+        "symbol": "$"
+      },
+      "SGD": {
+        "name": "Singapore dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 455500,
+    "area": 5765,
+    "capital": [
+      "Bandar Seri Begawan"
+    ],
+    "languages": {
+      "msa": "Malay"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "064": {
+    "cca3": "BTN",
+    "ccn3": "064",
+    "name_en": "Bhutan",
+    "name_sk": "Bhután",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "borders": [
+      "CHN",
+      "IND"
+    ],
+    "currencies": {
+      "BTN": {
+        "name": "Bhutanese ngultrum",
+        "symbol": "Nu."
+      },
+      "INR": {
+        "name": "Indian rupee",
+        "symbol": "₹"
+      }
+    },
+    "landlocked": true,
+    "population": 784043,
+    "area": 38394,
+    "capital": [
+      "Thimphu"
+    ],
+    "languages": {
+      "dzo": "Dzongkha"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "074": {
+    "cca3": "BVT",
+    "ccn3": "074",
+    "name_en": "Bouvet Island",
+    "name_sk": "Bouvetov ostrov",
+    "region": "Antarctic",
+    "subregion": "",
+    "borders": [],
+    "currencies": {},
+    "landlocked": false,
+    "population": 0,
+    "area": 49,
+    "capital": [],
+    "languages": {
+      "nor": "Norwegian"
+    },
+    "continents": [
+      "Antarctica"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "072": {
+    "cca3": "BWA",
+    "ccn3": "072",
+    "name_en": "Botswana",
+    "name_sk": "Botswana",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "borders": [
+      "NAM",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+    ],
+    "currencies": {
+      "BWP": {
+        "name": "Botswana pula",
+        "symbol": "P"
+      }
+    },
+    "landlocked": true,
+    "population": 2359609,
+    "area": 582000,
+    "capital": [
+      "Gaborone"
+    ],
+    "languages": {
+      "eng": "English",
+      "tsn": "Tswana"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "140": {
+    "cca3": "CAF",
+    "ccn3": "140",
+    "name_en": "Central African Republic",
+    "name_sk": "Stredoafrická republika",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "borders": [
+      "CMR",
+      "TCD",
+      "COD",
+      "COG",
+      "SSD",
+      "SDN"
+    ],
+    "currencies": {
+      "XAF": {
+        "name": "Central African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "landlocked": true,
+    "population": 6470307,
+    "area": 622984,
+    "capital": [
+      "Bangui"
+    ],
+    "languages": {
+      "fra": "French",
+      "sag": "Sango"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "124": {
+    "cca3": "CAN",
+    "ccn3": "124",
+    "name_en": "Canada",
+    "name_sk": "Kanada",
+    "region": "Americas",
+    "subregion": "North America",
+    "borders": [
+      "USA"
+    ],
+    "currencies": {
+      "CAD": {
+        "name": "Canadian dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 41651653,
+    "area": 9984670,
+    "capital": [
+      "Ottawa"
+    ],
+    "languages": {
+      "eng": "English",
+      "fra": "French"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "166": {
+    "cca3": "CCK",
+    "ccn3": "166",
+    "name_en": "Cocos (Keeling) Islands",
+    "name_sk": "Kokosové ostrovy",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "borders": [],
+    "currencies": {
+      "AUD": {
+        "name": "Australian dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 593,
+    "area": 14,
+    "capital": [
+      "West Island"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "756": {
+    "cca3": "CHE",
+    "ccn3": "756",
+    "name_en": "Switzerland",
+    "name_sk": "Švajčiarsko",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "borders": [
+      "AUT",
+      "FRA",
+      "ITA",
+      "LIE",
+      "DEU"
+    ],
+    "currencies": {
+      "CHF": {
+        "name": "Swiss franc",
+        "symbol": "Fr."
+      }
+    },
+    "landlocked": true,
+    "population": 9082848,
+    "area": 41284,
+    "capital": [
+      "Bern"
+    ],
+    "languages": {
+      "fra": "French",
+      "gsw": "Swiss German",
+      "ita": "Italian",
+      "roh": "Romansh"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "152": {
+    "cca3": "CHL",
+    "ccn3": "152",
+    "name_en": "Chile",
+    "name_sk": "Čile",
+    "region": "Americas",
+    "subregion": "South America",
+    "borders": [
+      "ARG",
+      "BOL",
+      "PER"
+    ],
+    "currencies": {
+      "CLP": {
+        "name": "Chilean peso",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 20206953,
+    "area": 756102,
+    "capital": [
+      "Santiago"
+    ],
+    "languages": {
+      "spa": "Spanish"
+    },
+    "continents": [
+      "South America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "156": {
+    "cca3": "CHN",
+    "ccn3": "156",
+    "name_en": "China",
+    "name_sk": "Čína",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "borders": [
+      "AFG",
+      "BTN",
+      "MMR",
+      "HKG",
+      "IND",
+      "KAZ",
+      "NPL",
+      "PRK",
+      "KGZ",
+      "LAO",
+      "MAC",
+      "MNG",
+      "PAK",
+      "RUS",
+      "TJK",
+      "VNM"
+    ],
+    "currencies": {
+      "CNY": {
+        "name": "Chinese yuan",
+        "symbol": "¥"
+      }
+    },
+    "landlocked": false,
+    "population": 1408280000,
+    "area": 9706961,
+    "capital": [
+      "Beijing"
+    ],
+    "languages": {
+      "zho": "Chinese"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "384": {
+    "cca3": "CIV",
+    "ccn3": "384",
+    "name_en": "Ivory Coast",
+    "name_sk": "Pobrežie Slonoviny",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "borders": [
+      "BFA",
+      "GHA",
+      "GIN",
+      "LBR",
+      "MLI"
+    ],
+    "currencies": {
+      "XOF": {
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "landlocked": false,
+    "population": 31719275,
+    "area": 322463,
+    "capital": [
+      "Yamoussoukro"
+    ],
+    "languages": {
+      "fra": "French"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "120": {
+    "cca3": "CMR",
+    "ccn3": "120",
+    "name_en": "Cameroon",
+    "name_sk": "Kamerun",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "borders": [
+      "CAF",
+      "TCD",
+      "COG",
+      "GNQ",
+      "GAB",
+      "NGA"
+    ],
+    "currencies": {
+      "XAF": {
+        "name": "Central African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "landlocked": false,
+    "population": 29442327,
+    "area": 475442,
+    "capital": [
+      "Yaoundé"
+    ],
+    "languages": {
+      "eng": "English",
+      "fra": "French"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "180": {
+    "cca3": "COD",
+    "ccn3": "180",
+    "name_en": "DR Congo",
+    "name_sk": "Kongo",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "borders": [
+      "AGO",
+      "BDI",
+      "CAF",
+      "COG",
+      "RWA",
+      "SSD",
+      "TZA",
+      "UGA",
+      "ZMB"
+    ],
+    "currencies": {
+      "CDF": {
+        "name": "Congolese franc",
+        "symbol": "FC"
+      }
+    },
+    "landlocked": false,
+    "population": 112832000,
+    "area": 2344858,
+    "capital": [
+      "Kinshasa"
+    ],
+    "languages": {
+      "fra": "French",
+      "kon": "Kikongo",
+      "lin": "Lingala",
+      "lua": "Tshiluba",
+      "swa": "Swahili"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "178": {
+    "cca3": "COG",
+    "ccn3": "178",
+    "name_en": "Republic of the Congo",
+    "name_sk": "Kongo",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "borders": [
+      "AGO",
+      "CMR",
+      "CAF",
+      "COD",
+      "GAB"
+    ],
+    "currencies": {
+      "XAF": {
+        "name": "Central African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "landlocked": false,
+    "population": 6142180,
+    "area": 342000,
+    "capital": [
+      "Brazzaville"
+    ],
+    "languages": {
+      "fra": "French",
+      "kon": "Kikongo",
+      "lin": "Lingala"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "184": {
+    "cca3": "COK",
+    "ccn3": "184",
+    "name_en": "Cook Islands",
+    "name_sk": "Cookove ostrovy",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "borders": [],
+    "currencies": {
+      "CKD": {
+        "name": "Cook Islands dollar",
+        "symbol": "$"
+      },
+      "NZD": {
+        "name": "New Zealand dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 15040,
+    "area": 236,
+    "capital": [
+      "Avarua"
+    ],
+    "languages": {
+      "eng": "English",
+      "rar": "Cook Islands Māori"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "170": {
+    "cca3": "COL",
+    "ccn3": "170",
+    "name_en": "Colombia",
+    "name_sk": "Kolumbia",
+    "region": "Americas",
+    "subregion": "South America",
+    "borders": [
+      "BRA",
+      "ECU",
+      "PAN",
+      "PER",
+      "VEN"
+    ],
+    "currencies": {
+      "COP": {
+        "name": "Colombian peso",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 53057212,
+    "area": 1141748,
+    "capital": [
+      "Bogotá"
+    ],
+    "languages": {
+      "spa": "Spanish"
+    },
+    "continents": [
+      "South America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "174": {
+    "cca3": "COM",
+    "ccn3": "174",
+    "name_en": "Comoros",
+    "name_sk": "Komory",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "borders": [],
+    "currencies": {
+      "KMF": {
+        "name": "Comorian franc",
+        "symbol": "Fr"
+      }
+    },
+    "landlocked": false,
+    "population": 919901,
+    "area": 1862,
+    "capital": [
+      "Moroni"
+    ],
+    "languages": {
+      "ara": "Arabic",
+      "fra": "French",
+      "zdj": "Comorian"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "132": {
+    "cca3": "CPV",
+    "ccn3": "132",
+    "name_en": "Cape Verde",
+    "name_sk": "Kapverdy",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "borders": [],
+    "currencies": {
+      "CVE": {
+        "name": "Cape Verdean escudo",
+        "symbol": "Esc"
+      }
+    },
+    "landlocked": false,
+    "population": 491233,
+    "area": 4033,
+    "capital": [
+      "Praia"
+    ],
+    "languages": {
+      "por": "Portuguese"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "188": {
+    "cca3": "CRI",
+    "ccn3": "188",
+    "name_en": "Costa Rica",
+    "name_sk": "Kostarika",
+    "region": "Americas",
+    "subregion": "Central America",
+    "borders": [
+      "NIC",
+      "PAN"
+    ],
+    "currencies": {
+      "CRC": {
+        "name": "Costa Rican colón",
+        "symbol": "₡"
+      }
+    },
+    "landlocked": false,
+    "population": 5309625,
+    "area": 51100,
+    "capital": [
+      "San José"
+    ],
+    "languages": {
+      "spa": "Spanish"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "192": {
+    "cca3": "CUB",
+    "ccn3": "192",
+    "name_en": "Cuba",
+    "name_sk": "Kuba",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [],
+    "currencies": {
+      "CUC": {
+        "name": "Cuban convertible peso",
+        "symbol": "$"
+      },
+      "CUP": {
+        "name": "Cuban peso",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 9748007,
+    "area": 109884,
+    "capital": [
+      "Havana"
+    ],
+    "languages": {
+      "spa": "Spanish"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "531": {
+    "cca3": "CUW",
+    "ccn3": "531",
+    "name_en": "Curaçao",
+    "name_sk": "Curacao",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [],
+    "currencies": {
+      "ANG": {
+        "name": "Netherlands Antillean guilder",
+        "symbol": "ƒ"
+      }
+    },
+    "landlocked": false,
+    "population": 156115,
+    "area": 444,
+    "capital": [
+      "Willemstad"
+    ],
+    "languages": {
+      "eng": "English",
+      "nld": "Dutch",
+      "pap": "Papiamento"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "162": {
+    "cca3": "CXR",
+    "ccn3": "162",
+    "name_en": "Christmas Island",
+    "name_sk": "Vianočnú ostrov",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "borders": [],
+    "currencies": {
+      "AUD": {
+        "name": "Australian dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 1692,
+    "area": 135,
+    "capital": [
+      "Flying Fish Cove"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "136": {
+    "cca3": "CYM",
+    "ccn3": "136",
+    "name_en": "Cayman Islands",
+    "name_sk": "Kajmanie ostrovy",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [],
+    "currencies": {
+      "KYD": {
+        "name": "Cayman Islands dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 84738,
+    "area": 264,
+    "capital": [
+      "George Town"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "196": {
+    "cca3": "CYP",
+    "ccn3": "196",
+    "name_en": "Cyprus",
+    "name_sk": "Cyprus",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "borders": [],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 1442614,
+    "area": 9251,
+    "capital": [
+      "Nicosia"
+    ],
+    "languages": {
+      "ell": "Greek",
+      "tur": "Turkish"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "203": {
+    "cca3": "CZE",
+    "ccn3": "203",
+    "name_en": "Czechia",
+    "name_sk": "Česko",
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "borders": [
+      "AUT",
+      "DEU",
+      "POL",
+      "SVK"
+    ],
+    "currencies": {
+      "CZK": {
+        "name": "Czech koruna",
+        "symbol": "Kč"
+      }
+    },
+    "landlocked": true,
+    "population": 10882341,
+    "area": 78865,
+    "capital": [
+      "Prague"
+    ],
+    "languages": {
+      "ces": "Czech",
+      "slk": "Slovak"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "276": {
+    "cca3": "DEU",
+    "ccn3": "276",
+    "name_en": "Germany",
+    "name_sk": "Nemecko",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "borders": [
+      "AUT",
+      "BEL",
+      "CZE",
+      "DNK",
+      "FRA",
+      "LUX",
+      "NLD",
+      "POL",
+      "CHE"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 83491249,
+    "area": 357114,
+    "capital": [
+      "Berlin"
+    ],
+    "languages": {
+      "deu": "German"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "262": {
+    "cca3": "DJI",
+    "ccn3": "262",
+    "name_en": "Djibouti",
+    "name_sk": "ǅibutsko",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "borders": [
+      "ERI",
+      "ETH",
+      "SOM"
+    ],
+    "currencies": {
+      "DJF": {
+        "name": "Djiboutian franc",
+        "symbol": "Fr"
+      }
+    },
+    "landlocked": false,
+    "population": 1066809,
+    "area": 23200,
+    "capital": [
+      "Djibouti"
+    ],
+    "languages": {
+      "ara": "Arabic",
+      "fra": "French"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "212": {
+    "cca3": "DMA",
+    "ccn3": "212",
+    "name_en": "Dominica",
+    "name_sk": "Dominika",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [],
+    "currencies": {
+      "XCD": {
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 67408,
+    "area": 751,
+    "capital": [
+      "Roseau"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "208": {
+    "cca3": "DNK",
+    "ccn3": "208",
+    "name_en": "Denmark",
+    "name_sk": "Dánsko",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "borders": [
+      "DEU"
+    ],
+    "currencies": {
+      "DKK": {
+        "name": "Danish krone",
+        "symbol": "kr"
+      }
+    },
+    "landlocked": false,
+    "population": 6011488,
+    "area": 43094,
+    "capital": [
+      "Copenhagen"
+    ],
+    "languages": {
+      "dan": "Danish"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "214": {
+    "cca3": "DOM",
+    "ccn3": "214",
+    "name_en": "Dominican Republic",
+    "name_sk": "Dominikánska republika",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [
+      "HTI"
+    ],
+    "currencies": {
+      "DOP": {
+        "name": "Dominican peso",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 10771504,
+    "area": 48671,
+    "capital": [
+      "Santo Domingo"
+    ],
+    "languages": {
+      "spa": "Spanish"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "012": {
+    "cca3": "DZA",
+    "ccn3": "012",
+    "name_en": "Algeria",
+    "name_sk": "Alžírsko",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "borders": [
+      "TUN",
+      "LBY",
+      "NER",
+      "ESH",
+      "MRT",
+      "MLI",
+      "MAR"
+    ],
+    "currencies": {
+      "DZD": {
+        "name": "Algerian dinar",
+        "symbol": "د.ج"
+      }
+    },
+    "landlocked": false,
+    "population": 47400000,
+    "area": 2381741,
+    "capital": [
+      "Algiers"
+    ],
+    "languages": {
+      "ara": "Arabic"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "218": {
+    "cca3": "ECU",
+    "ccn3": "218",
+    "name_en": "Ecuador",
+    "name_sk": "Ekvádor",
+    "region": "Americas",
+    "subregion": "South America",
+    "borders": [
+      "COL",
+      "PER"
+    ],
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 18103660,
+    "area": 276841,
+    "capital": [
+      "Quito"
+    ],
+    "languages": {
+      "spa": "Spanish"
+    },
+    "continents": [
+      "South America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "818": {
+    "cca3": "EGY",
+    "ccn3": "818",
+    "name_en": "Egypt",
+    "name_sk": "Egypt",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "borders": [
+      "ISR",
+      "LBY",
+      "PSE",
+      "SDN"
+    ],
+    "currencies": {
+      "EGP": {
+        "name": "Egyptian pound",
+        "symbol": "£"
+      }
+    },
+    "landlocked": false,
+    "population": 107271260,
+    "area": 1002450,
+    "capital": [
+      "Cairo"
+    ],
+    "languages": {
+      "ara": "Arabic"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "232": {
+    "cca3": "ERI",
+    "ccn3": "232",
+    "name_en": "Eritrea",
+    "name_sk": "Eritrea",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "borders": [
+      "DJI",
+      "ETH",
+      "SDN"
+    ],
+    "currencies": {
+      "ERN": {
+        "name": "Eritrean nakfa",
+        "symbol": "Nfk"
+      }
+    },
+    "landlocked": false,
+    "population": 3607000,
+    "area": 117600,
+    "capital": [
+      "Asmara"
+    ],
+    "languages": {
+      "ara": "Arabic",
+      "eng": "English",
+      "tir": "Tigrinya"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "732": {
+    "cca3": "ESH",
+    "ccn3": "732",
+    "name_en": "Western Sahara",
+    "name_sk": "Západná Sahara",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "borders": [
+      "DZA",
+      "MRT",
+      "MAR"
+    ],
+    "currencies": {
+      "DZD": {
+        "name": "Algerian dinar",
+        "symbol": "دج"
+      },
+      "MAD": {
+        "name": "Moroccan dirham",
+        "symbol": "DH"
+      },
+      "MRU": {
+        "name": "Mauritanian ouguiya",
+        "symbol": "UM"
+      }
+    },
+    "landlocked": false,
+    "population": 600904,
+    "area": 266000,
+    "capital": [
+      "El Aaiún"
+    ],
+    "languages": {
+      "ber": "Berber",
+      "mey": "Hassaniya",
+      "spa": "Spanish"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "724": {
+    "cca3": "ESP",
+    "ccn3": "724",
+    "name_en": "Spain",
+    "name_sk": "Španielsko",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "borders": [
+      "AND",
+      "FRA",
+      "GIB",
+      "PRT",
+      "MAR"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 49315949,
+    "area": 505992,
+    "capital": [
+      "Madrid"
+    ],
+    "languages": {
+      "spa": "Spanish",
+      "cat": "Catalan",
+      "eus": "Basque",
+      "glc": "Galician"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "233": {
+    "cca3": "EST",
+    "ccn3": "233",
+    "name_en": "Estonia",
+    "name_sk": "Estónsko",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "borders": [
+      "LVA",
+      "RUS"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 1369995,
+    "area": 45227,
+    "capital": [
+      "Tallinn"
+    ],
+    "languages": {
+      "est": "Estonian"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "231": {
+    "cca3": "ETH",
+    "ccn3": "231",
+    "name_en": "Ethiopia",
+    "name_sk": "Etiópia",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "borders": [
+      "DJI",
+      "ERI",
+      "KEN",
+      "SOM",
+      "SSD",
+      "SDN"
+    ],
+    "currencies": {
+      "ETB": {
+        "name": "Ethiopian birr",
+        "symbol": "Br"
+      }
+    },
+    "landlocked": true,
+    "population": 111652998,
+    "area": 1104300,
+    "capital": [
+      "Addis Ababa"
+    ],
+    "languages": {
+      "amh": "Amharic"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "246": {
+    "cca3": "FIN",
+    "ccn3": "246",
+    "name_en": "Finland",
+    "name_sk": "Fínsko",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "borders": [
+      "NOR",
+      "SWE",
+      "RUS"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 5650325,
+    "area": 338455,
+    "capital": [
+      "Helsinki"
+    ],
+    "languages": {
+      "fin": "Finnish",
+      "swe": "Swedish"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "242": {
+    "cca3": "FJI",
+    "ccn3": "242",
+    "name_en": "Fiji",
+    "name_sk": "Fiǆi",
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "borders": [],
+    "currencies": {
+      "FJD": {
+        "name": "Fijian dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 900869,
+    "area": 18272,
+    "capital": [
+      "Suva"
+    ],
+    "languages": {
+      "eng": "English",
+      "fij": "Fijian",
+      "hif": "Fiji Hindi"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "238": {
+    "cca3": "FLK",
+    "ccn3": "238",
+    "name_en": "Falkland Islands",
+    "name_sk": "Falklandy",
+    "region": "Americas",
+    "subregion": "South America",
+    "borders": [],
+    "currencies": {
+      "FKP": {
+        "name": "Falkland Islands pound",
+        "symbol": "£"
+      }
+    },
+    "landlocked": false,
+    "population": 3662,
+    "area": 12173,
+    "capital": [
+      "Stanley"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "South America"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "250": {
+    "cca3": "FRA",
+    "ccn3": "250",
+    "name_en": "France",
+    "name_sk": "Francúzsko",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "borders": [
+      "AND",
+      "BEL",
+      "DEU",
+      "ITA",
+      "LUX",
+      "MCO",
+      "ESP",
+      "CHE"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 66351959,
+    "area": 543908,
+    "capital": [
+      "Paris"
+    ],
+    "languages": {
+      "fra": "French"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "234": {
+    "cca3": "FRO",
+    "ccn3": "234",
+    "name_en": "Faroe Islands",
+    "name_sk": "Faerské ostrovy",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "borders": [],
+    "currencies": {
+      "DKK": {
+        "name": "Danish krone",
+        "symbol": "kr"
+      },
+      "FOK": {
+        "name": "Faroese króna",
+        "symbol": "kr"
+      }
+    },
+    "landlocked": false,
+    "population": 54885,
+    "area": 1393,
+    "capital": [
+      "Tórshavn"
+    ],
+    "languages": {
+      "dan": "Danish",
+      "fao": "Faroese"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "583": {
+    "cca3": "FSM",
+    "ccn3": "583",
+    "name_en": "Micronesia",
+    "name_sk": "Mikronézia",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "borders": [],
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 105564,
+    "area": 702,
+    "capital": [
+      "Palikir"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "266": {
+    "cca3": "GAB",
+    "ccn3": "266",
+    "name_en": "Gabon",
+    "name_sk": "Gabon",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "borders": [
+      "CMR",
+      "COG",
+      "GNQ"
+    ],
+    "currencies": {
+      "XAF": {
+        "name": "Central African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "landlocked": false,
+    "population": 2469296,
+    "area": 267668,
+    "capital": [
+      "Libreville"
+    ],
+    "languages": {
+      "fra": "French"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "826": {
+    "cca3": "GBR",
+    "ccn3": "826",
+    "name_en": "United Kingdom",
+    "name_sk": "Veľká Británia (Spojené kráľovstvo)",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "borders": [
+      "IRL"
+    ],
+    "currencies": {
+      "GBP": {
+        "name": "British pound",
+        "symbol": "£"
+      }
+    },
+    "landlocked": false,
+    "population": 69281437,
+    "area": 244376,
+    "capital": [
+      "London"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "268": {
+    "cca3": "GEO",
+    "ccn3": "268",
+    "name_en": "Georgia",
+    "name_sk": "Gruzínsko",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "borders": [
+      "ARM",
+      "AZE",
+      "RUS",
+      "TUR"
+    ],
+    "currencies": {
+      "GEL": {
+        "name": "lari",
+        "symbol": "₾"
+      }
+    },
+    "landlocked": false,
+    "population": 4000921,
+    "area": 69700,
+    "capital": [
+      "Tbilisi"
+    ],
+    "languages": {
+      "kat": "Georgian"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "831": {
+    "cca3": "GGY",
+    "ccn3": "831",
+    "name_en": "Guernsey",
+    "name_sk": "Guernsey",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "borders": [],
+    "currencies": {
+      "GBP": {
+        "name": "British pound",
+        "symbol": "£"
+      },
+      "GGP": {
+        "name": "Guernsey pound",
+        "symbol": "£"
+      }
+    },
+    "landlocked": false,
+    "population": 64781,
+    "area": 78,
+    "capital": [
+      "St. Peter Port"
+    ],
+    "languages": {
+      "eng": "English",
+      "fra": "French",
+      "nfr": "Guernésiais"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "288": {
+    "cca3": "GHA",
+    "ccn3": "288",
+    "name_en": "Ghana",
+    "name_sk": "Ghana",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "borders": [
+      "BFA",
+      "CIV",
+      "TGO"
+    ],
+    "currencies": {
+      "GHS": {
+        "name": "Ghanaian cedi",
+        "symbol": "₵"
+      }
+    },
+    "landlocked": false,
+    "population": 33742380,
+    "area": 238533,
+    "capital": [
+      "Accra"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "292": {
+    "cca3": "GIB",
+    "ccn3": "292",
+    "name_en": "Gibraltar",
+    "name_sk": "Gibraltár",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "borders": [
+      "ESP"
+    ],
+    "currencies": {
+      "GIP": {
+        "name": "Gibraltar pound",
+        "symbol": "£"
+      }
+    },
+    "landlocked": false,
+    "population": 38000,
+    "area": 6,
+    "capital": [
+      "Gibraltar"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "324": {
+    "cca3": "GIN",
+    "ccn3": "324",
+    "name_en": "Guinea",
+    "name_sk": "Guinea",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "borders": [
+      "CIV",
+      "GNB",
+      "LBR",
+      "MLI",
+      "SEN",
+      "SLE"
+    ],
+    "currencies": {
+      "GNF": {
+        "name": "Guinean franc",
+        "symbol": "Fr"
+      }
+    },
+    "landlocked": false,
+    "population": 14363931,
+    "area": 245857,
+    "capital": [
+      "Conakry"
+    ],
+    "languages": {
+      "fra": "French"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "312": {
+    "cca3": "GLP",
+    "ccn3": "312",
+    "name_en": "Guadeloupe",
+    "name_sk": "Guadeloupe",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 378561,
+    "area": 1628,
+    "capital": [
+      "Basse-Terre"
+    ],
+    "languages": {
+      "fra": "French"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "270": {
+    "cca3": "GMB",
+    "ccn3": "270",
+    "name_en": "Gambia",
+    "name_sk": "Gambia",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "borders": [
+      "SEN"
+    ],
+    "currencies": {
+      "GMD": {
+        "name": "dalasi",
+        "symbol": "D"
+      }
+    },
+    "landlocked": false,
+    "population": 2422712,
+    "area": 10689,
+    "capital": [
+      "Banjul"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "624": {
+    "cca3": "GNB",
+    "ccn3": "624",
+    "name_en": "Guinea-Bissau",
+    "name_sk": "Guinea-Bissau",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "borders": [
+      "GIN",
+      "SEN"
+    ],
+    "currencies": {
+      "XOF": {
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "landlocked": false,
+    "population": 1781308,
+    "area": 36125,
+    "capital": [
+      "Bissau"
+    ],
+    "languages": {
+      "por": "Portuguese",
+      "pov": "Upper Guinea Creole"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": false
+  },
+  "226": {
+    "cca3": "GNQ",
+    "ccn3": "226",
+    "name_en": "Equatorial Guinea",
+    "name_sk": "Rovníková Guinea",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "borders": [
+      "CMR",
+      "GAB"
+    ],
+    "currencies": {
+      "XAF": {
+        "name": "Central African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "landlocked": false,
+    "population": 1668768,
+    "area": 28051,
+    "capital": [
+      "Ciudad de la Paz"
+    ],
+    "languages": {
+      "fra": "French",
+      "por": "Portuguese",
+      "spa": "Spanish"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "300": {
+    "cca3": "GRC",
+    "ccn3": "300",
+    "name_en": "Greece",
+    "name_sk": "Greécko",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "borders": [
+      "ALB",
+      "BGR",
+      "TUR",
+      "MKD"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 10400720,
+    "area": 131990,
+    "capital": [
+      "Athens"
+    ],
+    "languages": {
+      "ell": "Greek"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "308": {
+    "cca3": "GRD",
+    "ccn3": "308",
+    "name_en": "Grenada",
+    "name_sk": "Grenada",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [],
+    "currencies": {
+      "XCD": {
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 109021,
+    "area": 344,
+    "capital": [
+      "St. George's"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "304": {
+    "cca3": "GRL",
+    "ccn3": "304",
+    "name_en": "Greenland",
+    "name_sk": "Grónsko",
+    "region": "Americas",
+    "subregion": "North America",
+    "borders": [],
+    "currencies": {
+      "DKK": {
+        "name": "krone",
+        "symbol": "kr."
+      }
+    },
+    "landlocked": false,
+    "population": 56542,
+    "area": 2166086,
+    "capital": [
+      "Nuuk"
+    ],
+    "languages": {
+      "kal": "Greenlandic"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "320": {
+    "cca3": "GTM",
+    "ccn3": "320",
+    "name_en": "Guatemala",
+    "name_sk": "Guatemala",
+    "region": "Americas",
+    "subregion": "Central America",
+    "borders": [
+      "BLZ",
+      "SLV",
+      "HND",
+      "MEX"
+    ],
+    "currencies": {
+      "GTQ": {
+        "name": "Guatemalan quetzal",
+        "symbol": "Q"
+      }
+    },
+    "landlocked": false,
+    "population": 18079810,
+    "area": 108889,
+    "capital": [
+      "Guatemala City"
+    ],
+    "languages": {
+      "spa": "Spanish"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "254": {
+    "cca3": "GUF",
+    "ccn3": "254",
+    "name_en": "French Guiana",
+    "name_sk": "Guyana",
+    "region": "Americas",
+    "subregion": "South America",
+    "borders": [
+      "BRA",
+      "SUR"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 292354,
+    "area": 83534,
+    "capital": [
+      "Cayenne"
+    ],
+    "languages": {
+      "fra": "French"
+    },
+    "continents": [
+      "South America"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "316": {
+    "cca3": "GUM",
+    "ccn3": "316",
+    "name_en": "Guam",
+    "name_sk": "Guam",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "borders": [],
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 153836,
+    "area": 549,
+    "capital": [
+      "Hagåtña"
+    ],
+    "languages": {
+      "cha": "Chamorro",
+      "eng": "English",
+      "spa": "Spanish"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "328": {
+    "cca3": "GUY",
+    "ccn3": "328",
+    "name_en": "Guyana",
+    "name_sk": "Guyana",
+    "region": "Americas",
+    "subregion": "South America",
+    "borders": [
+      "BRA",
+      "SUR",
+      "VEN"
+    ],
+    "currencies": {
+      "GYD": {
+        "name": "Guyanese dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 772975,
+    "area": 214969,
+    "capital": [
+      "Georgetown"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "South America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "344": {
+    "cca3": "HKG",
+    "ccn3": "344",
+    "name_en": "Hong Kong",
+    "name_sk": "Hongkong",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "borders": [
+      "CHN"
+    ],
+    "currencies": {
+      "HKD": {
+        "name": "Hong Kong dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 7527500,
+    "area": 1104,
+    "capital": [
+      "City of Victoria"
+    ],
+    "languages": {
+      "eng": "English",
+      "zho": "Chinese"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "334": {
+    "cca3": "HMD",
+    "ccn3": "334",
+    "name_en": "Heard Island and McDonald Islands",
+    "name_sk": "Heardov ostrov",
+    "region": "Antarctic",
+    "subregion": "",
+    "borders": [],
+    "currencies": {},
+    "landlocked": false,
+    "population": 0,
+    "area": 412,
+    "capital": [],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "Antarctica"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "340": {
+    "cca3": "HND",
+    "ccn3": "340",
+    "name_en": "Honduras",
+    "name_sk": "Honduras",
+    "region": "Americas",
+    "subregion": "Central America",
+    "borders": [
+      "GTM",
+      "SLV",
+      "NIC"
+    ],
+    "currencies": {
+      "HNL": {
+        "name": "Honduran lempira",
+        "symbol": "L"
+      }
+    },
+    "landlocked": false,
+    "population": 9892632,
+    "area": 112492,
+    "capital": [
+      "Tegucigalpa"
+    ],
+    "languages": {
+      "spa": "Spanish"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "191": {
+    "cca3": "HRV",
+    "ccn3": "191",
+    "name_en": "Croatia",
+    "name_sk": "Chorvátsko",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "borders": [
+      "BIH",
+      "HUN",
+      "MNE",
+      "SRB",
+      "SVN"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 3866233,
+    "area": 56594,
+    "capital": [
+      "Zagreb"
+    ],
+    "languages": {
+      "hrv": "Croatian"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "332": {
+    "cca3": "HTI",
+    "ccn3": "332",
+    "name_en": "Haiti",
+    "name_sk": "Haiti",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [
+      "DOM"
+    ],
+    "currencies": {
+      "HTG": {
+        "name": "Haitian gourde",
+        "symbol": "G"
+      }
+    },
+    "landlocked": false,
+    "population": 11867032,
+    "area": 27750,
+    "capital": [
+      "Port-au-Prince"
+    ],
+    "languages": {
+      "fra": "French",
+      "hat": "Haitian Creole"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "348": {
+    "cca3": "HUN",
+    "ccn3": "348",
+    "name_en": "Hungary",
+    "name_sk": "Maďarsko",
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "borders": [
+      "AUT",
+      "HRV",
+      "ROU",
+      "SRB",
+      "SVK",
+      "SVN",
+      "UKR"
+    ],
+    "currencies": {
+      "HUF": {
+        "name": "Hungarian forint",
+        "symbol": "Ft"
+      }
+    },
+    "landlocked": true,
+    "population": 9539502,
+    "area": 93028,
+    "capital": [
+      "Budapest"
+    ],
+    "languages": {
+      "hun": "Hungarian"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "360": {
+    "cca3": "IDN",
+    "ccn3": "360",
+    "name_en": "Indonesia",
+    "name_sk": "Indonézia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "borders": [
+      "TLS",
+      "MYS",
+      "PNG"
+    ],
+    "currencies": {
+      "IDR": {
+        "name": "Indonesian rupiah",
+        "symbol": "Rp"
+      }
+    },
+    "landlocked": false,
+    "population": 284438782,
+    "area": 1904569,
+    "capital": [
+      "Jakarta"
+    ],
+    "languages": {
+      "ind": "Indonesian"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "833": {
+    "cca3": "IMN",
+    "ccn3": "833",
+    "name_en": "Isle of Man",
+    "name_sk": "Man",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "borders": [],
+    "currencies": {
+      "GBP": {
+        "name": "British pound",
+        "symbol": "£"
+      },
+      "IMP": {
+        "name": "Manx pound",
+        "symbol": "£"
+      }
+    },
+    "landlocked": false,
+    "population": 84530,
+    "area": 572,
+    "capital": [
+      "Douglas"
+    ],
+    "languages": {
+      "eng": "English",
+      "glv": "Manx"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "356": {
+    "cca3": "IND",
+    "ccn3": "356",
+    "name_en": "India",
+    "name_sk": "India",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "borders": [
+      "BGD",
+      "BTN",
+      "MMR",
+      "CHN",
+      "NPL",
+      "PAK"
+    ],
+    "currencies": {
+      "INR": {
+        "name": "Indian rupee",
+        "symbol": "₹"
+      }
+    },
+    "landlocked": false,
+    "population": 1417492000,
+    "area": 3287263,
+    "capital": [
+      "New Delhi"
+    ],
+    "languages": {
+      "eng": "English",
+      "hin": "Hindi",
+      "tam": "Tamil"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "086": {
+    "cca3": "IOT",
+    "ccn3": "086",
+    "name_en": "British Indian Ocean Territory",
+    "name_sk": "Britské indickooceánske územie",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "borders": [],
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 0,
+    "area": 60,
+    "capital": [
+      "Diego Garcia"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "372": {
+    "cca3": "IRL",
+    "ccn3": "372",
+    "name_en": "Ireland",
+    "name_sk": "Írsko",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "borders": [
+      "GBR"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 5458600,
+    "area": 70273,
+    "capital": [
+      "Dublin"
+    ],
+    "languages": {
+      "eng": "English",
+      "gle": "Irish"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "364": {
+    "cca3": "IRN",
+    "ccn3": "364",
+    "name_en": "Iran",
+    "name_sk": "Irán",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "borders": [
+      "AFG",
+      "ARM",
+      "AZE",
+      "IRQ",
+      "PAK",
+      "TUR",
+      "TKM"
+    ],
+    "currencies": {
+      "IRR": {
+        "name": "Iranian rial",
+        "symbol": "﷼"
+      }
+    },
+    "landlocked": false,
+    "population": 85961000,
+    "area": 1648195,
+    "capital": [
+      "Tehran"
+    ],
+    "languages": {
+      "fas": "Persian (Farsi)"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "368": {
+    "cca3": "IRQ",
+    "ccn3": "368",
+    "name_en": "Iraq",
+    "name_sk": "Irak",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "borders": [
+      "IRN",
+      "JOR",
+      "KWT",
+      "SAU",
+      "SYR",
+      "TUR"
+    ],
+    "currencies": {
+      "IQD": {
+        "name": "Iraqi dinar",
+        "symbol": "ع.د"
+      }
+    },
+    "landlocked": false,
+    "population": 46118793,
+    "area": 438317,
+    "capital": [
+      "Baghdad"
+    ],
+    "languages": {
+      "ara": "Arabic",
+      "arc": "Aramaic",
+      "ckb": "Sorani"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "352": {
+    "cca3": "ISL",
+    "ccn3": "352",
+    "name_en": "Iceland",
+    "name_sk": "Island",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "borders": [],
+    "currencies": {
+      "ISK": {
+        "name": "Icelandic króna",
+        "symbol": "kr"
+      }
+    },
+    "landlocked": false,
+    "population": 391810,
+    "area": 103000,
+    "capital": [
+      "Reykjavik"
+    ],
+    "languages": {
+      "isl": "Icelandic"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "376": {
+    "cca3": "ISR",
+    "ccn3": "376",
+    "name_en": "Israel",
+    "name_sk": "Izrael",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "borders": [
+      "EGY",
+      "JOR",
+      "LBN",
+      "PSE",
+      "SYR"
+    ],
+    "currencies": {
+      "ILS": {
+        "name": "Israeli new shekel",
+        "symbol": "₪"
+      }
+    },
+    "landlocked": false,
+    "population": 10134800,
+    "area": 21937,
+    "capital": [
+      "Jerusalem"
+    ],
+    "languages": {
+      "ara": "Arabic",
+      "heb": "Hebrew"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "380": {
+    "cca3": "ITA",
+    "ccn3": "380",
+    "name_en": "Italy",
+    "name_sk": "Taliansko",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "borders": [
+      "AUT",
+      "FRA",
+      "SMR",
+      "SVN",
+      "CHE",
+      "VAT"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 58927633,
+    "area": 301336,
+    "capital": [
+      "Rome"
+    ],
+    "languages": {
+      "ita": "Italian",
+      "cat": "Catalan"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "388": {
+    "cca3": "JAM",
+    "ccn3": "388",
+    "name_en": "Jamaica",
+    "name_sk": "Jamajka",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [],
+    "currencies": {
+      "JMD": {
+        "name": "Jamaican dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 2825544,
+    "area": 10991,
+    "capital": [
+      "Kingston"
+    ],
+    "languages": {
+      "eng": "English",
+      "jam": "Jamaican Patois"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "832": {
+    "cca3": "JEY",
+    "ccn3": "832",
+    "name_en": "Jersey",
+    "name_sk": "Jersey",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "borders": [],
+    "currencies": {
+      "GBP": {
+        "name": "British pound",
+        "symbol": "£"
+      },
+      "JEP": {
+        "name": "Jersey pound",
+        "symbol": "£"
+      }
+    },
+    "landlocked": false,
+    "population": 103267,
+    "area": 116,
+    "capital": [
+      "Saint Helier"
+    ],
+    "languages": {
+      "eng": "English",
+      "fra": "French",
+      "nrf": "Jèrriais"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "400": {
+    "cca3": "JOR",
+    "ccn3": "400",
+    "name_en": "Jordan",
+    "name_sk": "Jordánsko",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "borders": [
+      "IRQ",
+      "ISR",
+      "PSE",
+      "SAU",
+      "SYR"
+    ],
+    "currencies": {
+      "JOD": {
+        "name": "Jordanian dinar",
+        "symbol": "د.ا"
+      }
+    },
+    "landlocked": false,
+    "population": 11734000,
+    "area": 89342,
+    "capital": [
+      "Amman"
+    ],
+    "languages": {
+      "ara": "Arabic"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "392": {
+    "cca3": "JPN",
+    "ccn3": "392",
+    "name_en": "Japan",
+    "name_sk": "Japonsko",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "borders": [],
+    "currencies": {
+      "JPY": {
+        "name": "Japanese yen",
+        "symbol": "¥"
+      }
+    },
+    "landlocked": false,
+    "population": 123210000,
+    "area": 377930,
+    "capital": [
+      "Tokyo"
+    ],
+    "languages": {
+      "jpn": "Japanese"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "398": {
+    "cca3": "KAZ",
+    "ccn3": "398",
+    "name_en": "Kazakhstan",
+    "name_sk": "Kazachstan",
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "borders": [
+      "CHN",
+      "KGZ",
+      "RUS",
+      "TKM",
+      "UZB"
+    ],
+    "currencies": {
+      "KZT": {
+        "name": "Kazakhstani tenge",
+        "symbol": "₸"
+      }
+    },
+    "landlocked": true,
+    "population": 20426568,
+    "area": 2724900,
+    "capital": [
+      "Astana"
+    ],
+    "languages": {
+      "kaz": "Kazakh",
+      "rus": "Russian"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "404": {
+    "cca3": "KEN",
+    "ccn3": "404",
+    "name_en": "Kenya",
+    "name_sk": "Keňa",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "borders": [
+      "ETH",
+      "SOM",
+      "SSD",
+      "TZA",
+      "UGA"
+    ],
+    "currencies": {
+      "KES": {
+        "name": "Kenyan shilling",
+        "symbol": "Sh"
+      }
+    },
+    "landlocked": false,
+    "population": 53330978,
+    "area": 580367,
+    "capital": [
+      "Nairobi"
+    ],
+    "languages": {
+      "eng": "English",
+      "swa": "Swahili"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "417": {
+    "cca3": "KGZ",
+    "ccn3": "417",
+    "name_en": "Kyrgyzstan",
+    "name_sk": "Kirgizsko",
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "borders": [
+      "CHN",
+      "KAZ",
+      "TJK",
+      "UZB"
+    ],
+    "currencies": {
+      "KGS": {
+        "name": "Kyrgyzstani som",
+        "symbol": "с"
+      }
+    },
+    "landlocked": true,
+    "population": 7281800,
+    "area": 199951,
+    "capital": [
+      "Bishkek"
+    ],
+    "languages": {
+      "kir": "Kyrgyz",
+      "rus": "Russian"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "116": {
+    "cca3": "KHM",
+    "ccn3": "116",
+    "name_en": "Cambodia",
+    "name_sk": "Kamboǆa",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "borders": [
+      "LAO",
+      "THA",
+      "VNM"
+    ],
+    "currencies": {
+      "KHR": {
+        "name": "Cambodian riel",
+        "symbol": "៛"
+      },
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 17577760,
+    "area": 181035,
+    "capital": [
+      "Phnom Penh"
+    ],
+    "languages": {
+      "khm": "Khmer"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "296": {
+    "cca3": "KIR",
+    "ccn3": "296",
+    "name_en": "Kiribati",
+    "name_sk": "Kiribati",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "borders": [],
+    "currencies": {
+      "AUD": {
+        "name": "Australian dollar",
+        "symbol": "$"
+      },
+      "KID": {
+        "name": "Kiribati dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 120740,
+    "area": 811,
+    "capital": [
+      "South Tarawa"
+    ],
+    "languages": {
+      "eng": "English",
+      "gil": "Gilbertese"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "659": {
+    "cca3": "KNA",
+    "ccn3": "659",
+    "name_en": "Saint Kitts and Nevis",
+    "name_sk": "Svätý Krištof a Nevis",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [],
+    "currencies": {
+      "XCD": {
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 51320,
+    "area": 261,
+    "capital": [
+      "Basseterre"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "410": {
+    "cca3": "KOR",
+    "ccn3": "410",
+    "name_en": "South Korea",
+    "name_sk": "Južná Kórea",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "borders": [
+      "PRK"
+    ],
+    "currencies": {
+      "KRW": {
+        "name": "South Korean won",
+        "symbol": "₩"
+      }
+    },
+    "landlocked": false,
+    "population": 51159889,
+    "area": 100210,
+    "capital": [
+      "Seoul"
+    ],
+    "languages": {
+      "kor": "Korean"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "000": {
+    "cca3": "UNK",
+    "ccn3": "000",
+    "name_en": "Kosovo",
+    "name_sk": "Kosovo",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "borders": [
+      "ALB",
+      "MKD",
+      "MNE",
+      "SRB"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": true,
+    "population": 1585566,
+    "area": 10908,
+    "capital": [
+      "Pristina"
+    ],
+    "languages": {
+      "sqi": "Albanian",
+      "srp": "Serbian"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": false
+  },
+  "414": {
+    "cca3": "KWT",
+    "ccn3": "414",
+    "name_en": "Kuwait",
+    "name_sk": "Kuvajt",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "borders": [
+      "IRQ",
+      "SAU"
+    ],
+    "currencies": {
+      "KWD": {
+        "name": "Kuwaiti dinar",
+        "symbol": "د.ك"
+      }
+    },
+    "landlocked": false,
+    "population": 4881254,
+    "area": 17818,
+    "capital": [
+      "Kuwait City"
+    ],
+    "languages": {
+      "ara": "Arabic"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "418": {
+    "cca3": "LAO",
+    "ccn3": "418",
+    "name_en": "Laos",
+    "name_sk": "Laos",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "borders": [
+      "MMR",
+      "KHM",
+      "CHN",
+      "THA",
+      "VNM"
+    ],
+    "currencies": {
+      "LAK": {
+        "name": "Lao kip",
+        "symbol": "₭"
+      }
+    },
+    "landlocked": true,
+    "population": 7647000,
+    "area": 236800,
+    "capital": [
+      "Vientiane"
+    ],
+    "languages": {
+      "lao": "Lao"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "422": {
+    "cca3": "LBN",
+    "ccn3": "422",
+    "name_en": "Lebanon",
+    "name_sk": "Libanon",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "borders": [
+      "ISR",
+      "SYR"
+    ],
+    "currencies": {
+      "LBP": {
+        "name": "Lebanese pound",
+        "symbol": "ل.ل"
+      }
+    },
+    "landlocked": false,
+    "population": 5490000,
+    "area": 10452,
+    "capital": [
+      "Beirut"
+    ],
+    "languages": {
+      "ara": "Arabic",
+      "fra": "French"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "430": {
+    "cca3": "LBR",
+    "ccn3": "430",
+    "name_en": "Liberia",
+    "name_sk": "Libéria",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "borders": [
+      "GIN",
+      "CIV",
+      "SLE"
+    ],
+    "currencies": {
+      "LRD": {
+        "name": "Liberian dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 5248621,
+    "area": 111369,
+    "capital": [
+      "Monrovia"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "434": {
+    "cca3": "LBY",
+    "ccn3": "434",
+    "name_en": "Libya",
+    "name_sk": "Líbya",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "borders": [
+      "DZA",
+      "TCD",
+      "EGY",
+      "NER",
+      "SDN",
+      "TUN"
+    ],
+    "currencies": {
+      "LYD": {
+        "name": "Libyan dinar",
+        "symbol": "ل.د"
+      }
+    },
+    "landlocked": false,
+    "population": 7459000,
+    "area": 1759540,
+    "capital": [
+      "Tripoli"
+    ],
+    "languages": {
+      "ara": "Arabic"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "662": {
+    "cca3": "LCA",
+    "ccn3": "662",
+    "name_en": "Saint Lucia",
+    "name_sk": "Svätá Lucia",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [],
+    "currencies": {
+      "XCD": {
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 184100,
+    "area": 616,
+    "capital": [
+      "Castries"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "438": {
+    "cca3": "LIE",
+    "ccn3": "438",
+    "name_en": "Liechtenstein",
+    "name_sk": "Lichtenštajnsko",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "borders": [
+      "AUT",
+      "CHE"
+    ],
+    "currencies": {
+      "CHF": {
+        "name": "Swiss franc",
+        "symbol": "Fr"
+      }
+    },
+    "landlocked": true,
+    "population": 40900,
+    "area": 160,
+    "capital": [
+      "Vaduz"
+    ],
+    "languages": {
+      "deu": "German"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "144": {
+    "cca3": "LKA",
+    "ccn3": "144",
+    "name_en": "Sri Lanka",
+    "name_sk": "Srí Lanka",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "borders": [],
+    "currencies": {
+      "LKR": {
+        "name": "Sri Lankan rupee",
+        "symbol": "Rs  රු"
+      }
+    },
+    "landlocked": false,
+    "population": 21763170,
+    "area": 65610,
+    "capital": [
+      "Sri Jayawardenepura Kotte"
+    ],
+    "languages": {
+      "sin": "Sinhala",
+      "tam": "Tamil"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "426": {
+    "cca3": "LSO",
+    "ccn3": "426",
+    "name_en": "Lesotho",
+    "name_sk": "Lesotho",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "borders": [
+      "ZAF"
+    ],
+    "currencies": {
+      "LSL": {
+        "name": "Lesotho loti",
+        "symbol": "L"
+      },
+      "ZAR": {
+        "name": "South African rand",
+        "symbol": "R"
+      }
+    },
+    "landlocked": true,
+    "population": 2116427,
+    "area": 30355,
+    "capital": [
+      "Maseru"
+    ],
+    "languages": {
+      "eng": "English",
+      "sot": "Sotho"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "440": {
+    "cca3": "LTU",
+    "ccn3": "440",
+    "name_en": "Lithuania",
+    "name_sk": "Litva",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "borders": [
+      "BLR",
+      "LVA",
+      "POL",
+      "RUS"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 2894886,
+    "area": 65300,
+    "capital": [
+      "Vilnius"
+    ],
+    "languages": {
+      "lit": "Lithuanian"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "442": {
+    "cca3": "LUX",
+    "ccn3": "442",
+    "name_en": "Luxembourg",
+    "name_sk": "Luxembursko",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "borders": [
+      "BEL",
+      "FRA",
+      "DEU"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": true,
+    "population": 681973,
+    "area": 2586,
+    "capital": [
+      "Luxembourg"
+    ],
+    "languages": {
+      "deu": "German",
+      "fra": "French",
+      "ltz": "Luxembourgish"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "428": {
+    "cca3": "LVA",
+    "ccn3": "428",
+    "name_en": "Latvia",
+    "name_sk": "Lotyšsko",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "borders": [
+      "BLR",
+      "EST",
+      "LTU",
+      "RUS"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 1829000,
+    "area": 64559,
+    "capital": [
+      "Riga"
+    ],
+    "languages": {
+      "lav": "Latvian"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "446": {
+    "cca3": "MAC",
+    "ccn3": "446",
+    "name_en": "Macau",
+    "name_sk": "Macao",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "borders": [
+      "CHN"
+    ],
+    "currencies": {
+      "MOP": {
+        "name": "Macanese pataca",
+        "symbol": "P"
+      }
+    },
+    "landlocked": false,
+    "population": 685900,
+    "area": 30,
+    "capital": [],
+    "languages": {
+      "por": "Portuguese",
+      "zho": "Chinese"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "663": {
+    "cca3": "MAF",
+    "ccn3": "663",
+    "name_en": "Saint Martin",
+    "name_sk": "Saint-Martin",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [
+      "SXM"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 31496,
+    "area": 53,
+    "capital": [
+      "Marigot"
+    ],
+    "languages": {
+      "fra": "French"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "504": {
+    "cca3": "MAR",
+    "ccn3": "504",
+    "name_en": "Morocco",
+    "name_sk": "Maroko",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "borders": [
+      "DZA",
+      "ESH",
+      "ESP"
+    ],
+    "currencies": {
+      "MAD": {
+        "name": "Moroccan dirham",
+        "symbol": "د.م."
+      }
+    },
+    "landlocked": false,
+    "population": 36828330,
+    "area": 446550,
+    "capital": [
+      "Rabat"
+    ],
+    "languages": {
+      "ara": "Arabic",
+      "ber": "Berber"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "492": {
+    "cca3": "MCO",
+    "ccn3": "492",
+    "name_en": "Monaco",
+    "name_sk": "Monako",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "borders": [
+      "FRA"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 38423,
+    "area": 2.02,
+    "capital": [
+      "Monaco"
+    ],
+    "languages": {
+      "fra": "French"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "498": {
+    "cca3": "MDA",
+    "ccn3": "498",
+    "name_en": "Moldova",
+    "name_sk": "Moldavsko",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "borders": [
+      "ROU",
+      "UKR"
+    ],
+    "currencies": {
+      "MDL": {
+        "name": "Moldovan leu",
+        "symbol": "L"
+      }
+    },
+    "landlocked": true,
+    "population": 2749076,
+    "area": 33847,
+    "capital": [
+      "Chișinău"
+    ],
+    "languages": {
+      "ron": "Romanian"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "450": {
+    "cca3": "MDG",
+    "ccn3": "450",
+    "name_en": "Madagascar",
+    "name_sk": "Madagaskar",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "borders": [],
+    "currencies": {
+      "MGA": {
+        "name": "Malagasy ariary",
+        "symbol": "Ar"
+      }
+    },
+    "landlocked": false,
+    "population": 31727042,
+    "area": 587041,
+    "capital": [
+      "Antananarivo"
+    ],
+    "languages": {
+      "fra": "French",
+      "mlg": "Malagasy"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "462": {
+    "cca3": "MDV",
+    "ccn3": "462",
+    "name_en": "Maldives",
+    "name_sk": "Maldivy",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "borders": [],
+    "currencies": {
+      "MVR": {
+        "name": "Maldivian rufiyaa",
+        "symbol": ".ރ"
+      }
+    },
+    "landlocked": false,
+    "population": 515132,
+    "area": 300,
+    "capital": [
+      "Malé"
+    ],
+    "languages": {
+      "div": "Maldivian"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "484": {
+    "cca3": "MEX",
+    "ccn3": "484",
+    "name_en": "Mexico",
+    "name_sk": "Mexiko",
+    "region": "Americas",
+    "subregion": "North America",
+    "borders": [
+      "BLZ",
+      "GTM",
+      "USA"
+    ],
+    "currencies": {
+      "MXN": {
+        "name": "Mexican peso",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 130575786,
+    "area": 1964375,
+    "capital": [
+      "Mexico City"
+    ],
+    "languages": {
+      "spa": "Spanish"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "584": {
+    "cca3": "MHL",
+    "ccn3": "584",
+    "name_en": "Marshall Islands",
+    "name_sk": "Marshallove ostrovy",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "borders": [],
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 42418,
+    "area": 181,
+    "capital": [
+      "Majuro"
+    ],
+    "languages": {
+      "eng": "English",
+      "mah": "Marshallese"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "807": {
+    "cca3": "MKD",
+    "ccn3": "807",
+    "name_en": "North Macedonia",
+    "name_sk": "Severné Macedónsko",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "borders": [
+      "ALB",
+      "BGR",
+      "GRC",
+      "UNK",
+      "SRB"
+    ],
+    "currencies": {
+      "MKD": {
+        "name": "denar",
+        "symbol": "den"
+      }
+    },
+    "landlocked": true,
+    "population": 1822612,
+    "area": 25713,
+    "capital": [
+      "Skopje"
+    ],
+    "languages": {
+      "mkd": "Macedonian"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "466": {
+    "cca3": "MLI",
+    "ccn3": "466",
+    "name_en": "Mali",
+    "name_sk": "Mali",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "borders": [
+      "DZA",
+      "BFA",
+      "GIN",
+      "CIV",
+      "MRT",
+      "NER",
+      "SEN"
+    ],
+    "currencies": {
+      "XOF": {
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "landlocked": true,
+    "population": 22395489,
+    "area": 1240192,
+    "capital": [
+      "Bamako"
+    ],
+    "languages": {
+      "fra": "French"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "470": {
+    "cca3": "MLT",
+    "ccn3": "470",
+    "name_en": "Malta",
+    "name_sk": "Malta",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "borders": [],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 574250,
+    "area": 316,
+    "capital": [
+      "Valletta"
+    ],
+    "languages": {
+      "eng": "English",
+      "mlt": "Maltese"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "104": {
+    "cca3": "MMR",
+    "ccn3": "104",
+    "name_en": "Myanmar",
+    "name_sk": "Mjanmarsko",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "borders": [
+      "BGD",
+      "CHN",
+      "IND",
+      "LAO",
+      "THA"
+    ],
+    "currencies": {
+      "MMK": {
+        "name": "Burmese kyat",
+        "symbol": "Ks"
+      }
+    },
+    "landlocked": false,
+    "population": 51316756,
+    "area": 676578,
+    "capital": [
+      "Naypyidaw"
+    ],
+    "languages": {
+      "mya": "Burmese"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "499": {
+    "cca3": "MNE",
+    "ccn3": "499",
+    "name_en": "Montenegro",
+    "name_sk": "Čierna Hora",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "borders": [
+      "ALB",
+      "BIH",
+      "HRV",
+      "UNK",
+      "SRB"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 623327,
+    "area": 13812,
+    "capital": [
+      "Podgorica"
+    ],
+    "languages": {
+      "cnr": "Montenegrin"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "496": {
+    "cca3": "MNG",
+    "ccn3": "496",
+    "name_en": "Mongolia",
+    "name_sk": "Mongolsko",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "borders": [
+      "CHN",
+      "RUS"
+    ],
+    "currencies": {
+      "MNT": {
+        "name": "Mongolian tögrög",
+        "symbol": "₮"
+      }
+    },
+    "landlocked": true,
+    "population": 3544835,
+    "area": 1564110,
+    "capital": [
+      "Ulan Bator"
+    ],
+    "languages": {
+      "mon": "Mongolian"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "580": {
+    "cca3": "MNP",
+    "ccn3": "580",
+    "name_en": "Northern Mariana Islands",
+    "name_sk": "Severné Mariány",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "borders": [],
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 47329,
+    "area": 464,
+    "capital": [
+      "Saipan"
+    ],
+    "languages": {
+      "cal": "Carolinian",
+      "cha": "Chamorro",
+      "eng": "English"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "508": {
+    "cca3": "MOZ",
+    "ccn3": "508",
+    "name_en": "Mozambique",
+    "name_sk": "Mozambik",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "borders": [
+      "MWI",
+      "ZAF",
+      "SWZ",
+      "TZA",
+      "ZMB",
+      "ZWE"
+    ],
+    "currencies": {
+      "MZN": {
+        "name": "Mozambican metical",
+        "symbol": "MT"
+      }
+    },
+    "landlocked": false,
+    "population": 34090466,
+    "area": 801590,
+    "capital": [
+      "Maputo"
+    ],
+    "languages": {
+      "por": "Portuguese"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "478": {
+    "cca3": "MRT",
+    "ccn3": "478",
+    "name_en": "Mauritania",
+    "name_sk": "Mauritánia",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "borders": [
+      "DZA",
+      "MLI",
+      "SEN",
+      "ESH"
+    ],
+    "currencies": {
+      "MRU": {
+        "name": "Mauritanian ouguiya",
+        "symbol": "UM"
+      }
+    },
+    "landlocked": false,
+    "population": 4927532,
+    "area": 1030700,
+    "capital": [
+      "Nouakchott"
+    ],
+    "languages": {
+      "ara": "Arabic"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "500": {
+    "cca3": "MSR",
+    "ccn3": "500",
+    "name_en": "Montserrat",
+    "name_sk": "Montserrat",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [],
+    "currencies": {
+      "XCD": {
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 4386,
+    "area": 102,
+    "capital": [
+      "Plymouth"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "474": {
+    "cca3": "MTQ",
+    "ccn3": "474",
+    "name_en": "Martinique",
+    "name_sk": "Martinique",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 349925,
+    "area": 1128,
+    "capital": [
+      "Fort-de-France"
+    ],
+    "languages": {
+      "fra": "French"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "480": {
+    "cca3": "MUS",
+    "ccn3": "480",
+    "name_en": "Mauritius",
+    "name_sk": "Maurícius",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "borders": [],
+    "currencies": {
+      "MUR": {
+        "name": "Mauritian rupee",
+        "symbol": "₨"
+      }
+    },
+    "landlocked": false,
+    "population": 1243741,
+    "area": 2040,
+    "capital": [
+      "Port Louis"
+    ],
+    "languages": {
+      "eng": "English",
+      "fra": "French",
+      "mfe": "Mauritian Creole"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "454": {
+    "cca3": "MWI",
+    "ccn3": "454",
+    "name_en": "Malawi",
+    "name_sk": "Malawi",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "borders": [
+      "MOZ",
+      "TZA",
+      "ZMB"
+    ],
+    "currencies": {
+      "MWK": {
+        "name": "Malawian kwacha",
+        "symbol": "MK"
+      }
+    },
+    "landlocked": true,
+    "population": 20734262,
+    "area": 118484,
+    "capital": [
+      "Lilongwe"
+    ],
+    "languages": {
+      "eng": "English",
+      "nya": "Chewa"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "458": {
+    "cca3": "MYS",
+    "ccn3": "458",
+    "name_en": "Malaysia",
+    "name_sk": "Malajzia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "borders": [
+      "BRN",
+      "IDN",
+      "THA"
+    ],
+    "currencies": {
+      "MYR": {
+        "name": "Malaysian ringgit",
+        "symbol": "RM"
+      }
+    },
+    "landlocked": false,
+    "population": 34231700,
+    "area": 330803,
+    "capital": [
+      "Kuala Lumpur"
+    ],
+    "languages": {
+      "eng": "English",
+      "msa": "Malay"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "175": {
+    "cca3": "MYT",
+    "ccn3": "175",
+    "name_en": "Mayotte",
+    "name_sk": "Mayotte",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "borders": [],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 320901,
+    "area": 374,
+    "capital": [
+      "Mamoudzou"
+    ],
+    "languages": {
+      "fra": "French"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "516": {
+    "cca3": "NAM",
+    "ccn3": "516",
+    "name_en": "Namibia",
+    "name_sk": "Namíbia",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "borders": [
+      "AGO",
+      "BWA",
+      "ZAF",
+      "ZMB"
+    ],
+    "currencies": {
+      "NAD": {
+        "name": "Namibian dollar",
+        "symbol": "$"
+      },
+      "ZAR": {
+        "name": "South African rand",
+        "symbol": "R"
+      }
+    },
+    "landlocked": false,
+    "population": 3022401,
+    "area": 825615,
+    "capital": [
+      "Windhoek"
+    ],
+    "languages": {
+      "afr": "Afrikaans",
+      "deu": "German",
+      "eng": "English",
+      "her": "Herero",
+      "hgm": "Khoekhoe",
+      "kwn": "Kwangali",
+      "loz": "Lozi",
+      "ndo": "Ndonga",
+      "tsn": "Tswana"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "540": {
+    "cca3": "NCL",
+    "ccn3": "540",
+    "name_en": "New Caledonia",
+    "name_sk": "Nová Kaledónia",
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "borders": [],
+    "currencies": {
+      "XPF": {
+        "name": "CFP franc",
+        "symbol": "₣"
+      }
+    },
+    "landlocked": false,
+    "population": 264596,
+    "area": 18575,
+    "capital": [
+      "Nouméa"
+    ],
+    "languages": {
+      "fra": "French"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "562": {
+    "cca3": "NER",
+    "ccn3": "562",
+    "name_en": "Niger",
+    "name_sk": "Niger",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "borders": [
+      "DZA",
+      "BEN",
+      "BFA",
+      "TCD",
+      "LBY",
+      "MLI",
+      "NGA"
+    ],
+    "currencies": {
+      "XOF": {
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "landlocked": true,
+    "population": 26312034,
+    "area": 1267000,
+    "capital": [
+      "Niamey"
+    ],
+    "languages": {
+      "fra": "French"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "574": {
+    "cca3": "NFK",
+    "ccn3": "574",
+    "name_en": "Norfolk Island",
+    "name_sk": "Norfolk",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "borders": [],
+    "currencies": {
+      "AUD": {
+        "name": "Australian dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 2188,
+    "area": 36,
+    "capital": [
+      "Kingston"
+    ],
+    "languages": {
+      "eng": "English",
+      "pih": "Norfuk"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "566": {
+    "cca3": "NGA",
+    "ccn3": "566",
+    "name_en": "Nigeria",
+    "name_sk": "Nigéria",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "borders": [
+      "BEN",
+      "CMR",
+      "TCD",
+      "NER"
+    ],
+    "currencies": {
+      "NGN": {
+        "name": "Nigerian naira",
+        "symbol": "₦"
+      }
+    },
+    "landlocked": false,
+    "population": 223800000,
+    "area": 923768,
+    "capital": [
+      "Abuja"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "558": {
+    "cca3": "NIC",
+    "ccn3": "558",
+    "name_en": "Nicaragua",
+    "name_sk": "Nikaragua",
+    "region": "Americas",
+    "subregion": "Central America",
+    "borders": [
+      "CRI",
+      "HND"
+    ],
+    "currencies": {
+      "NIO": {
+        "name": "Nicaraguan córdoba",
+        "symbol": "C$"
+      }
+    },
+    "landlocked": false,
+    "population": 6803886,
+    "area": 130373,
+    "capital": [
+      "Managua"
+    ],
+    "languages": {
+      "spa": "Spanish"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "570": {
+    "cca3": "NIU",
+    "ccn3": "570",
+    "name_en": "Niue",
+    "name_sk": "Niue",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "borders": [],
+    "currencies": {
+      "NZD": {
+        "name": "New Zealand dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 1681,
+    "area": 260,
+    "capital": [
+      "Alofi"
+    ],
+    "languages": {
+      "eng": "English",
+      "niu": "Niuean"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "528": {
+    "cca3": "NLD",
+    "ccn3": "528",
+    "name_en": "Netherlands",
+    "name_sk": "Holansko",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "borders": [
+      "BEL",
+      "DEU"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 18100436,
+    "area": 41865,
+    "capital": [
+      "Amsterdam"
+    ],
+    "languages": {
+      "nld": "Dutch"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "578": {
+    "cca3": "NOR",
+    "ccn3": "578",
+    "name_en": "Norway",
+    "name_sk": "Nórsko",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "borders": [
+      "FIN",
+      "SWE",
+      "RUS"
+    ],
+    "currencies": {
+      "NOK": {
+        "name": "Norwegian krone",
+        "symbol": "kr"
+      }
+    },
+    "landlocked": false,
+    "population": 5606944,
+    "area": 386224,
+    "capital": [
+      "Oslo"
+    ],
+    "languages": {
+      "nno": "Norwegian Nynorsk",
+      "nob": "Norwegian Bokmål",
+      "smi": "Sami"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "524": {
+    "cca3": "NPL",
+    "ccn3": "524",
+    "name_en": "Nepal",
+    "name_sk": "Nepál",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "borders": [
+      "CHN",
+      "IND"
+    ],
+    "currencies": {
+      "NPR": {
+        "name": "Nepalese rupee",
+        "symbol": "₨"
+      }
+    },
+    "landlocked": true,
+    "population": 29911840,
+    "area": 147181,
+    "capital": [
+      "Kathmandu"
+    ],
+    "languages": {
+      "nep": "Nepali"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "520": {
+    "cca3": "NRU",
+    "ccn3": "520",
+    "name_en": "Nauru",
+    "name_sk": "Nauru",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "borders": [],
+    "currencies": {
+      "AUD": {
+        "name": "Australian dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 11680,
+    "area": 21,
+    "capital": [
+      "Yaren"
+    ],
+    "languages": {
+      "eng": "English",
+      "nau": "Nauru"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "554": {
+    "cca3": "NZL",
+    "ccn3": "554",
+    "name_en": "New Zealand",
+    "name_sk": "Nový Zéland",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "borders": [],
+    "currencies": {
+      "NZD": {
+        "name": "New Zealand dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 5324700,
+    "area": 268838,
+    "capital": [
+      "Wellington"
+    ],
+    "languages": {
+      "eng": "English",
+      "mri": "Māori",
+      "nzs": "New Zealand Sign Language"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "512": {
+    "cca3": "OMN",
+    "ccn3": "512",
+    "name_en": "Oman",
+    "name_sk": "Omán",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "borders": [
+      "SAU",
+      "ARE",
+      "YEM"
+    ],
+    "currencies": {
+      "OMR": {
+        "name": "Omani rial",
+        "symbol": "ر.ع."
+      }
+    },
+    "landlocked": false,
+    "population": 5343630,
+    "area": 309500,
+    "capital": [
+      "Muscat"
+    ],
+    "languages": {
+      "ara": "Arabic"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "586": {
+    "cca3": "PAK",
+    "ccn3": "586",
+    "name_en": "Pakistan",
+    "name_sk": "Pakistan",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "borders": [
+      "AFG",
+      "CHN",
+      "IND",
+      "IRN"
+    ],
+    "currencies": {
+      "PKR": {
+        "name": "Pakistani rupee",
+        "symbol": "₨"
+      }
+    },
+    "landlocked": false,
+    "population": 241499431,
+    "area": 796095,
+    "capital": [
+      "Islamabad"
+    ],
+    "languages": {
+      "eng": "English",
+      "urd": "Urdu"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "591": {
+    "cca3": "PAN",
+    "ccn3": "591",
+    "name_en": "Panama",
+    "name_sk": "Panama",
+    "region": "Americas",
+    "subregion": "Central America",
+    "borders": [
+      "COL",
+      "CRI"
+    ],
+    "currencies": {
+      "PAB": {
+        "name": "Panamanian balboa",
+        "symbol": "B/."
+      },
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 4064780,
+    "area": 75417,
+    "capital": [
+      "Panama City"
+    ],
+    "languages": {
+      "spa": "Spanish"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "612": {
+    "cca3": "PCN",
+    "ccn3": "612",
+    "name_en": "Pitcairn Islands",
+    "name_sk": "Pitcairnove ostrovy",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "borders": [],
+    "currencies": {
+      "NZD": {
+        "name": "New Zealand dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 35,
+    "area": 47,
+    "capital": [
+      "Adamstown"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "604": {
+    "cca3": "PER",
+    "ccn3": "604",
+    "name_en": "Peru",
+    "name_sk": "Peru",
+    "region": "Americas",
+    "subregion": "South America",
+    "borders": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "COL",
+      "ECU"
+    ],
+    "currencies": {
+      "PEN": {
+        "name": "Peruvian sol",
+        "symbol": "S/ "
+      }
+    },
+    "landlocked": false,
+    "population": 34350244,
+    "area": 1285216,
+    "capital": [
+      "Lima"
+    ],
+    "languages": {
+      "aym": "Aymara",
+      "que": "Quechua",
+      "spa": "Spanish"
+    },
+    "continents": [
+      "South America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "608": {
+    "cca3": "PHL",
+    "ccn3": "608",
+    "name_en": "Philippines",
+    "name_sk": "Filipíny",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "borders": [],
+    "currencies": {
+      "PHP": {
+        "name": "Philippine peso",
+        "symbol": "₱"
+      }
+    },
+    "landlocked": false,
+    "population": 114123600,
+    "area": 342353,
+    "capital": [
+      "Manila"
+    ],
+    "languages": {
+      "eng": "English",
+      "fil": "Filipino"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "585": {
+    "cca3": "PLW",
+    "ccn3": "585",
+    "name_en": "Palau",
+    "name_sk": "Palau",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "borders": [],
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 16733,
+    "area": 459,
+    "capital": [
+      "Ngerulmud"
+    ],
+    "languages": {
+      "eng": "English",
+      "pau": "Palauan"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "598": {
+    "cca3": "PNG",
+    "ccn3": "598",
+    "name_en": "Papua New Guinea",
+    "name_sk": "Papua-Nová Guinea",
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "borders": [
+      "IDN"
+    ],
+    "currencies": {
+      "PGK": {
+        "name": "Papua New Guinean kina",
+        "symbol": "K"
+      }
+    },
+    "landlocked": false,
+    "population": 11781559,
+    "area": 462840,
+    "capital": [
+      "Port Moresby"
+    ],
+    "languages": {
+      "eng": "English",
+      "hmo": "Hiri Motu",
+      "tpi": "Tok Pisin"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "616": {
+    "cca3": "POL",
+    "ccn3": "616",
+    "name_en": "Poland",
+    "name_sk": "Poľsko",
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "borders": [
+      "BLR",
+      "CZE",
+      "DEU",
+      "LTU",
+      "RUS",
+      "SVK",
+      "UKR"
+    ],
+    "currencies": {
+      "PLN": {
+        "name": "Polish złoty",
+        "symbol": "zł"
+      }
+    },
+    "landlocked": false,
+    "population": 37392000,
+    "area": 312679,
+    "capital": [
+      "Warsaw"
+    ],
+    "languages": {
+      "pol": "Polish"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "630": {
+    "cca3": "PRI",
+    "ccn3": "630",
+    "name_en": "Puerto Rico",
+    "name_sk": "Portoriko",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [],
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 3203295,
+    "area": 8870,
+    "capital": [
+      "San Juan"
+    ],
+    "languages": {
+      "eng": "English",
+      "spa": "Spanish"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "408": {
+    "cca3": "PRK",
+    "ccn3": "408",
+    "name_en": "North Korea",
+    "name_sk": "Severná Kórea",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "borders": [
+      "CHN",
+      "KOR",
+      "RUS"
+    ],
+    "currencies": {
+      "KPW": {
+        "name": "North Korean won",
+        "symbol": "₩"
+      }
+    },
+    "landlocked": false,
+    "population": 25950000,
+    "area": 120538,
+    "capital": [
+      "Pyongyang"
+    ],
+    "languages": {
+      "kor": "Korean"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "620": {
+    "cca3": "PRT",
+    "ccn3": "620",
+    "name_en": "Portugal",
+    "name_sk": "Portugalsko",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "borders": [
+      "ESP"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 10749635,
+    "area": 92090,
+    "capital": [
+      "Lisbon"
+    ],
+    "languages": {
+      "por": "Portuguese"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "600": {
+    "cca3": "PRY",
+    "ccn3": "600",
+    "name_en": "Paraguay",
+    "name_sk": "Paraguaj",
+    "region": "Americas",
+    "subregion": "South America",
+    "borders": [
+      "ARG",
+      "BOL",
+      "BRA"
+    ],
+    "currencies": {
+      "PYG": {
+        "name": "Paraguayan guaraní",
+        "symbol": "₲"
+      }
+    },
+    "landlocked": true,
+    "population": 6109644,
+    "area": 406752,
+    "capital": [
+      "Asunción"
+    ],
+    "languages": {
+      "grn": "Guaraní",
+      "spa": "Spanish"
+    },
+    "continents": [
+      "South America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "275": {
+    "cca3": "PSE",
+    "ccn3": "275",
+    "name_en": "Palestine",
+    "name_sk": "Palestína",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "borders": [
+      "ISR",
+      "EGY",
+      "JOR"
+    ],
+    "currencies": {
+      "EGP": {
+        "name": "Egyptian pound",
+        "symbol": "E£"
+      },
+      "ILS": {
+        "name": "Israeli new shekel",
+        "symbol": "₪"
+      },
+      "JOD": {
+        "name": "Jordanian dinar",
+        "symbol": "JD"
+      }
+    },
+    "landlocked": false,
+    "population": 5483450,
+    "area": 6220,
+    "capital": [
+      "Ramallah",
+      "Jerusalem"
+    ],
+    "languages": {
+      "ara": "Arabic"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "258": {
+    "cca3": "PYF",
+    "ccn3": "258",
+    "name_en": "French Polynesia",
+    "name_sk": "Francúzska Polynézia",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "borders": [],
+    "currencies": {
+      "XPF": {
+        "name": "CFP franc",
+        "symbol": "₣"
+      }
+    },
+    "landlocked": false,
+    "population": 279500,
+    "area": 4167,
+    "capital": [
+      "Papeetē"
+    ],
+    "languages": {
+      "fra": "French"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "634": {
+    "cca3": "QAT",
+    "ccn3": "634",
+    "name_en": "Qatar",
+    "name_sk": "Katar",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "borders": [
+      "SAU"
+    ],
+    "currencies": {
+      "QAR": {
+        "name": "Qatari riyal",
+        "symbol": "ر.ق"
+      }
+    },
+    "landlocked": false,
+    "population": 3173024,
+    "area": 11586,
+    "capital": [
+      "Doha"
+    ],
+    "languages": {
+      "ara": "Arabic"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "638": {
+    "cca3": "REU",
+    "ccn3": "638",
+    "name_en": "Réunion",
+    "name_sk": "Réunion",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "borders": [],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 896175,
+    "area": 2511,
+    "capital": [
+      "Saint-Denis"
+    ],
+    "languages": {
+      "fra": "French"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "642": {
+    "cca3": "ROU",
+    "ccn3": "642",
+    "name_en": "Romania",
+    "name_sk": "Rumunsko",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "borders": [
+      "BGR",
+      "HUN",
+      "MDA",
+      "SRB",
+      "UKR"
+    ],
+    "currencies": {
+      "RON": {
+        "name": "Romanian leu",
+        "symbol": "lei"
+      }
+    },
+    "landlocked": false,
+    "population": 19036031,
+    "area": 238391,
+    "capital": [
+      "Bucharest"
+    ],
+    "languages": {
+      "ron": "Romanian"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "643": {
+    "cca3": "RUS",
+    "ccn3": "643",
+    "name_en": "Russia",
+    "name_sk": "Rusko",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "borders": [
+      "AZE",
+      "BLR",
+      "CHN",
+      "EST",
+      "FIN",
+      "GEO",
+      "KAZ",
+      "PRK",
+      "LVA",
+      "LTU",
+      "MNG",
+      "NOR",
+      "POL",
+      "UKR"
+    ],
+    "currencies": {
+      "RUB": {
+        "name": "Russian ruble",
+        "symbol": "₽"
+      }
+    },
+    "landlocked": false,
+    "population": 146028325,
+    "area": 17098246,
+    "capital": [
+      "Moscow"
+    ],
+    "languages": {
+      "rus": "Russian"
+    },
+    "continents": [
+      "Europe",
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "646": {
+    "cca3": "RWA",
+    "ccn3": "646",
+    "name_en": "Rwanda",
+    "name_sk": "Rwanda",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "borders": [
+      "BDI",
+      "COD",
+      "TZA",
+      "UGA"
+    ],
+    "currencies": {
+      "RWF": {
+        "name": "Rwandan franc",
+        "symbol": "Fr"
+      }
+    },
+    "landlocked": true,
+    "population": 14104969,
+    "area": 26338,
+    "capital": [
+      "Kigali"
+    ],
+    "languages": {
+      "eng": "English",
+      "fra": "French",
+      "kin": "Kinyarwanda"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "682": {
+    "cca3": "SAU",
+    "ccn3": "682",
+    "name_en": "Saudi Arabia",
+    "name_sk": "Saudská Arábia",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "borders": [
+      "IRQ",
+      "JOR",
+      "KWT",
+      "OMN",
+      "QAT",
+      "ARE",
+      "YEM"
+    ],
+    "currencies": {
+      "SAR": {
+        "name": "Saudi riyal",
+        "symbol": "ر.س"
+      }
+    },
+    "landlocked": false,
+    "population": 35300280,
+    "area": 2149690,
+    "capital": [
+      "Riyadh"
+    ],
+    "languages": {
+      "ara": "Arabic"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "729": {
+    "cca3": "SDN",
+    "ccn3": "729",
+    "name_en": "Sudan",
+    "name_sk": "Sudán",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "borders": [
+      "CAF",
+      "TCD",
+      "EGY",
+      "ERI",
+      "ETH",
+      "LBY",
+      "SSD"
+    ],
+    "currencies": {
+      "SDG": {
+        "name": "Sudanese pound",
+        "symbol": "ج.س"
+      }
+    },
+    "landlocked": false,
+    "population": 51662000,
+    "area": 1886068,
+    "capital": [
+      "Khartoum"
+    ],
+    "languages": {
+      "ara": "Arabic",
+      "eng": "English"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "686": {
+    "cca3": "SEN",
+    "ccn3": "686",
+    "name_en": "Senegal",
+    "name_sk": "Senegal",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "borders": [
+      "GMB",
+      "GIN",
+      "GNB",
+      "MLI",
+      "MRT"
+    ],
+    "currencies": {
+      "XOF": {
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "landlocked": false,
+    "population": 18593258,
+    "area": 196722,
+    "capital": [
+      "Dakar"
+    ],
+    "languages": {
+      "fra": "French"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "702": {
+    "cca3": "SGP",
+    "ccn3": "702",
+    "name_en": "Singapore",
+    "name_sk": "Singapur",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "borders": [],
+    "currencies": {
+      "SGD": {
+        "name": "Singapore dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 6110200,
+    "area": 710,
+    "capital": [
+      "Singapore"
+    ],
+    "languages": {
+      "eng": "English",
+      "zho": "Chinese",
+      "msa": "Malay",
+      "tam": "Tamil"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "239": {
+    "cca3": "SGS",
+    "ccn3": "239",
+    "name_en": "South Georgia",
+    "name_sk": "Južná Georgia a Južné Sandwichove ostrovy",
+    "region": "Antarctic",
+    "subregion": "",
+    "borders": [],
+    "currencies": {
+      "GBP": {
+        "name": "British pound",
+        "symbol": "£"
+      }
+    },
+    "landlocked": false,
+    "population": 0,
+    "area": 3903,
+    "capital": [
+      "King Edward Point"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "Antarctica"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "744": {
+    "cca3": "SJM",
+    "ccn3": "744",
+    "name_en": "Svalbard and Jan Mayen",
+    "name_sk": "Svalbard a Jan Mayen",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "borders": [],
+    "currencies": {
+      "NOK": {
+        "name": "krone",
+        "symbol": "kr"
+      }
+    },
+    "landlocked": false,
+    "population": 2530,
+    "area": 61399,
+    "capital": [
+      "Longyearbyen"
+    ],
+    "languages": {
+      "nor": "Norwegian"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "090": {
+    "cca3": "SLB",
+    "ccn3": "090",
+    "name_en": "Solomon Islands",
+    "name_sk": "Salomonove ostrovy",
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "borders": [],
+    "currencies": {
+      "SBD": {
+        "name": "Solomon Islands dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 750325,
+    "area": 28896,
+    "capital": [
+      "Honiara"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "694": {
+    "cca3": "SLE",
+    "ccn3": "694",
+    "name_en": "Sierra Leone",
+    "name_sk": "Sierra Leone",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "borders": [
+      "GIN",
+      "LBR"
+    ],
+    "currencies": {
+      "SLE": {
+        "name": "Leone",
+        "symbol": "Le"
+      }
+    },
+    "landlocked": false,
+    "population": 9077691,
+    "area": 71740,
+    "capital": [
+      "Freetown"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "222": {
+    "cca3": "SLV",
+    "ccn3": "222",
+    "name_en": "El Salvador",
+    "name_sk": "Salvádor",
+    "region": "Americas",
+    "subregion": "Central America",
+    "borders": [
+      "GTM",
+      "HND"
+    ],
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 6029976,
+    "area": 21041,
+    "capital": [
+      "San Salvador"
+    ],
+    "languages": {
+      "spa": "Spanish"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "674": {
+    "cca3": "SMR",
+    "ccn3": "674",
+    "name_en": "San Marino",
+    "name_sk": "San Maríno",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "borders": [
+      "ITA"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": true,
+    "population": 34132,
+    "area": 61,
+    "capital": [
+      "City of San Marino"
+    ],
+    "languages": {
+      "ita": "Italian"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "706": {
+    "cca3": "SOM",
+    "ccn3": "706",
+    "name_en": "Somalia",
+    "name_sk": "Somálsko",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "borders": [
+      "DJI",
+      "ETH",
+      "KEN"
+    ],
+    "currencies": {
+      "SOS": {
+        "name": "Somali shilling",
+        "symbol": "Sh"
+      }
+    },
+    "landlocked": false,
+    "population": 19655000,
+    "area": 637657,
+    "capital": [
+      "Mogadishu"
+    ],
+    "languages": {
+      "ara": "Arabic",
+      "som": "Somali"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "666": {
+    "cca3": "SPM",
+    "ccn3": "666",
+    "name_en": "Saint Pierre and Miquelon",
+    "name_sk": "Saint Pierre a Miquelon",
+    "region": "Americas",
+    "subregion": "North America",
+    "borders": [],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 5819,
+    "area": 242,
+    "capital": [
+      "Saint-Pierre"
+    ],
+    "languages": {
+      "fra": "French"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "688": {
+    "cca3": "SRB",
+    "ccn3": "688",
+    "name_en": "Serbia",
+    "name_sk": "Srbsko",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "borders": [
+      "BIH",
+      "BGR",
+      "HRV",
+      "HUN",
+      "UNK",
+      "MKD",
+      "MNE",
+      "ROU"
+    ],
+    "currencies": {
+      "RSD": {
+        "name": "Serbian dinar",
+        "symbol": "дин."
+      }
+    },
+    "landlocked": true,
+    "population": 6567783,
+    "area": 77589,
+    "capital": [
+      "Belgrade"
+    ],
+    "languages": {
+      "srp": "Serbian"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "728": {
+    "cca3": "SSD",
+    "ccn3": "728",
+    "name_en": "South Sudan",
+    "name_sk": "Južný Sudán",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "borders": [
+      "CAF",
+      "COD",
+      "ETH",
+      "KEN",
+      "SDN",
+      "UGA"
+    ],
+    "currencies": {
+      "SSP": {
+        "name": "South Sudanese pound",
+        "symbol": "£"
+      }
+    },
+    "landlocked": true,
+    "population": 15786898,
+    "area": 619745,
+    "capital": [
+      "Juba"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "678": {
+    "cca3": "STP",
+    "ccn3": "678",
+    "name_en": "São Tomé and Príncipe",
+    "name_sk": "Svätý Tomáš a Princov ostrov",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "borders": [],
+    "currencies": {
+      "STN": {
+        "name": "São Tomé and Príncipe dobra",
+        "symbol": "Db"
+      }
+    },
+    "landlocked": false,
+    "population": 209607,
+    "area": 964,
+    "capital": [
+      "São Tomé"
+    ],
+    "languages": {
+      "por": "Portuguese"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "740": {
+    "cca3": "SUR",
+    "ccn3": "740",
+    "name_en": "Suriname",
+    "name_sk": "Surinam",
+    "region": "Americas",
+    "subregion": "South America",
+    "borders": [
+      "BRA",
+      "GUF",
+      "GUY"
+    ],
+    "currencies": {
+      "SRD": {
+        "name": "Surinamese dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 616500,
+    "area": 163820,
+    "capital": [
+      "Paramaribo"
+    ],
+    "languages": {
+      "nld": "Dutch"
+    },
+    "continents": [
+      "South America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "703": {
+    "cca3": "SVK",
+    "ccn3": "703",
+    "name_en": "Slovakia",
+    "name_sk": "Slovensko",
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "borders": [
+      "AUT",
+      "CZE",
+      "HUN",
+      "POL",
+      "UKR"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": true,
+    "population": 5413813,
+    "area": 49037,
+    "capital": [
+      "Bratislava"
+    ],
+    "languages": {
+      "slk": "Slovak"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "705": {
+    "cca3": "SVN",
+    "ccn3": "705",
+    "name_en": "Slovenia",
+    "name_sk": "Slovinsko",
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "borders": [
+      "AUT",
+      "HRV",
+      "ITA",
+      "HUN"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": false,
+    "population": 2130638,
+    "area": 20273,
+    "capital": [
+      "Ljubljana"
+    ],
+    "languages": {
+      "slv": "Slovene"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "752": {
+    "cca3": "SWE",
+    "ccn3": "752",
+    "name_en": "Sweden",
+    "name_sk": "Švédsko",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "borders": [
+      "FIN",
+      "NOR"
+    ],
+    "currencies": {
+      "SEK": {
+        "name": "Swedish krona",
+        "symbol": "kr"
+      }
+    },
+    "landlocked": false,
+    "population": 10605098,
+    "area": 450295,
+    "capital": [
+      "Stockholm"
+    ],
+    "languages": {
+      "swe": "Swedish"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "748": {
+    "cca3": "SWZ",
+    "ccn3": "748",
+    "name_en": "Eswatini",
+    "name_sk": "Svazijsko",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "borders": [
+      "MOZ",
+      "ZAF"
+    ],
+    "currencies": {
+      "SZL": {
+        "name": "Swazi lilangeni",
+        "symbol": "L"
+      },
+      "ZAR": {
+        "name": "South African rand",
+        "symbol": "R"
+      }
+    },
+    "landlocked": true,
+    "population": 1235549,
+    "area": 17364,
+    "capital": [
+      "Mbabane"
+    ],
+    "languages": {
+      "eng": "English",
+      "ssw": "Swazi"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "534": {
+    "cca3": "SXM",
+    "ccn3": "534",
+    "name_en": "Sint Maarten",
+    "name_sk": "Sint Maarten",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [
+      "MAF"
+    ],
+    "currencies": {
+      "ANG": {
+        "name": "Netherlands Antillean guilder",
+        "symbol": "ƒ"
+      }
+    },
+    "landlocked": false,
+    "population": 41349,
+    "area": 34,
+    "capital": [
+      "Philipsburg"
+    ],
+    "languages": {
+      "eng": "English",
+      "fra": "French",
+      "nld": "Dutch"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "690": {
+    "cca3": "SYC",
+    "ccn3": "690",
+    "name_en": "Seychelles",
+    "name_sk": "Seychely",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "borders": [],
+    "currencies": {
+      "SCR": {
+        "name": "Seychellois rupee",
+        "symbol": "₨"
+      }
+    },
+    "landlocked": false,
+    "population": 122729,
+    "area": 452,
+    "capital": [
+      "Victoria"
+    ],
+    "languages": {
+      "crs": "Seychellois Creole",
+      "eng": "English",
+      "fra": "French"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "760": {
+    "cca3": "SYR",
+    "ccn3": "760",
+    "name_en": "Syria",
+    "name_sk": "Sýria",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "borders": [
+      "IRQ",
+      "ISR",
+      "JOR",
+      "LBN",
+      "TUR"
+    ],
+    "currencies": {
+      "SYP": {
+        "name": "Syrian pound",
+        "symbol": "£"
+      }
+    },
+    "landlocked": false,
+    "population": 25620000,
+    "area": 185180,
+    "capital": [
+      "Damascus"
+    ],
+    "languages": {
+      "ara": "Arabic"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "796": {
+    "cca3": "TCA",
+    "ccn3": "796",
+    "name_en": "Turks and Caicos Islands",
+    "name_sk": "Turks a Caicos",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [],
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 50828,
+    "area": 948,
+    "capital": [
+      "Cockburn Town"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "148": {
+    "cca3": "TCD",
+    "ccn3": "148",
+    "name_en": "Chad",
+    "name_sk": "Čad",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "borders": [
+      "CMR",
+      "CAF",
+      "LBY",
+      "NER",
+      "NGA",
+      "SDN"
+    ],
+    "currencies": {
+      "XAF": {
+        "name": "Central African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "landlocked": true,
+    "population": 19340757,
+    "area": 1284000,
+    "capital": [
+      "N'Djamena"
+    ],
+    "languages": {
+      "ara": "Arabic",
+      "fra": "French"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "768": {
+    "cca3": "TGO",
+    "ccn3": "768",
+    "name_en": "Togo",
+    "name_sk": "Togo",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "borders": [
+      "BEN",
+      "BFA",
+      "GHA"
+    ],
+    "currencies": {
+      "XOF": {
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "landlocked": false,
+    "population": 8095498,
+    "area": 56785,
+    "capital": [
+      "Lomé"
+    ],
+    "languages": {
+      "fra": "French"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "764": {
+    "cca3": "THA",
+    "ccn3": "764",
+    "name_en": "Thailand",
+    "name_sk": "Thajsko",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "borders": [
+      "MMR",
+      "KHM",
+      "LAO",
+      "MYS"
+    ],
+    "currencies": {
+      "THB": {
+        "name": "Thai baht",
+        "symbol": "฿"
+      }
+    },
+    "landlocked": false,
+    "population": 65859640,
+    "area": 513120,
+    "capital": [
+      "Bangkok"
+    ],
+    "languages": {
+      "tha": "Thai"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "762": {
+    "cca3": "TJK",
+    "ccn3": "762",
+    "name_en": "Tajikistan",
+    "name_sk": "Taǆikistan",
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "borders": [
+      "AFG",
+      "CHN",
+      "KGZ",
+      "UZB"
+    ],
+    "currencies": {
+      "TJS": {
+        "name": "Tajikistani somoni",
+        "symbol": "ЅМ"
+      }
+    },
+    "landlocked": true,
+    "population": 10499000,
+    "area": 143100,
+    "capital": [
+      "Dushanbe"
+    ],
+    "languages": {
+      "rus": "Russian",
+      "tgk": "Tajik"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "772": {
+    "cca3": "TKL",
+    "ccn3": "772",
+    "name_en": "Tokelau",
+    "name_sk": "Tokelau",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "borders": [],
+    "currencies": {
+      "NZD": {
+        "name": "New Zealand dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 2608,
+    "area": 12,
+    "capital": [
+      "Fakaofo"
+    ],
+    "languages": {
+      "eng": "English",
+      "smo": "Samoan",
+      "tkl": "Tokelauan"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "795": {
+    "cca3": "TKM",
+    "ccn3": "795",
+    "name_en": "Turkmenistan",
+    "name_sk": "Turkménsko",
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "borders": [
+      "AFG",
+      "IRN",
+      "KAZ",
+      "UZB"
+    ],
+    "currencies": {
+      "TMT": {
+        "name": "Turkmenistan manat",
+        "symbol": "m"
+      }
+    },
+    "landlocked": true,
+    "population": 7057841,
+    "area": 488100,
+    "capital": [
+      "Ashgabat"
+    ],
+    "languages": {
+      "rus": "Russian",
+      "tuk": "Turkmen"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "626": {
+    "cca3": "TLS",
+    "ccn3": "626",
+    "name_en": "Timor-Leste",
+    "name_sk": "Východný Timor",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "borders": [
+      "IDN"
+    ],
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 1391221,
+    "area": 14874,
+    "capital": [
+      "Dili"
+    ],
+    "languages": {
+      "por": "Portuguese",
+      "tet": "Tetum"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "776": {
+    "cca3": "TON",
+    "ccn3": "776",
+    "name_en": "Tonga",
+    "name_sk": "Tonga",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "borders": [],
+    "currencies": {
+      "TOP": {
+        "name": "Tongan paʻanga",
+        "symbol": "T$"
+      }
+    },
+    "landlocked": false,
+    "population": 100179,
+    "area": 747,
+    "capital": [
+      "Nuku'alofa"
+    ],
+    "languages": {
+      "eng": "English",
+      "ton": "Tongan"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "780": {
+    "cca3": "TTO",
+    "ccn3": "780",
+    "name_en": "Trinidad and Tobago",
+    "name_sk": "Trinidad a Tobago",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [],
+    "currencies": {
+      "TTD": {
+        "name": "Trinidad and Tobago dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 1367764,
+    "area": 5130,
+    "capital": [
+      "Port of Spain"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "788": {
+    "cca3": "TUN",
+    "ccn3": "788",
+    "name_en": "Tunisia",
+    "name_sk": "Tunisko",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "borders": [
+      "DZA",
+      "LBY"
+    ],
+    "currencies": {
+      "TND": {
+        "name": "Tunisian dinar",
+        "symbol": "د.ت"
+      }
+    },
+    "landlocked": false,
+    "population": 11972169,
+    "area": 163610,
+    "capital": [
+      "Tunis"
+    ],
+    "languages": {
+      "ara": "Arabic"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "792": {
+    "cca3": "TUR",
+    "ccn3": "792",
+    "name_en": "Turkey",
+    "name_sk": "Turecko",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "borders": [
+      "ARM",
+      "AZE",
+      "BGR",
+      "GEO",
+      "GRC",
+      "IRN",
+      "IRQ",
+      "SYR"
+    ],
+    "currencies": {
+      "TRY": {
+        "name": "Turkish lira",
+        "symbol": "₺"
+      }
+    },
+    "landlocked": false,
+    "population": 85664944,
+    "area": 783562,
+    "capital": [
+      "Ankara"
+    ],
+    "languages": {
+      "tur": "Turkish"
+    },
+    "continents": [
+      "Europe",
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "798": {
+    "cca3": "TUV",
+    "ccn3": "798",
+    "name_en": "Tuvalu",
+    "name_sk": "Tuvalu",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "borders": [],
+    "currencies": {
+      "AUD": {
+        "name": "Australian dollar",
+        "symbol": "$"
+      },
+      "TVD": {
+        "name": "Tuvaluan dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 10643,
+    "area": 26,
+    "capital": [
+      "Funafuti"
+    ],
+    "languages": {
+      "eng": "English",
+      "tvl": "Tuvaluan"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "158": {
+    "cca3": "TWN",
+    "ccn3": "158",
+    "name_en": "Taiwan",
+    "name_sk": "Taiwan",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "borders": [],
+    "currencies": {
+      "TWD": {
+        "name": "New Taiwan dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 23317031,
+    "area": 36197,
+    "capital": [
+      "Taipei"
+    ],
+    "languages": {
+      "zho": "Chinese"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "834": {
+    "cca3": "TZA",
+    "ccn3": "834",
+    "name_en": "Tanzania",
+    "name_sk": "Tanzánia",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "borders": [
+      "BDI",
+      "COD",
+      "KEN",
+      "MWI",
+      "MOZ",
+      "RWA",
+      "UGA",
+      "ZMB"
+    ],
+    "currencies": {
+      "TZS": {
+        "name": "Tanzanian shilling",
+        "symbol": "Sh"
+      }
+    },
+    "landlocked": false,
+    "population": 68153004,
+    "area": 947303,
+    "capital": [
+      "Dodoma"
+    ],
+    "languages": {
+      "eng": "English",
+      "swa": "Swahili"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "800": {
+    "cca3": "UGA",
+    "ccn3": "800",
+    "name_en": "Uganda",
+    "name_sk": "Uganda",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "borders": [
+      "COD",
+      "KEN",
+      "RWA",
+      "SSD",
+      "TZA"
+    ],
+    "currencies": {
+      "UGX": {
+        "name": "Ugandan shilling",
+        "symbol": "Sh"
+      }
+    },
+    "landlocked": true,
+    "population": 45905417,
+    "area": 241550,
+    "capital": [
+      "Kampala"
+    ],
+    "languages": {
+      "eng": "English",
+      "swa": "Swahili"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "804": {
+    "cca3": "UKR",
+    "ccn3": "804",
+    "name_en": "Ukraine",
+    "name_sk": "Ukrajina",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "borders": [
+      "BLR",
+      "HUN",
+      "MDA",
+      "POL",
+      "ROU",
+      "RUS",
+      "SVK"
+    ],
+    "currencies": {
+      "UAH": {
+        "name": "Ukrainian hryvnia",
+        "symbol": "₴"
+      }
+    },
+    "landlocked": false,
+    "population": 32862000,
+    "area": 603550,
+    "capital": [
+      "Kyiv"
+    ],
+    "languages": {
+      "ukr": "Ukrainian"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "581": {
+    "cca3": "UMI",
+    "ccn3": "581",
+    "name_en": "United States Minor Outlying Islands",
+    "name_sk": "Menšie odľahlé ostrovy USA",
+    "region": "Americas",
+    "subregion": "North America",
+    "borders": [],
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 0,
+    "area": 34.2,
+    "capital": [
+      "Washington DC"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "858": {
+    "cca3": "URY",
+    "ccn3": "858",
+    "name_en": "Uruguay",
+    "name_sk": "Uruguaj",
+    "region": "Americas",
+    "subregion": "South America",
+    "borders": [
+      "ARG",
+      "BRA"
+    ],
+    "currencies": {
+      "UYU": {
+        "name": "Uruguayan peso",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 3499451,
+    "area": 181034,
+    "capital": [
+      "Montevideo"
+    ],
+    "languages": {
+      "spa": "Spanish"
+    },
+    "continents": [
+      "South America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "840": {
+    "cca3": "USA",
+    "ccn3": "840",
+    "name_en": "United States",
+    "name_sk": "Spojené štáty americké",
+    "region": "Americas",
+    "subregion": "North America",
+    "borders": [
+      "CAN",
+      "MEX"
+    ],
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 340110988,
+    "area": 9525067,
+    "capital": [
+      "Washington, D.C."
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "860": {
+    "cca3": "UZB",
+    "ccn3": "860",
+    "name_en": "Uzbekistan",
+    "name_sk": "Uzbekistan",
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "borders": [
+      "AFG",
+      "KAZ",
+      "KGZ",
+      "TJK",
+      "TKM"
+    ],
+    "currencies": {
+      "UZS": {
+        "name": "Uzbekistani soʻm",
+        "symbol": "so'm"
+      }
+    },
+    "landlocked": true,
+    "population": 37859698,
+    "area": 447400,
+    "capital": [
+      "Tashkent"
+    ],
+    "languages": {
+      "rus": "Russian",
+      "uzb": "Uzbek"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "336": {
+    "cca3": "VAT",
+    "ccn3": "336",
+    "name_en": "Vatican City",
+    "name_sk": "Vatikán",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "borders": [
+      "ITA"
+    ],
+    "currencies": {
+      "EUR": {
+        "name": "euro",
+        "symbol": "€"
+      }
+    },
+    "landlocked": true,
+    "population": 882,
+    "area": 0.49,
+    "capital": [
+      "Vatican City"
+    ],
+    "languages": {
+      "ita": "Italian",
+      "lat": "Latin"
+    },
+    "continents": [
+      "Europe"
+    ],
+    "independent": true,
+    "unMember": false
+  },
+  "670": {
+    "cca3": "VCT",
+    "ccn3": "670",
+    "name_en": "Saint Vincent and the Grenadines",
+    "name_sk": "Svätý Vincent a Grenadíny",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [],
+    "currencies": {
+      "XCD": {
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 110872,
+    "area": 389,
+    "capital": [
+      "Kingstown"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "862": {
+    "cca3": "VEN",
+    "ccn3": "862",
+    "name_en": "Venezuela",
+    "name_sk": "Venezuela",
+    "region": "Americas",
+    "subregion": "South America",
+    "borders": [
+      "BRA",
+      "COL",
+      "GUY"
+    ],
+    "currencies": {
+      "VES": {
+        "name": "Venezuelan bolívar soberano",
+        "symbol": "Bs.S."
+      }
+    },
+    "landlocked": false,
+    "population": 28517000,
+    "area": 916445,
+    "capital": [
+      "Caracas"
+    ],
+    "languages": {
+      "spa": "Spanish"
+    },
+    "continents": [
+      "South America"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "092": {
+    "cca3": "VGB",
+    "ccn3": "092",
+    "name_en": "British Virgin Islands",
+    "name_sk": "Panenské ostrovy",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [],
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 39471,
+    "area": 151,
+    "capital": [
+      "Road Town"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "850": {
+    "cca3": "VIR",
+    "ccn3": "850",
+    "name_en": "United States Virgin Islands",
+    "name_sk": "Americké Panenské ostrovy",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "borders": [],
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": false,
+    "population": 87146,
+    "area": 347,
+    "capital": [
+      "Charlotte Amalie"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "North America"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "704": {
+    "cca3": "VNM",
+    "ccn3": "704",
+    "name_en": "Vietnam",
+    "name_sk": "Vietnam",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "borders": [
+      "KHM",
+      "CHN",
+      "LAO"
+    ],
+    "currencies": {
+      "VND": {
+        "name": "Vietnamese đồng",
+        "symbol": "₫"
+      }
+    },
+    "landlocked": false,
+    "population": 101343800,
+    "area": 331212,
+    "capital": [
+      "Hanoi"
+    ],
+    "languages": {
+      "vie": "Vietnamese"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "548": {
+    "cca3": "VUT",
+    "ccn3": "548",
+    "name_en": "Vanuatu",
+    "name_sk": "Vanuatu",
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "borders": [],
+    "currencies": {
+      "VUV": {
+        "name": "Vanuatu vatu",
+        "symbol": "Vt"
+      }
+    },
+    "landlocked": false,
+    "population": 321409,
+    "area": 12189,
+    "capital": [
+      "Port Vila"
+    ],
+    "languages": {
+      "bis": "Bislama",
+      "eng": "English",
+      "fra": "French"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "876": {
+    "cca3": "WLF",
+    "ccn3": "876",
+    "name_en": "Wallis and Futuna",
+    "name_sk": "Wallis a Futuna",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "borders": [],
+    "currencies": {
+      "XPF": {
+        "name": "CFP franc",
+        "symbol": "₣"
+      }
+    },
+    "landlocked": false,
+    "population": 11620,
+    "area": 142,
+    "capital": [
+      "Mata-Utu"
+    ],
+    "languages": {
+      "fra": "French"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": false,
+    "unMember": false
+  },
+  "882": {
+    "cca3": "WSM",
+    "ccn3": "882",
+    "name_en": "Samoa",
+    "name_sk": "Samoa",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "borders": [],
+    "currencies": {
+      "WST": {
+        "name": "Samoan tālā",
+        "symbol": "T"
+      }
+    },
+    "landlocked": false,
+    "population": 205557,
+    "area": 2842,
+    "capital": [
+      "Apia"
+    ],
+    "languages": {
+      "eng": "English",
+      "smo": "Samoan"
+    },
+    "continents": [
+      "Oceania"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "887": {
+    "cca3": "YEM",
+    "ccn3": "887",
+    "name_en": "Yemen",
+    "name_sk": "Jemen",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "borders": [
+      "OMN",
+      "SAU"
+    ],
+    "currencies": {
+      "YER": {
+        "name": "Yemeni rial",
+        "symbol": "﷼"
+      }
+    },
+    "landlocked": false,
+    "population": 32684503,
+    "area": 527968,
+    "capital": [
+      "Sana'a"
+    ],
+    "languages": {
+      "ara": "Arabic"
+    },
+    "continents": [
+      "Asia"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "710": {
+    "cca3": "ZAF",
+    "ccn3": "710",
+    "name_en": "South Africa",
+    "name_sk": "Južná Afrika",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "borders": [
+      "BWA",
+      "LSO",
+      "MOZ",
+      "NAM",
+      "SWZ",
+      "ZWE"
+    ],
+    "currencies": {
+      "ZAR": {
+        "name": "South African rand",
+        "symbol": "R"
+      }
+    },
+    "landlocked": false,
+    "population": 63100945,
+    "area": 1221037,
+    "capital": [
+      "Pretoria",
+      "Bloemfontein",
+      "Cape Town"
+    ],
+    "languages": {
+      "afr": "Afrikaans",
+      "eng": "English",
+      "nbl": "Southern Ndebele",
+      "nso": "Northern Sotho",
+      "sot": "Southern Sotho",
+      "ssw": "Swazi",
+      "tsn": "Tswana",
+      "tso": "Tsonga",
+      "ven": "Venda",
+      "xho": "Xhosa",
+      "zul": "Zulu"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "894": {
+    "cca3": "ZMB",
+    "ccn3": "894",
+    "name_en": "Zambia",
+    "name_sk": "Zambia",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "borders": [
+      "AGO",
+      "BWA",
+      "COD",
+      "MWI",
+      "MOZ",
+      "NAM",
+      "TZA",
+      "ZWE"
+    ],
+    "currencies": {
+      "ZMW": {
+        "name": "Zambian kwacha",
+        "symbol": "ZK"
+      }
+    },
+    "landlocked": true,
+    "population": 19693423,
+    "area": 752612,
+    "capital": [
+      "Lusaka"
+    ],
+    "languages": {
+      "eng": "English"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  },
+  "716": {
+    "cca3": "ZWE",
+    "ccn3": "716",
+    "name_en": "Zimbabwe",
+    "name_sk": "Zimbabwe",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "borders": [
+      "BWA",
+      "MOZ",
+      "ZAF",
+      "ZMB"
+    ],
+    "currencies": {
+      "ZWL": {
+        "name": "Zimbabwean dollar",
+        "symbol": "$"
+      }
+    },
+    "landlocked": true,
+    "population": 17073087,
+    "area": 390757,
+    "capital": [
+      "Harare"
+    ],
+    "languages": {
+      "bwg": "Chibarwe",
+      "eng": "English",
+      "kck": "Kalanga",
+      "khi": "Khoisan",
+      "ndc": "Ndau",
+      "nde": "Northern Ndebele",
+      "nya": "Chewa",
+      "sna": "Shona",
+      "sot": "Sotho",
+      "toi": "Tonga",
+      "tsn": "Tswana",
+      "tso": "Tsonga",
+      "ven": "Venda",
+      "xho": "Xhosa",
+      "zib": "Zimbabwean Sign Language"
+    },
+    "continents": [
+      "Africa"
+    ],
+    "independent": true,
+    "unMember": true
+  }
+}

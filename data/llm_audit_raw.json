@@ -1,0 +1,1803 @@
+{
+  "e1_c01_euro": {
+    "en": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Estimate subjective geographic familiarity for a general global English-speaking trivia player. For this clue, tier 1 means the most obvious/common answer a player thinks of first; tier 5 means the most obscure or farflung. Use and distribute candidates across the full 1-to-5 scale. Return exactly one rating for every provided ccn3, with no other countries.\nClue: Which countries use the euro?\n\nCountries to rate (JSON):\n[{\"name\":\"Austria\",\"ccn3\":\"040\"},{\"name\":\"Belgium\",\"ccn3\":\"056\"},{\"name\":\"Bulgaria\",\"ccn3\":\"100\"},{\"name\":\"Croatia\",\"ccn3\":\"191\"},{\"name\":\"Cyprus\",\"ccn3\":\"196\"},{\"name\":\"Estonia\",\"ccn3\":\"233\"},{\"name\":\"Finland\",\"ccn3\":\"246\"},{\"name\":\"France\",\"ccn3\":\"250\"},{\"name\":\"French Southern and Antarctic Lands\",\"ccn3\":\"260\"},{\"name\":\"Germany\",\"ccn3\":\"276\"},{\"name\":\"Greece\",\"ccn3\":\"300\"},{\"name\":\"Ireland\",\"ccn3\":\"372\"},{\"name\":\"Italy\",\"ccn3\":\"380\"},{\"name\":\"Latvia\",\"ccn3\":\"428\"},{\"name\":\"Lithuania\",\"ccn3\":\"440\"},{\"name\":\"Luxembourg\",\"ccn3\":\"442\"},{\"name\":\"Montenegro\",\"ccn3\":\"499\"},{\"name\":\"Netherlands\",\"ccn3\":\"528\"},{\"name\":\"Portugal\",\"ccn3\":\"620\"},{\"name\":\"Slovakia\",\"ccn3\":\"703\"},{\"name\":\"Slovenia\",\"ccn3\":\"705\"},{\"name\":\"Spain\",\"ccn3\":\"724\"}]",
+      "prompt_token_count": 357,
+      "ratings": [
+        {
+          "ccn3": "040",
+          "tier": 2
+        },
+        {
+          "ccn3": "056",
+          "tier": 2
+        },
+        {
+          "ccn3": "100",
+          "tier": 5
+        },
+        {
+          "ccn3": "191",
+          "tier": 3
+        },
+        {
+          "ccn3": "196",
+          "tier": 3
+        },
+        {
+          "ccn3": "233",
+          "tier": 4
+        },
+        {
+          "ccn3": "246",
+          "tier": 3
+        },
+        {
+          "ccn3": "250",
+          "tier": 1
+        },
+        {
+          "ccn3": "260",
+          "tier": 5
+        },
+        {
+          "ccn3": "276",
+          "tier": 1
+        },
+        {
+          "ccn3": "300",
+          "tier": 2
+        },
+        {
+          "ccn3": "372",
+          "tier": 2
+        },
+        {
+          "ccn3": "380",
+          "tier": 1
+        },
+        {
+          "ccn3": "428",
+          "tier": 4
+        },
+        {
+          "ccn3": "440",
+          "tier": 4
+        },
+        {
+          "ccn3": "442",
+          "tier": 3
+        },
+        {
+          "ccn3": "499",
+          "tier": 5
+        },
+        {
+          "ccn3": "528",
+          "tier": 2
+        },
+        {
+          "ccn3": "620",
+          "tier": 2
+        },
+        {
+          "ccn3": "703",
+          "tier": 4
+        },
+        {
+          "ccn3": "705",
+          "tier": 4
+        },
+        {
+          "ccn3": "724",
+          "tier": 1
+        }
+      ]
+    },
+    "sk": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Odhadni subjektívnu geografickú známosť pre typického slovenského alebo českého hráča vedomostnej hry. Pri tejto hádanke znamená úroveň 1 najznámejšiu a najzrejmejšiu odpoveď, ktorá hráčovi napadne ako prvá; úroveň 5 znamená najneznámejšiu alebo najvzdialenejšiu odpoveď. Použi a rozlož krajiny na celej škále od 1 do 5. Vráť presne jedno hodnotenie pre každé zadané ccn3 a nepridávaj iné krajiny.\nHádanka: Ktoré krajiny používajú euro?\n\nCountries to rate (JSON):\n[{\"name\":\"Rakúsko\",\"ccn3\":\"040\"},{\"name\":\"Belgicko\",\"ccn3\":\"056\"},{\"name\":\"Bulharsko\",\"ccn3\":\"100\"},{\"name\":\"Chorvátsko\",\"ccn3\":\"191\"},{\"name\":\"Cyprus\",\"ccn3\":\"196\"},{\"name\":\"Estónsko\",\"ccn3\":\"233\"},{\"name\":\"Fínsko\",\"ccn3\":\"246\"},{\"name\":\"Francúzsko\",\"ccn3\":\"250\"},{\"name\":\"Francúzske juŽné a antarktické územia\",\"ccn3\":\"260\"},{\"name\":\"Nemecko\",\"ccn3\":\"276\"},{\"name\":\"Greécko\",\"ccn3\":\"300\"},{\"name\":\"Írsko\",\"ccn3\":\"372\"},{\"name\":\"Taliansko\",\"ccn3\":\"380\"},{\"name\":\"Lotyšsko\",\"ccn3\":\"428\"},{\"name\":\"Litva\",\"ccn3\":\"440\"},{\"name\":\"Luxembursko\",\"ccn3\":\"442\"},{\"name\":\"Čierna Hora\",\"ccn3\":\"499\"},{\"name\":\"Holansko\",\"ccn3\":\"528\"},{\"name\":\"Portugalsko\",\"ccn3\":\"620\"},{\"name\":\"Slovensko\",\"ccn3\":\"703\"},{\"name\":\"Slovinsko\",\"ccn3\":\"705\"},{\"name\":\"Španielsko\",\"ccn3\":\"724\"}]",
+      "prompt_token_count": 464,
+      "ratings": [
+        {
+          "ccn3": "040",
+          "tier": 1
+        },
+        {
+          "ccn3": "056",
+          "tier": 3
+        },
+        {
+          "ccn3": "100",
+          "tier": 5
+        },
+        {
+          "ccn3": "191",
+          "tier": 1
+        },
+        {
+          "ccn3": "196",
+          "tier": 4
+        },
+        {
+          "ccn3": "233",
+          "tier": 4
+        },
+        {
+          "ccn3": "246",
+          "tier": 4
+        },
+        {
+          "ccn3": "250",
+          "tier": 2
+        },
+        {
+          "ccn3": "260",
+          "tier": 5
+        },
+        {
+          "ccn3": "276",
+          "tier": 1
+        },
+        {
+          "ccn3": "300",
+          "tier": 2
+        },
+        {
+          "ccn3": "372",
+          "tier": 3
+        },
+        {
+          "ccn3": "380",
+          "tier": 2
+        },
+        {
+          "ccn3": "428",
+          "tier": 4
+        },
+        {
+          "ccn3": "440",
+          "tier": 4
+        },
+        {
+          "ccn3": "442",
+          "tier": 4
+        },
+        {
+          "ccn3": "499",
+          "tier": 5
+        },
+        {
+          "ccn3": "528",
+          "tier": 3
+        },
+        {
+          "ccn3": "620",
+          "tier": 3
+        },
+        {
+          "ccn3": "703",
+          "tier": 1
+        },
+        {
+          "ccn3": "705",
+          "tier": 3
+        },
+        {
+          "ccn3": "724",
+          "tier": 2
+        }
+      ]
+    }
+  },
+  "e1_c02_landlocked_europe": {
+    "en": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Estimate subjective geographic familiarity for a general global English-speaking trivia player. For this clue, tier 1 means the most obvious/common answer a player thinks of first; tier 5 means the most obscure or farflung. Use and distribute candidates across the full 1-to-5 scale. Return exactly one rating for every provided ccn3, with no other countries.\nClue: Which European countries are landlocked?\n\nCountries to rate (JSON):\n[{\"name\":\"Austria\",\"ccn3\":\"040\"},{\"name\":\"Belarus\",\"ccn3\":\"112\"},{\"name\":\"Czechia\",\"ccn3\":\"203\"},{\"name\":\"Hungary\",\"ccn3\":\"348\"},{\"name\":\"Luxembourg\",\"ccn3\":\"442\"},{\"name\":\"Moldova\",\"ccn3\":\"498\"},{\"name\":\"Serbia\",\"ccn3\":\"688\"},{\"name\":\"Slovakia\",\"ccn3\":\"703\"},{\"name\":\"Switzerland\",\"ccn3\":\"756\"},{\"name\":\"North Macedonia\",\"ccn3\":\"807\"}]",
+      "prompt_token_count": 215,
+      "ratings": [
+        {
+          "ccn3": "040",
+          "tier": 1
+        },
+        {
+          "ccn3": "112",
+          "tier": 3
+        },
+        {
+          "ccn3": "203",
+          "tier": 2
+        },
+        {
+          "ccn3": "348",
+          "tier": 2
+        },
+        {
+          "ccn3": "442",
+          "tier": 3
+        },
+        {
+          "ccn3": "498",
+          "tier": 5
+        },
+        {
+          "ccn3": "688",
+          "tier": 4
+        },
+        {
+          "ccn3": "703",
+          "tier": 4
+        },
+        {
+          "ccn3": "756",
+          "tier": 1
+        },
+        {
+          "ccn3": "807",
+          "tier": 5
+        }
+      ]
+    },
+    "sk": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Odhadni subjektívnu geografickú známosť pre typického slovenského alebo českého hráča vedomostnej hry. Pri tejto hádanke znamená úroveň 1 najznámejšiu a najzrejmejšiu odpoveď, ktorá hráčovi napadne ako prvá; úroveň 5 znamená najneznámejšiu alebo najvzdialenejšiu odpoveď. Použi a rozlož krajiny na celej škále od 1 do 5. Vráť presne jedno hodnotenie pre každé zadané ccn3 a nepridávaj iné krajiny.\nHádanka: Ktoré európske krajiny nemajú prístup k moru?\n\nCountries to rate (JSON):\n[{\"name\":\"Rakúsko\",\"ccn3\":\"040\"},{\"name\":\"Bielorusko\",\"ccn3\":\"112\"},{\"name\":\"Česko\",\"ccn3\":\"203\"},{\"name\":\"Maďarsko\",\"ccn3\":\"348\"},{\"name\":\"Luxembursko\",\"ccn3\":\"442\"},{\"name\":\"Moldavsko\",\"ccn3\":\"498\"},{\"name\":\"Srbsko\",\"ccn3\":\"688\"},{\"name\":\"Slovensko\",\"ccn3\":\"703\"},{\"name\":\"Švajčiarsko\",\"ccn3\":\"756\"},{\"name\":\"Severné Macedónsko\",\"ccn3\":\"807\"}]",
+      "prompt_token_count": 305,
+      "ratings": [
+        {
+          "ccn3": "040",
+          "tier": 2
+        },
+        {
+          "ccn3": "112",
+          "tier": 4
+        },
+        {
+          "ccn3": "203",
+          "tier": 1
+        },
+        {
+          "ccn3": "348",
+          "tier": 2
+        },
+        {
+          "ccn3": "442",
+          "tier": 3
+        },
+        {
+          "ccn3": "498",
+          "tier": 5
+        },
+        {
+          "ccn3": "688",
+          "tier": 3
+        },
+        {
+          "ccn3": "703",
+          "tier": 1
+        },
+        {
+          "ccn3": "756",
+          "tier": 2
+        },
+        {
+          "ccn3": "807",
+          "tier": 4
+        }
+      ]
+    }
+  },
+  "e1_c03_six_borders": {
+    "en": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Estimate subjective geographic familiarity for a general global English-speaking trivia player. For this clue, tier 1 means the most obvious/common answer a player thinks of first; tier 5 means the most obscure or farflung. Use and distribute candidates across the full 1-to-5 scale. Return exactly one rating for every provided ccn3, with no other countries.\nClue: Which countries border at least six others?\n\nCountries to rate (JSON):\n[{\"name\":\"Afghanistan\",\"ccn3\":\"004\"},{\"name\":\"Algeria\",\"ccn3\":\"012\"},{\"name\":\"Austria\",\"ccn3\":\"040\"},{\"name\":\"Brazil\",\"ccn3\":\"076\"},{\"name\":\"Cameroon\",\"ccn3\":\"120\"},{\"name\":\"Central African Republic\",\"ccn3\":\"140\"},{\"name\":\"Chad\",\"ccn3\":\"148\"},{\"name\":\"China\",\"ccn3\":\"156\"},{\"name\":\"DR Congo\",\"ccn3\":\"180\"},{\"name\":\"Ethiopia\",\"ccn3\":\"231\"},{\"name\":\"France\",\"ccn3\":\"250\"},{\"name\":\"Germany\",\"ccn3\":\"276\"},{\"name\":\"Guinea\",\"ccn3\":\"324\"},{\"name\":\"Hungary\",\"ccn3\":\"348\"},{\"name\":\"India\",\"ccn3\":\"356\"},{\"name\":\"Iran\",\"ccn3\":\"364\"},{\"name\":\"Iraq\",\"ccn3\":\"368\"},{\"name\":\"Italy\",\"ccn3\":\"380\"},{\"name\":\"Libya\",\"ccn3\":\"434\"},{\"name\":\"Mali\",\"ccn3\":\"466\"},{\"name\":\"Mozambique\",\"ccn3\":\"508\"},{\"name\":\"Niger\",\"ccn3\":\"562\"},{\"name\":\"Poland\",\"ccn3\":\"616\"},{\"name\":\"Russia\",\"ccn3\":\"643\"},{\"name\":\"Saudi Arabia\",\"ccn3\":\"682\"},{\"name\":\"Serbia\",\"ccn3\":\"688\"},{\"name\":\"South Africa\",\"ccn3\":\"710\"},{\"name\":\"South Sudan\",\"ccn3\":\"728\"},{\"name\":\"Sudan\",\"ccn3\":\"729\"},{\"name\":\"Turkey\",\"ccn3\":\"792\"},{\"name\":\"Ukraine\",\"ccn3\":\"804\"},{\"name\":\"Tanzania\",\"ccn3\":\"834\"},{\"name\":\"Burkina Faso\",\"ccn3\":\"854\"},{\"name\":\"Zambia\",\"ccn3\":\"894\"}]",
+      "prompt_token_count": 494,
+      "ratings": [
+        {
+          "ccn3": "004",
+          "tier": 3
+        },
+        {
+          "ccn3": "012",
+          "tier": 3
+        },
+        {
+          "ccn3": "040",
+          "tier": 2
+        },
+        {
+          "ccn3": "076",
+          "tier": 1
+        },
+        {
+          "ccn3": "120",
+          "tier": 5
+        },
+        {
+          "ccn3": "140",
+          "tier": 5
+        },
+        {
+          "ccn3": "148",
+          "tier": 4
+        },
+        {
+          "ccn3": "156",
+          "tier": 1
+        },
+        {
+          "ccn3": "180",
+          "tier": 3
+        },
+        {
+          "ccn3": "231",
+          "tier": 3
+        },
+        {
+          "ccn3": "250",
+          "tier": 1
+        },
+        {
+          "ccn3": "276",
+          "tier": 1
+        },
+        {
+          "ccn3": "324",
+          "tier": 5
+        },
+        {
+          "ccn3": "348",
+          "tier": 3
+        },
+        {
+          "ccn3": "356",
+          "tier": 1
+        },
+        {
+          "ccn3": "364",
+          "tier": 2
+        },
+        {
+          "ccn3": "368",
+          "tier": 3
+        },
+        {
+          "ccn3": "380",
+          "tier": 2
+        },
+        {
+          "ccn3": "434",
+          "tier": 4
+        },
+        {
+          "ccn3": "466",
+          "tier": 4
+        },
+        {
+          "ccn3": "508",
+          "tier": 4
+        },
+        {
+          "ccn3": "562",
+          "tier": 4
+        },
+        {
+          "ccn3": "616",
+          "tier": 2
+        },
+        {
+          "ccn3": "643",
+          "tier": 1
+        },
+        {
+          "ccn3": "682",
+          "tier": 2
+        },
+        {
+          "ccn3": "688",
+          "tier": 4
+        },
+        {
+          "ccn3": "710",
+          "tier": 2
+        },
+        {
+          "ccn3": "728",
+          "tier": 5
+        },
+        {
+          "ccn3": "729",
+          "tier": 3
+        },
+        {
+          "ccn3": "792",
+          "tier": 2
+        },
+        {
+          "ccn3": "804",
+          "tier": 2
+        },
+        {
+          "ccn3": "834",
+          "tier": 4
+        },
+        {
+          "ccn3": "854",
+          "tier": 5
+        },
+        {
+          "ccn3": "894",
+          "tier": 4
+        }
+      ]
+    },
+    "sk": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Odhadni subjektívnu geografickú známosť pre typického slovenského alebo českého hráča vedomostnej hry. Pri tejto hádanke znamená úroveň 1 najznámejšiu a najzrejmejšiu odpoveď, ktorá hráčovi napadne ako prvá; úroveň 5 znamená najneznámejšiu alebo najvzdialenejšiu odpoveď. Použi a rozlož krajiny na celej škále od 1 do 5. Vráť presne jedno hodnotenie pre každé zadané ccn3 a nepridávaj iné krajiny.\nHádanka: Ktoré krajiny susedia aspoň so šiestimi ďalšími krajinami?\n\nCountries to rate (JSON):\n[{\"name\":\"Afganistan\",\"ccn3\":\"004\"},{\"name\":\"Alžírsko\",\"ccn3\":\"012\"},{\"name\":\"Rakúsko\",\"ccn3\":\"040\"},{\"name\":\"Brazília\",\"ccn3\":\"076\"},{\"name\":\"Kamerun\",\"ccn3\":\"120\"},{\"name\":\"Stredoafrická republika\",\"ccn3\":\"140\"},{\"name\":\"Čad\",\"ccn3\":\"148\"},{\"name\":\"Čína\",\"ccn3\":\"156\"},{\"name\":\"Kongo\",\"ccn3\":\"180\"},{\"name\":\"Etiópia\",\"ccn3\":\"231\"},{\"name\":\"Francúzsko\",\"ccn3\":\"250\"},{\"name\":\"Nemecko\",\"ccn3\":\"276\"},{\"name\":\"Guinea\",\"ccn3\":\"324\"},{\"name\":\"Maďarsko\",\"ccn3\":\"348\"},{\"name\":\"India\",\"ccn3\":\"356\"},{\"name\":\"Irán\",\"ccn3\":\"364\"},{\"name\":\"Irak\",\"ccn3\":\"368\"},{\"name\":\"Taliansko\",\"ccn3\":\"380\"},{\"name\":\"Líbya\",\"ccn3\":\"434\"},{\"name\":\"Mali\",\"ccn3\":\"466\"},{\"name\":\"Mozambik\",\"ccn3\":\"508\"},{\"name\":\"Niger\",\"ccn3\":\"562\"},{\"name\":\"Poľsko\",\"ccn3\":\"616\"},{\"name\":\"Rusko\",\"ccn3\":\"643\"},{\"name\":\"Saudská Arábia\",\"ccn3\":\"682\"},{\"name\":\"Srbsko\",\"ccn3\":\"688\"},{\"name\":\"Južná Afrika\",\"ccn3\":\"710\"},{\"name\":\"Južný Sudán\",\"ccn3\":\"728\"},{\"name\":\"Sudán\",\"ccn3\":\"729\"},{\"name\":\"Turecko\",\"ccn3\":\"792\"},{\"name\":\"Ukrajina\",\"ccn3\":\"804\"},{\"name\":\"Tanzánia\",\"ccn3\":\"834\"},{\"name\":\"Burkina Faso\",\"ccn3\":\"854\"},{\"name\":\"Zambia\",\"ccn3\":\"894\"}]",
+      "prompt_token_count": 614,
+      "ratings": [
+        {
+          "ccn3": "004",
+          "tier": 2
+        },
+        {
+          "ccn3": "012",
+          "tier": 3
+        },
+        {
+          "ccn3": "040",
+          "tier": 1
+        },
+        {
+          "ccn3": "076",
+          "tier": 2
+        },
+        {
+          "ccn3": "120",
+          "tier": 4
+        },
+        {
+          "ccn3": "140",
+          "tier": 5
+        },
+        {
+          "ccn3": "148",
+          "tier": 4
+        },
+        {
+          "ccn3": "156",
+          "tier": 1
+        },
+        {
+          "ccn3": "180",
+          "tier": 5
+        },
+        {
+          "ccn3": "231",
+          "tier": 4
+        },
+        {
+          "ccn3": "250",
+          "tier": 1
+        },
+        {
+          "ccn3": "276",
+          "tier": 1
+        },
+        {
+          "ccn3": "324",
+          "tier": 5
+        },
+        {
+          "ccn3": "348",
+          "tier": 1
+        },
+        {
+          "ccn3": "356",
+          "tier": 2
+        },
+        {
+          "ccn3": "364",
+          "tier": 3
+        },
+        {
+          "ccn3": "368",
+          "tier": 3
+        },
+        {
+          "ccn3": "380",
+          "tier": 2
+        },
+        {
+          "ccn3": "434",
+          "tier": 3
+        },
+        {
+          "ccn3": "466",
+          "tier": 4
+        },
+        {
+          "ccn3": "508",
+          "tier": 4
+        },
+        {
+          "ccn3": "562",
+          "tier": 5
+        },
+        {
+          "ccn3": "616",
+          "tier": 1
+        },
+        {
+          "ccn3": "643",
+          "tier": 1
+        },
+        {
+          "ccn3": "682",
+          "tier": 3
+        },
+        {
+          "ccn3": "688",
+          "tier": 2
+        },
+        {
+          "ccn3": "710",
+          "tier": 3
+        },
+        {
+          "ccn3": "728",
+          "tier": 4
+        },
+        {
+          "ccn3": "729",
+          "tier": 3
+        },
+        {
+          "ccn3": "792",
+          "tier": 2
+        },
+        {
+          "ccn3": "804",
+          "tier": 2
+        },
+        {
+          "ccn3": "834",
+          "tier": 4
+        },
+        {
+          "ccn3": "854",
+          "tier": 5
+        },
+        {
+          "ccn3": "894",
+          "tier": 5
+        }
+      ]
+    }
+  },
+  "e1_c04_small_europe": {
+    "en": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Estimate subjective geographic familiarity for a general global English-speaking trivia player. For this clue, tier 1 means the most obvious/common answer a player thinks of first; tier 5 means the most obscure or farflung. Use and distribute candidates across the full 1-to-5 scale. Return exactly one rating for every provided ccn3, with no other countries.\nClue: Which European countries have fewer than 6 million people?\n\nCountries to rate (JSON):\n[{\"name\":\"Albania\",\"ccn3\":\"008\"},{\"name\":\"Bosnia and Herzegovina\",\"ccn3\":\"070\"},{\"name\":\"Croatia\",\"ccn3\":\"191\"},{\"name\":\"Cyprus\",\"ccn3\":\"196\"},{\"name\":\"Estonia\",\"ccn3\":\"233\"},{\"name\":\"Finland\",\"ccn3\":\"246\"},{\"name\":\"Iceland\",\"ccn3\":\"352\"},{\"name\":\"Ireland\",\"ccn3\":\"372\"},{\"name\":\"Latvia\",\"ccn3\":\"428\"},{\"name\":\"Lithuania\",\"ccn3\":\"440\"},{\"name\":\"Luxembourg\",\"ccn3\":\"442\"},{\"name\":\"Moldova\",\"ccn3\":\"498\"},{\"name\":\"Montenegro\",\"ccn3\":\"499\"},{\"name\":\"Norway\",\"ccn3\":\"578\"},{\"name\":\"Slovakia\",\"ccn3\":\"703\"},{\"name\":\"Slovenia\",\"ccn3\":\"705\"},{\"name\":\"North Macedonia\",\"ccn3\":\"807\"}]",
+      "prompt_token_count": 308,
+      "ratings": [
+        {
+          "ccn3": "008",
+          "tier": 4
+        },
+        {
+          "ccn3": "070",
+          "tier": 4
+        },
+        {
+          "ccn3": "191",
+          "tier": 2
+        },
+        {
+          "ccn3": "196",
+          "tier": 2
+        },
+        {
+          "ccn3": "233",
+          "tier": 3
+        },
+        {
+          "ccn3": "246",
+          "tier": 2
+        },
+        {
+          "ccn3": "352",
+          "tier": 1
+        },
+        {
+          "ccn3": "372",
+          "tier": 1
+        },
+        {
+          "ccn3": "428",
+          "tier": 3
+        },
+        {
+          "ccn3": "440",
+          "tier": 3
+        },
+        {
+          "ccn3": "442",
+          "tier": 1
+        },
+        {
+          "ccn3": "498",
+          "tier": 5
+        },
+        {
+          "ccn3": "499",
+          "tier": 5
+        },
+        {
+          "ccn3": "578",
+          "tier": 2
+        },
+        {
+          "ccn3": "703",
+          "tier": 3
+        },
+        {
+          "ccn3": "705",
+          "tier": 4
+        },
+        {
+          "ccn3": "807",
+          "tier": 5
+        }
+      ]
+    },
+    "sk": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Odhadni subjektívnu geografickú známosť pre typického slovenského alebo českého hráča vedomostnej hry. Pri tejto hádanke znamená úroveň 1 najznámejšiu a najzrejmejšiu odpoveď, ktorá hráčovi napadne ako prvá; úroveň 5 znamená najneznámejšiu alebo najvzdialenejšiu odpoveď. Použi a rozlož krajiny na celej škále od 1 do 5. Vráť presne jedno hodnotenie pre každé zadané ccn3 a nepridávaj iné krajiny.\nHádanka: Ktoré európske krajiny majú menej ako 6 miliónov obyvateľov?\n\nCountries to rate (JSON):\n[{\"name\":\"Albánsko\",\"ccn3\":\"008\"},{\"name\":\"Bosna a Hercegovina\",\"ccn3\":\"070\"},{\"name\":\"Chorvátsko\",\"ccn3\":\"191\"},{\"name\":\"Cyprus\",\"ccn3\":\"196\"},{\"name\":\"Estónsko\",\"ccn3\":\"233\"},{\"name\":\"Fínsko\",\"ccn3\":\"246\"},{\"name\":\"Island\",\"ccn3\":\"352\"},{\"name\":\"Írsko\",\"ccn3\":\"372\"},{\"name\":\"Lotyšsko\",\"ccn3\":\"428\"},{\"name\":\"Litva\",\"ccn3\":\"440\"},{\"name\":\"Luxembursko\",\"ccn3\":\"442\"},{\"name\":\"Moldavsko\",\"ccn3\":\"498\"},{\"name\":\"Čierna Hora\",\"ccn3\":\"499\"},{\"name\":\"Nórsko\",\"ccn3\":\"578\"},{\"name\":\"Slovensko\",\"ccn3\":\"703\"},{\"name\":\"Slovinsko\",\"ccn3\":\"705\"},{\"name\":\"Severné Macedónsko\",\"ccn3\":\"807\"}]",
+      "prompt_token_count": 400,
+      "ratings": [
+        {
+          "ccn3": "008",
+          "tier": 5
+        },
+        {
+          "ccn3": "070",
+          "tier": 4
+        },
+        {
+          "ccn3": "191",
+          "tier": 1
+        },
+        {
+          "ccn3": "196",
+          "tier": 2
+        },
+        {
+          "ccn3": "233",
+          "tier": 4
+        },
+        {
+          "ccn3": "246",
+          "tier": 3
+        },
+        {
+          "ccn3": "352",
+          "tier": 1
+        },
+        {
+          "ccn3": "372",
+          "tier": 3
+        },
+        {
+          "ccn3": "428",
+          "tier": 4
+        },
+        {
+          "ccn3": "440",
+          "tier": 4
+        },
+        {
+          "ccn3": "442",
+          "tier": 2
+        },
+        {
+          "ccn3": "498",
+          "tier": 5
+        },
+        {
+          "ccn3": "499",
+          "tier": 3
+        },
+        {
+          "ccn3": "578",
+          "tier": 3
+        },
+        {
+          "ccn3": "703",
+          "tier": 1
+        },
+        {
+          "ccn3": "705",
+          "tier": 2
+        },
+        {
+          "ccn3": "807",
+          "tier": 5
+        }
+      ]
+    }
+  },
+  "e1_c05_capital_b": {
+    "en": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Estimate subjective geographic familiarity for a general global English-speaking trivia player. For this clue, tier 1 means the most obvious/common answer a player thinks of first; tier 5 means the most obscure or farflung. Use and distribute candidates across the full 1-to-5 scale. Return exactly one rating for every provided ccn3, with no other countries.\nClue: Which countries have a capital beginning with B?\n\nCountries to rate (JSON):\n[{\"name\":\"Azerbaijan\",\"ccn3\":\"031\"},{\"name\":\"Argentina\",\"ccn3\":\"032\"},{\"name\":\"Belgium\",\"ccn3\":\"056\"},{\"name\":\"Brazil\",\"ccn3\":\"076\"},{\"name\":\"Belize\",\"ccn3\":\"084\"},{\"name\":\"Brunei\",\"ccn3\":\"096\"},{\"name\":\"Central African Republic\",\"ccn3\":\"140\"},{\"name\":\"China\",\"ccn3\":\"156\"},{\"name\":\"Colombia\",\"ccn3\":\"170\"},{\"name\":\"Republic of the Congo\",\"ccn3\":\"178\"},{\"name\":\"Gambia\",\"ccn3\":\"270\"},{\"name\":\"Germany\",\"ccn3\":\"276\"},{\"name\":\"Hungary\",\"ccn3\":\"348\"},{\"name\":\"Iraq\",\"ccn3\":\"368\"},{\"name\":\"Kyrgyzstan\",\"ccn3\":\"417\"},{\"name\":\"Lebanon\",\"ccn3\":\"422\"},{\"name\":\"Mali\",\"ccn3\":\"466\"},{\"name\":\"Guinea-Bissau\",\"ccn3\":\"624\"},{\"name\":\"Romania\",\"ccn3\":\"642\"},{\"name\":\"Serbia\",\"ccn3\":\"688\"},{\"name\":\"Slovakia\",\"ccn3\":\"703\"},{\"name\":\"South Africa\",\"ccn3\":\"710\"},{\"name\":\"Switzerland\",\"ccn3\":\"756\"},{\"name\":\"Thailand\",\"ccn3\":\"764\"}]",
+      "prompt_token_count": 386,
+      "ratings": [
+        {
+          "ccn3": "031",
+          "tier": 3
+        },
+        {
+          "ccn3": "032",
+          "tier": 1
+        },
+        {
+          "ccn3": "056",
+          "tier": 1
+        },
+        {
+          "ccn3": "076",
+          "tier": 2
+        },
+        {
+          "ccn3": "084",
+          "tier": 4
+        },
+        {
+          "ccn3": "096",
+          "tier": 4
+        },
+        {
+          "ccn3": "140",
+          "tier": 5
+        },
+        {
+          "ccn3": "156",
+          "tier": 1
+        },
+        {
+          "ccn3": "170",
+          "tier": 2
+        },
+        {
+          "ccn3": "178",
+          "tier": 4
+        },
+        {
+          "ccn3": "270",
+          "tier": 5
+        },
+        {
+          "ccn3": "276",
+          "tier": 1
+        },
+        {
+          "ccn3": "348",
+          "tier": 2
+        },
+        {
+          "ccn3": "368",
+          "tier": 2
+        },
+        {
+          "ccn3": "417",
+          "tier": 5
+        },
+        {
+          "ccn3": "422",
+          "tier": 2
+        },
+        {
+          "ccn3": "466",
+          "tier": 4
+        },
+        {
+          "ccn3": "624",
+          "tier": 5
+        },
+        {
+          "ccn3": "642",
+          "tier": 3
+        },
+        {
+          "ccn3": "688",
+          "tier": 3
+        },
+        {
+          "ccn3": "703",
+          "tier": 3
+        },
+        {
+          "ccn3": "710",
+          "tier": 4
+        },
+        {
+          "ccn3": "756",
+          "tier": 3
+        },
+        {
+          "ccn3": "764",
+          "tier": 1
+        }
+      ]
+    },
+    "sk": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Odhadni subjektívnu geografickú známosť pre typického slovenského alebo českého hráča vedomostnej hry. Pri tejto hádanke znamená úroveň 1 najznámejšiu a najzrejmejšiu odpoveď, ktorá hráčovi napadne ako prvá; úroveň 5 znamená najneznámejšiu alebo najvzdialenejšiu odpoveď. Použi a rozlož krajiny na celej škále od 1 do 5. Vráť presne jedno hodnotenie pre každé zadané ccn3 a nepridávaj iné krajiny.\nHádanka: Ktoré krajiny majú hlavné mesto začínajúce sa na B?\n\nCountries to rate (JSON):\n[{\"name\":\"AzerbajǇan\",\"ccn3\":\"031\"},{\"name\":\"Argentína\",\"ccn3\":\"032\"},{\"name\":\"Belgicko\",\"ccn3\":\"056\"},{\"name\":\"Brazília\",\"ccn3\":\"076\"},{\"name\":\"Belize\",\"ccn3\":\"084\"},{\"name\":\"Brunej\",\"ccn3\":\"096\"},{\"name\":\"Stredoafrická republika\",\"ccn3\":\"140\"},{\"name\":\"Čína\",\"ccn3\":\"156\"},{\"name\":\"Kolumbia\",\"ccn3\":\"170\"},{\"name\":\"Kongo\",\"ccn3\":\"178\"},{\"name\":\"Gambia\",\"ccn3\":\"270\"},{\"name\":\"Nemecko\",\"ccn3\":\"276\"},{\"name\":\"Maďarsko\",\"ccn3\":\"348\"},{\"name\":\"Irak\",\"ccn3\":\"368\"},{\"name\":\"Kirgizsko\",\"ccn3\":\"417\"},{\"name\":\"Libanon\",\"ccn3\":\"422\"},{\"name\":\"Mali\",\"ccn3\":\"466\"},{\"name\":\"Guinea-Bissau\",\"ccn3\":\"624\"},{\"name\":\"Rumunsko\",\"ccn3\":\"642\"},{\"name\":\"Srbsko\",\"ccn3\":\"688\"},{\"name\":\"Slovensko\",\"ccn3\":\"703\"},{\"name\":\"Južná Afrika\",\"ccn3\":\"710\"},{\"name\":\"Švajčiarsko\",\"ccn3\":\"756\"},{\"name\":\"Thajsko\",\"ccn3\":\"764\"}]",
+      "prompt_token_count": 481,
+      "ratings": [
+        {
+          "ccn3": "031",
+          "tier": 3
+        },
+        {
+          "ccn3": "032",
+          "tier": 2
+        },
+        {
+          "ccn3": "056",
+          "tier": 1
+        },
+        {
+          "ccn3": "076",
+          "tier": 2
+        },
+        {
+          "ccn3": "084",
+          "tier": 5
+        },
+        {
+          "ccn3": "096",
+          "tier": 5
+        },
+        {
+          "ccn3": "140",
+          "tier": 5
+        },
+        {
+          "ccn3": "156",
+          "tier": 3
+        },
+        {
+          "ccn3": "170",
+          "tier": 3
+        },
+        {
+          "ccn3": "178",
+          "tier": 4
+        },
+        {
+          "ccn3": "270",
+          "tier": 5
+        },
+        {
+          "ccn3": "276",
+          "tier": 1
+        },
+        {
+          "ccn3": "348",
+          "tier": 1
+        },
+        {
+          "ccn3": "368",
+          "tier": 3
+        },
+        {
+          "ccn3": "417",
+          "tier": 4
+        },
+        {
+          "ccn3": "422",
+          "tier": 3
+        },
+        {
+          "ccn3": "466",
+          "tier": 4
+        },
+        {
+          "ccn3": "624",
+          "tier": 5
+        },
+        {
+          "ccn3": "642",
+          "tier": 2
+        },
+        {
+          "ccn3": "688",
+          "tier": 1
+        },
+        {
+          "ccn3": "703",
+          "tier": 1
+        },
+        {
+          "ccn3": "710",
+          "tier": 4
+        },
+        {
+          "ccn3": "756",
+          "tier": 2
+        },
+        {
+          "ccn3": "764",
+          "tier": 2
+        }
+      ]
+    }
+  },
+  "e2_c06_landlocked_global": {
+    "en": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Estimate subjective geographic familiarity for a general global English-speaking trivia player. For this clue, tier 1 means the most obvious/common answer a player thinks of first; tier 5 means the most obscure or farflung. Use and distribute candidates across the full 1-to-5 scale. Return exactly one rating for every provided ccn3, with no other countries.\nClue: Which landlocked countries are outside Europe?\n\nCountries to rate (JSON):\n[{\"name\":\"Afghanistan\",\"ccn3\":\"004\"},{\"name\":\"Azerbaijan\",\"ccn3\":\"031\"},{\"name\":\"Armenia\",\"ccn3\":\"051\"},{\"name\":\"Bhutan\",\"ccn3\":\"064\"},{\"name\":\"Bolivia\",\"ccn3\":\"068\"},{\"name\":\"Botswana\",\"ccn3\":\"072\"},{\"name\":\"Burundi\",\"ccn3\":\"108\"},{\"name\":\"Central African Republic\",\"ccn3\":\"140\"},{\"name\":\"Chad\",\"ccn3\":\"148\"},{\"name\":\"Ethiopia\",\"ccn3\":\"231\"},{\"name\":\"Kazakhstan\",\"ccn3\":\"398\"},{\"name\":\"Kyrgyzstan\",\"ccn3\":\"417\"},{\"name\":\"Laos\",\"ccn3\":\"418\"},{\"name\":\"Lesotho\",\"ccn3\":\"426\"},{\"name\":\"Malawi\",\"ccn3\":\"454\"},{\"name\":\"Mali\",\"ccn3\":\"466\"},{\"name\":\"Mongolia\",\"ccn3\":\"496\"},{\"name\":\"Nepal\",\"ccn3\":\"524\"},{\"name\":\"Niger\",\"ccn3\":\"562\"},{\"name\":\"Paraguay\",\"ccn3\":\"600\"},{\"name\":\"Rwanda\",\"ccn3\":\"646\"},{\"name\":\"Zimbabwe\",\"ccn3\":\"716\"},{\"name\":\"South Sudan\",\"ccn3\":\"728\"},{\"name\":\"Eswatini\",\"ccn3\":\"748\"},{\"name\":\"Tajikistan\",\"ccn3\":\"762\"},{\"name\":\"Turkmenistan\",\"ccn3\":\"795\"},{\"name\":\"Uganda\",\"ccn3\":\"800\"},{\"name\":\"Burkina Faso\",\"ccn3\":\"854\"},{\"name\":\"Uzbekistan\",\"ccn3\":\"860\"},{\"name\":\"Zambia\",\"ccn3\":\"894\"}]",
+      "prompt_token_count": 467,
+      "ratings": [
+        {
+          "ccn3": "004",
+          "tier": 1
+        },
+        {
+          "ccn3": "031",
+          "tier": 2
+        },
+        {
+          "ccn3": "051",
+          "tier": 2
+        },
+        {
+          "ccn3": "064",
+          "tier": 3
+        },
+        {
+          "ccn3": "068",
+          "tier": 1
+        },
+        {
+          "ccn3": "072",
+          "tier": 3
+        },
+        {
+          "ccn3": "108",
+          "tier": 5
+        },
+        {
+          "ccn3": "140",
+          "tier": 4
+        },
+        {
+          "ccn3": "148",
+          "tier": 2
+        },
+        {
+          "ccn3": "231",
+          "tier": 1
+        },
+        {
+          "ccn3": "398",
+          "tier": 1
+        },
+        {
+          "ccn3": "417",
+          "tier": 4
+        },
+        {
+          "ccn3": "418",
+          "tier": 2
+        },
+        {
+          "ccn3": "426",
+          "tier": 3
+        },
+        {
+          "ccn3": "454",
+          "tier": 5
+        },
+        {
+          "ccn3": "466",
+          "tier": 3
+        },
+        {
+          "ccn3": "496",
+          "tier": 1
+        },
+        {
+          "ccn3": "524",
+          "tier": 1
+        },
+        {
+          "ccn3": "562",
+          "tier": 3
+        },
+        {
+          "ccn3": "600",
+          "tier": 2
+        },
+        {
+          "ccn3": "646",
+          "tier": 3
+        },
+        {
+          "ccn3": "716",
+          "tier": 2
+        },
+        {
+          "ccn3": "728",
+          "tier": 4
+        },
+        {
+          "ccn3": "748",
+          "tier": 5
+        },
+        {
+          "ccn3": "762",
+          "tier": 5
+        },
+        {
+          "ccn3": "795",
+          "tier": 4
+        },
+        {
+          "ccn3": "800",
+          "tier": 3
+        },
+        {
+          "ccn3": "854",
+          "tier": 4
+        },
+        {
+          "ccn3": "860",
+          "tier": 3
+        },
+        {
+          "ccn3": "894",
+          "tier": 4
+        }
+      ]
+    },
+    "sk": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Odhadni subjektívnu geografickú známosť pre typického slovenského alebo českého hráča vedomostnej hry. Pri tejto hádanke znamená úroveň 1 najznámejšiu a najzrejmejšiu odpoveď, ktorá hráčovi napadne ako prvá; úroveň 5 znamená najneznámejšiu alebo najvzdialenejšiu odpoveď. Použi a rozlož krajiny na celej škále od 1 do 5. Vráť presne jedno hodnotenie pre každé zadané ccn3 a nepridávaj iné krajiny.\nHádanka: Ktoré vnútrozemské krajiny ležia mimo Európy?\n\nCountries to rate (JSON):\n[{\"name\":\"Afganistan\",\"ccn3\":\"004\"},{\"name\":\"AzerbajǇan\",\"ccn3\":\"031\"},{\"name\":\"Arménsko\",\"ccn3\":\"051\"},{\"name\":\"Bhután\",\"ccn3\":\"064\"},{\"name\":\"Bolívia\",\"ccn3\":\"068\"},{\"name\":\"Botswana\",\"ccn3\":\"072\"},{\"name\":\"Burundi\",\"ccn3\":\"108\"},{\"name\":\"Stredoafrická republika\",\"ccn3\":\"140\"},{\"name\":\"Čad\",\"ccn3\":\"148\"},{\"name\":\"Etiópia\",\"ccn3\":\"231\"},{\"name\":\"Kazachstan\",\"ccn3\":\"398\"},{\"name\":\"Kirgizsko\",\"ccn3\":\"417\"},{\"name\":\"Laos\",\"ccn3\":\"418\"},{\"name\":\"Lesotho\",\"ccn3\":\"426\"},{\"name\":\"Malawi\",\"ccn3\":\"454\"},{\"name\":\"Mali\",\"ccn3\":\"466\"},{\"name\":\"Mongolsko\",\"ccn3\":\"496\"},{\"name\":\"Nepál\",\"ccn3\":\"524\"},{\"name\":\"Niger\",\"ccn3\":\"562\"},{\"name\":\"Paraguaj\",\"ccn3\":\"600\"},{\"name\":\"Rwanda\",\"ccn3\":\"646\"},{\"name\":\"Zimbabwe\",\"ccn3\":\"716\"},{\"name\":\"Južný Sudán\",\"ccn3\":\"728\"},{\"name\":\"Svazijsko\",\"ccn3\":\"748\"},{\"name\":\"Taǆikistan\",\"ccn3\":\"762\"},{\"name\":\"Turkménsko\",\"ccn3\":\"795\"},{\"name\":\"Uganda\",\"ccn3\":\"800\"},{\"name\":\"Burkina Faso\",\"ccn3\":\"854\"},{\"name\":\"Uzbekistan\",\"ccn3\":\"860\"},{\"name\":\"Zambia\",\"ccn3\":\"894\"}]",
+      "prompt_token_count": 557,
+      "ratings": [
+        {
+          "ccn3": "004",
+          "tier": 1
+        },
+        {
+          "ccn3": "031",
+          "tier": 2
+        },
+        {
+          "ccn3": "051",
+          "tier": 2
+        },
+        {
+          "ccn3": "064",
+          "tier": 4
+        },
+        {
+          "ccn3": "068",
+          "tier": 1
+        },
+        {
+          "ccn3": "072",
+          "tier": 3
+        },
+        {
+          "ccn3": "108",
+          "tier": 5
+        },
+        {
+          "ccn3": "140",
+          "tier": 5
+        },
+        {
+          "ccn3": "148",
+          "tier": 3
+        },
+        {
+          "ccn3": "231",
+          "tier": 2
+        },
+        {
+          "ccn3": "398",
+          "tier": 1
+        },
+        {
+          "ccn3": "417",
+          "tier": 3
+        },
+        {
+          "ccn3": "418",
+          "tier": 2
+        },
+        {
+          "ccn3": "426",
+          "tier": 4
+        },
+        {
+          "ccn3": "454",
+          "tier": 5
+        },
+        {
+          "ccn3": "466",
+          "tier": 3
+        },
+        {
+          "ccn3": "496",
+          "tier": 1
+        },
+        {
+          "ccn3": "524",
+          "tier": 1
+        },
+        {
+          "ccn3": "562",
+          "tier": 4
+        },
+        {
+          "ccn3": "600",
+          "tier": 1
+        },
+        {
+          "ccn3": "646",
+          "tier": 4
+        },
+        {
+          "ccn3": "716",
+          "tier": 2
+        },
+        {
+          "ccn3": "728",
+          "tier": 4
+        },
+        {
+          "ccn3": "748",
+          "tier": 5
+        },
+        {
+          "ccn3": "762",
+          "tier": 3
+        },
+        {
+          "ccn3": "795",
+          "tier": 3
+        },
+        {
+          "ccn3": "800",
+          "tier": 4
+        },
+        {
+          "ccn3": "854",
+          "tier": 5
+        },
+        {
+          "ccn3": "860",
+          "tier": 2
+        },
+        {
+          "ccn3": "894",
+          "tier": 5
+        }
+      ]
+    }
+  },
+  "e2_c07_spanish": {
+    "en": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Estimate subjective geographic familiarity for a general global English-speaking trivia player. For this clue, tier 1 means the most obvious/common answer a player thinks of first; tier 5 means the most obscure or farflung. Use and distribute candidates across the full 1-to-5 scale. Return exactly one rating for every provided ccn3, with no other countries.\nClue: Where is Spanish an official language?\n\nCountries to rate (JSON):\n[{\"name\":\"Argentina\",\"ccn3\":\"032\"},{\"name\":\"Bolivia\",\"ccn3\":\"068\"},{\"name\":\"Belize\",\"ccn3\":\"084\"},{\"name\":\"Chile\",\"ccn3\":\"152\"},{\"name\":\"Colombia\",\"ccn3\":\"170\"},{\"name\":\"Costa Rica\",\"ccn3\":\"188\"},{\"name\":\"Cuba\",\"ccn3\":\"192\"},{\"name\":\"Dominican Republic\",\"ccn3\":\"214\"},{\"name\":\"Ecuador\",\"ccn3\":\"218\"},{\"name\":\"El Salvador\",\"ccn3\":\"222\"},{\"name\":\"Equatorial Guinea\",\"ccn3\":\"226\"},{\"name\":\"Guatemala\",\"ccn3\":\"320\"},{\"name\":\"Honduras\",\"ccn3\":\"340\"},{\"name\":\"Mexico\",\"ccn3\":\"484\"},{\"name\":\"Nicaragua\",\"ccn3\":\"558\"},{\"name\":\"Panama\",\"ccn3\":\"591\"},{\"name\":\"Paraguay\",\"ccn3\":\"600\"},{\"name\":\"Peru\",\"ccn3\":\"604\"},{\"name\":\"Puerto Rico\",\"ccn3\":\"630\"},{\"name\":\"Spain\",\"ccn3\":\"724\"},{\"name\":\"Western Sahara\",\"ccn3\":\"732\"},{\"name\":\"Uruguay\",\"ccn3\":\"858\"},{\"name\":\"Venezuela\",\"ccn3\":\"862\"}]",
+      "prompt_token_count": 374,
+      "ratings": [
+        {
+          "ccn3": "032",
+          "tier": 1
+        },
+        {
+          "ccn3": "068",
+          "tier": 3
+        },
+        {
+          "ccn3": "084",
+          "tier": 5
+        },
+        {
+          "ccn3": "152",
+          "tier": 2
+        },
+        {
+          "ccn3": "170",
+          "tier": 1
+        },
+        {
+          "ccn3": "188",
+          "tier": 3
+        },
+        {
+          "ccn3": "192",
+          "tier": 2
+        },
+        {
+          "ccn3": "214",
+          "tier": 3
+        },
+        {
+          "ccn3": "218",
+          "tier": 3
+        },
+        {
+          "ccn3": "222",
+          "tier": 4
+        },
+        {
+          "ccn3": "226",
+          "tier": 5
+        },
+        {
+          "ccn3": "320",
+          "tier": 3
+        },
+        {
+          "ccn3": "340",
+          "tier": 4
+        },
+        {
+          "ccn3": "484",
+          "tier": 1
+        },
+        {
+          "ccn3": "558",
+          "tier": 4
+        },
+        {
+          "ccn3": "591",
+          "tier": 3
+        },
+        {
+          "ccn3": "600",
+          "tier": 4
+        },
+        {
+          "ccn3": "604",
+          "tier": 2
+        },
+        {
+          "ccn3": "630",
+          "tier": 2
+        },
+        {
+          "ccn3": "724",
+          "tier": 1
+        },
+        {
+          "ccn3": "732",
+          "tier": 5
+        },
+        {
+          "ccn3": "858",
+          "tier": 4
+        },
+        {
+          "ccn3": "862",
+          "tier": 2
+        }
+      ]
+    },
+    "sk": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Odhadni subjektívnu geografickú známosť pre typického slovenského alebo českého hráča vedomostnej hry. Pri tejto hádanke znamená úroveň 1 najznámejšiu a najzrejmejšiu odpoveď, ktorá hráčovi napadne ako prvá; úroveň 5 znamená najneznámejšiu alebo najvzdialenejšiu odpoveď. Použi a rozlož krajiny na celej škále od 1 do 5. Vráť presne jedno hodnotenie pre každé zadané ccn3 a nepridávaj iné krajiny.\nHádanka: V ktorých krajinách je úradným jazykom španielčina?\n\nCountries to rate (JSON):\n[{\"name\":\"Argentína\",\"ccn3\":\"032\"},{\"name\":\"Bolívia\",\"ccn3\":\"068\"},{\"name\":\"Belize\",\"ccn3\":\"084\"},{\"name\":\"Čile\",\"ccn3\":\"152\"},{\"name\":\"Kolumbia\",\"ccn3\":\"170\"},{\"name\":\"Kostarika\",\"ccn3\":\"188\"},{\"name\":\"Kuba\",\"ccn3\":\"192\"},{\"name\":\"Dominikánska republika\",\"ccn3\":\"214\"},{\"name\":\"Ekvádor\",\"ccn3\":\"218\"},{\"name\":\"Salvádor\",\"ccn3\":\"222\"},{\"name\":\"Rovníková Guinea\",\"ccn3\":\"226\"},{\"name\":\"Guatemala\",\"ccn3\":\"320\"},{\"name\":\"Honduras\",\"ccn3\":\"340\"},{\"name\":\"Mexiko\",\"ccn3\":\"484\"},{\"name\":\"Nikaragua\",\"ccn3\":\"558\"},{\"name\":\"Panama\",\"ccn3\":\"591\"},{\"name\":\"Paraguaj\",\"ccn3\":\"600\"},{\"name\":\"Peru\",\"ccn3\":\"604\"},{\"name\":\"Portoriko\",\"ccn3\":\"630\"},{\"name\":\"Španielsko\",\"ccn3\":\"724\"},{\"name\":\"Západná Sahara\",\"ccn3\":\"732\"},{\"name\":\"Uruguaj\",\"ccn3\":\"858\"},{\"name\":\"Venezuela\",\"ccn3\":\"862\"}]",
+      "prompt_token_count": 463,
+      "ratings": [
+        {
+          "ccn3": "032",
+          "tier": 1
+        },
+        {
+          "ccn3": "068",
+          "tier": 3
+        },
+        {
+          "ccn3": "084",
+          "tier": 5
+        },
+        {
+          "ccn3": "152",
+          "tier": 2
+        },
+        {
+          "ccn3": "170",
+          "tier": 2
+        },
+        {
+          "ccn3": "188",
+          "tier": 3
+        },
+        {
+          "ccn3": "192",
+          "tier": 1
+        },
+        {
+          "ccn3": "214",
+          "tier": 3
+        },
+        {
+          "ccn3": "218",
+          "tier": 3
+        },
+        {
+          "ccn3": "222",
+          "tier": 4
+        },
+        {
+          "ccn3": "226",
+          "tier": 5
+        },
+        {
+          "ccn3": "320",
+          "tier": 4
+        },
+        {
+          "ccn3": "340",
+          "tier": 4
+        },
+        {
+          "ccn3": "484",
+          "tier": 1
+        },
+        {
+          "ccn3": "558",
+          "tier": 4
+        },
+        {
+          "ccn3": "591",
+          "tier": 3
+        },
+        {
+          "ccn3": "600",
+          "tier": 4
+        },
+        {
+          "ccn3": "604",
+          "tier": 2
+        },
+        {
+          "ccn3": "630",
+          "tier": 4
+        },
+        {
+          "ccn3": "724",
+          "tier": 1
+        },
+        {
+          "ccn3": "732",
+          "tier": 5
+        },
+        {
+          "ccn3": "858",
+          "tier": 3
+        },
+        {
+          "ccn3": "862",
+          "tier": 2
+        }
+      ]
+    }
+  },
+  "e2_c08_asia_population": {
+    "en": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Estimate subjective geographic familiarity for a general global English-speaking trivia player. For this clue, tier 1 means the most obvious/common answer a player thinks of first; tier 5 means the most obscure or farflung. Use and distribute candidates across the full 1-to-5 scale. Return exactly one rating for every provided ccn3, with no other countries.\nClue: Which Asian countries have over 50 million people?\n\nCountries to rate (JSON):\n[{\"name\":\"Bangladesh\",\"ccn3\":\"050\"},{\"name\":\"Myanmar\",\"ccn3\":\"104\"},{\"name\":\"China\",\"ccn3\":\"156\"},{\"name\":\"India\",\"ccn3\":\"356\"},{\"name\":\"Indonesia\",\"ccn3\":\"360\"},{\"name\":\"Iran\",\"ccn3\":\"364\"},{\"name\":\"Japan\",\"ccn3\":\"392\"},{\"name\":\"South Korea\",\"ccn3\":\"410\"},{\"name\":\"Pakistan\",\"ccn3\":\"586\"},{\"name\":\"Philippines\",\"ccn3\":\"608\"},{\"name\":\"Vietnam\",\"ccn3\":\"704\"},{\"name\":\"Thailand\",\"ccn3\":\"764\"},{\"name\":\"Turkey\",\"ccn3\":\"792\"}]",
+      "prompt_token_count": 248,
+      "ratings": [
+        {
+          "ccn3": "050",
+          "tier": 2
+        },
+        {
+          "ccn3": "104",
+          "tier": 5
+        },
+        {
+          "ccn3": "156",
+          "tier": 1
+        },
+        {
+          "ccn3": "356",
+          "tier": 1
+        },
+        {
+          "ccn3": "360",
+          "tier": 2
+        },
+        {
+          "ccn3": "364",
+          "tier": 4
+        },
+        {
+          "ccn3": "392",
+          "tier": 1
+        },
+        {
+          "ccn3": "410",
+          "tier": 3
+        },
+        {
+          "ccn3": "586",
+          "tier": 2
+        },
+        {
+          "ccn3": "608",
+          "tier": 3
+        },
+        {
+          "ccn3": "704",
+          "tier": 3
+        },
+        {
+          "ccn3": "764",
+          "tier": 4
+        },
+        {
+          "ccn3": "792",
+          "tier": 5
+        }
+      ]
+    },
+    "sk": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Odhadni subjektívnu geografickú známosť pre typického slovenského alebo českého hráča vedomostnej hry. Pri tejto hádanke znamená úroveň 1 najznámejšiu a najzrejmejšiu odpoveď, ktorá hráčovi napadne ako prvá; úroveň 5 znamená najneznámejšiu alebo najvzdialenejšiu odpoveď. Použi a rozlož krajiny na celej škále od 1 do 5. Vráť presne jedno hodnotenie pre každé zadané ccn3 a nepridávaj iné krajiny.\nHádanka: Ktoré ázijské krajiny majú viac ako 50 miliónov obyvateľov?\n\nCountries to rate (JSON):\n[{\"name\":\"Bangladéš\",\"ccn3\":\"050\"},{\"name\":\"Mjanmarsko\",\"ccn3\":\"104\"},{\"name\":\"Čína\",\"ccn3\":\"156\"},{\"name\":\"India\",\"ccn3\":\"356\"},{\"name\":\"Indonézia\",\"ccn3\":\"360\"},{\"name\":\"Irán\",\"ccn3\":\"364\"},{\"name\":\"Japonsko\",\"ccn3\":\"392\"},{\"name\":\"Južná Kórea\",\"ccn3\":\"410\"},{\"name\":\"Pakistan\",\"ccn3\":\"586\"},{\"name\":\"Filipíny\",\"ccn3\":\"608\"},{\"name\":\"Vietnam\",\"ccn3\":\"704\"},{\"name\":\"Thajsko\",\"ccn3\":\"764\"},{\"name\":\"Turecko\",\"ccn3\":\"792\"}]",
+      "prompt_token_count": 340,
+      "ratings": [
+        {
+          "ccn3": "050",
+          "tier": 5
+        },
+        {
+          "ccn3": "104",
+          "tier": 5
+        },
+        {
+          "ccn3": "156",
+          "tier": 1
+        },
+        {
+          "ccn3": "356",
+          "tier": 1
+        },
+        {
+          "ccn3": "360",
+          "tier": 2
+        },
+        {
+          "ccn3": "364",
+          "tier": 4
+        },
+        {
+          "ccn3": "392",
+          "tier": 2
+        },
+        {
+          "ccn3": "410",
+          "tier": 3
+        },
+        {
+          "ccn3": "586",
+          "tier": 4
+        },
+        {
+          "ccn3": "608",
+          "tier": 4
+        },
+        {
+          "ccn3": "704",
+          "tier": 3
+        },
+        {
+          "ccn3": "764",
+          "tier": 3
+        },
+        {
+          "ccn3": "792",
+          "tier": 2
+        }
+      ]
+    }
+  },
+  "e2_c09_islands": {
+    "en": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Estimate subjective geographic familiarity for a general global English-speaking trivia player. For this clue, tier 1 means the most obvious/common answer a player thinks of first; tier 5 means the most obscure or farflung. Use and distribute candidates across the full 1-to-5 scale. Return exactly one rating for every provided ccn3, with no other countries.\nClue: Which island countries or territories have no land borders?\n\nCountries to rate (JSON):\n[{\"name\":\"Antarctica\",\"ccn3\":\"010\"},{\"name\":\"Australia\",\"ccn3\":\"036\"},{\"name\":\"Bahamas\",\"ccn3\":\"044\"},{\"name\":\"Solomon Islands\",\"ccn3\":\"090\"},{\"name\":\"Sri Lanka\",\"ccn3\":\"144\"},{\"name\":\"Taiwan\",\"ccn3\":\"158\"},{\"name\":\"Cuba\",\"ccn3\":\"192\"},{\"name\":\"Cyprus\",\"ccn3\":\"196\"},{\"name\":\"Falkland Islands\",\"ccn3\":\"238\"},{\"name\":\"Fiji\",\"ccn3\":\"242\"},{\"name\":\"French Southern and Antarctic Lands\",\"ccn3\":\"260\"},{\"name\":\"Greenland\",\"ccn3\":\"304\"},{\"name\":\"Iceland\",\"ccn3\":\"352\"},{\"name\":\"Jamaica\",\"ccn3\":\"388\"},{\"name\":\"Japan\",\"ccn3\":\"392\"},{\"name\":\"Madagascar\",\"ccn3\":\"450\"},{\"name\":\"New Caledonia\",\"ccn3\":\"540\"},{\"name\":\"Vanuatu\",\"ccn3\":\"548\"},{\"name\":\"New Zealand\",\"ccn3\":\"554\"},{\"name\":\"Philippines\",\"ccn3\":\"608\"},{\"name\":\"Puerto Rico\",\"ccn3\":\"630\"},{\"name\":\"Trinidad and Tobago\",\"ccn3\":\"780\"}]",
+      "prompt_token_count": 369,
+      "ratings": [
+        {
+          "ccn3": "010",
+          "tier": 4
+        },
+        {
+          "ccn3": "036",
+          "tier": 1
+        },
+        {
+          "ccn3": "044",
+          "tier": 3
+        },
+        {
+          "ccn3": "090",
+          "tier": 4
+        },
+        {
+          "ccn3": "144",
+          "tier": 2
+        },
+        {
+          "ccn3": "158",
+          "tier": 2
+        },
+        {
+          "ccn3": "192",
+          "tier": 2
+        },
+        {
+          "ccn3": "196",
+          "tier": 3
+        },
+        {
+          "ccn3": "238",
+          "tier": 4
+        },
+        {
+          "ccn3": "242",
+          "tier": 3
+        },
+        {
+          "ccn3": "260",
+          "tier": 5
+        },
+        {
+          "ccn3": "304",
+          "tier": 3
+        },
+        {
+          "ccn3": "352",
+          "tier": 1
+        },
+        {
+          "ccn3": "388",
+          "tier": 2
+        },
+        {
+          "ccn3": "392",
+          "tier": 1
+        },
+        {
+          "ccn3": "450",
+          "tier": 1
+        },
+        {
+          "ccn3": "540",
+          "tier": 5
+        },
+        {
+          "ccn3": "548",
+          "tier": 5
+        },
+        {
+          "ccn3": "554",
+          "tier": 1
+        },
+        {
+          "ccn3": "608",
+          "tier": 2
+        },
+        {
+          "ccn3": "630",
+          "tier": 3
+        },
+        {
+          "ccn3": "780",
+          "tier": 4
+        }
+      ]
+    },
+    "sk": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Odhadni subjektívnu geografickú známosť pre typického slovenského alebo českého hráča vedomostnej hry. Pri tejto hádanke znamená úroveň 1 najznámejšiu a najzrejmejšiu odpoveď, ktorá hráčovi napadne ako prvá; úroveň 5 znamená najneznámejšiu alebo najvzdialenejšiu odpoveď. Použi a rozlož krajiny na celej škále od 1 do 5. Vráť presne jedno hodnotenie pre každé zadané ccn3 a nepridávaj iné krajiny.\nHádanka: Ktoré ostrovné krajiny alebo územia nemajú pozemné hranice?\n\nCountries to rate (JSON):\n[{\"name\":\"Antarktída\",\"ccn3\":\"010\"},{\"name\":\"Austrália\",\"ccn3\":\"036\"},{\"name\":\"Bahamy\",\"ccn3\":\"044\"},{\"name\":\"Salomonove ostrovy\",\"ccn3\":\"090\"},{\"name\":\"Srí Lanka\",\"ccn3\":\"144\"},{\"name\":\"Taiwan\",\"ccn3\":\"158\"},{\"name\":\"Kuba\",\"ccn3\":\"192\"},{\"name\":\"Cyprus\",\"ccn3\":\"196\"},{\"name\":\"Falklandy\",\"ccn3\":\"238\"},{\"name\":\"Fiǆi\",\"ccn3\":\"242\"},{\"name\":\"Francúzske juŽné a antarktické územia\",\"ccn3\":\"260\"},{\"name\":\"Grónsko\",\"ccn3\":\"304\"},{\"name\":\"Island\",\"ccn3\":\"352\"},{\"name\":\"Jamajka\",\"ccn3\":\"388\"},{\"name\":\"Japonsko\",\"ccn3\":\"392\"},{\"name\":\"Madagaskar\",\"ccn3\":\"450\"},{\"name\":\"Nová Kaledónia\",\"ccn3\":\"540\"},{\"name\":\"Vanuatu\",\"ccn3\":\"548\"},{\"name\":\"Nový Zéland\",\"ccn3\":\"554\"},{\"name\":\"Filipíny\",\"ccn3\":\"608\"},{\"name\":\"Portoriko\",\"ccn3\":\"630\"},{\"name\":\"Trinidad a Tobago\",\"ccn3\":\"780\"}]",
+      "prompt_token_count": 473,
+      "ratings": [
+        {
+          "ccn3": "010",
+          "tier": 3
+        },
+        {
+          "ccn3": "036",
+          "tier": 1
+        },
+        {
+          "ccn3": "044",
+          "tier": 3
+        },
+        {
+          "ccn3": "090",
+          "tier": 4
+        },
+        {
+          "ccn3": "144",
+          "tier": 2
+        },
+        {
+          "ccn3": "158",
+          "tier": 2
+        },
+        {
+          "ccn3": "192",
+          "tier": 1
+        },
+        {
+          "ccn3": "196",
+          "tier": 3
+        },
+        {
+          "ccn3": "238",
+          "tier": 4
+        },
+        {
+          "ccn3": "242",
+          "tier": 3
+        },
+        {
+          "ccn3": "260",
+          "tier": 5
+        },
+        {
+          "ccn3": "304",
+          "tier": 2
+        },
+        {
+          "ccn3": "352",
+          "tier": 1
+        },
+        {
+          "ccn3": "388",
+          "tier": 2
+        },
+        {
+          "ccn3": "392",
+          "tier": 1
+        },
+        {
+          "ccn3": "450",
+          "tier": 1
+        },
+        {
+          "ccn3": "540",
+          "tier": 4
+        },
+        {
+          "ccn3": "548",
+          "tier": 5
+        },
+        {
+          "ccn3": "554",
+          "tier": 1
+        },
+        {
+          "ccn3": "608",
+          "tier": 2
+        },
+        {
+          "ccn3": "630",
+          "tier": 3
+        },
+        {
+          "ccn3": "780",
+          "tier": 4
+        }
+      ]
+    }
+  },
+  "e2_c10_africa_borders": {
+    "en": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Estimate subjective geographic familiarity for a general global English-speaking trivia player. For this clue, tier 1 means the most obvious/common answer a player thinks of first; tier 5 means the most obscure or farflung. Use and distribute candidates across the full 1-to-5 scale. Return exactly one rating for every provided ccn3, with no other countries.\nClue: Which African countries border at least five others?\n\nCountries to rate (JSON):\n[{\"name\":\"Algeria\",\"ccn3\":\"012\"},{\"name\":\"Cameroon\",\"ccn3\":\"120\"},{\"name\":\"Central African Republic\",\"ccn3\":\"140\"},{\"name\":\"Chad\",\"ccn3\":\"148\"},{\"name\":\"Republic of the Congo\",\"ccn3\":\"178\"},{\"name\":\"DR Congo\",\"ccn3\":\"180\"},{\"name\":\"Ethiopia\",\"ccn3\":\"231\"},{\"name\":\"Guinea\",\"ccn3\":\"324\"},{\"name\":\"Ivory Coast\",\"ccn3\":\"384\"},{\"name\":\"Kenya\",\"ccn3\":\"404\"},{\"name\":\"Libya\",\"ccn3\":\"434\"},{\"name\":\"Mali\",\"ccn3\":\"466\"},{\"name\":\"Mozambique\",\"ccn3\":\"508\"},{\"name\":\"Niger\",\"ccn3\":\"562\"},{\"name\":\"Senegal\",\"ccn3\":\"686\"},{\"name\":\"South Africa\",\"ccn3\":\"710\"},{\"name\":\"South Sudan\",\"ccn3\":\"728\"},{\"name\":\"Sudan\",\"ccn3\":\"729\"},{\"name\":\"Uganda\",\"ccn3\":\"800\"},{\"name\":\"Tanzania\",\"ccn3\":\"834\"},{\"name\":\"Burkina Faso\",\"ccn3\":\"854\"},{\"name\":\"Zambia\",\"ccn3\":\"894\"}]",
+      "prompt_token_count": 369,
+      "ratings": [
+        {
+          "ccn3": "012",
+          "tier": 2
+        },
+        {
+          "ccn3": "120",
+          "tier": 3
+        },
+        {
+          "ccn3": "140",
+          "tier": 5
+        },
+        {
+          "ccn3": "148",
+          "tier": 4
+        },
+        {
+          "ccn3": "178",
+          "tier": 5
+        },
+        {
+          "ccn3": "180",
+          "tier": 1
+        },
+        {
+          "ccn3": "231",
+          "tier": 1
+        },
+        {
+          "ccn3": "324",
+          "tier": 5
+        },
+        {
+          "ccn3": "384",
+          "tier": 3
+        },
+        {
+          "ccn3": "404",
+          "tier": 1
+        },
+        {
+          "ccn3": "434",
+          "tier": 2
+        },
+        {
+          "ccn3": "466",
+          "tier": 4
+        },
+        {
+          "ccn3": "508",
+          "tier": 3
+        },
+        {
+          "ccn3": "562",
+          "tier": 4
+        },
+        {
+          "ccn3": "686",
+          "tier": 3
+        },
+        {
+          "ccn3": "710",
+          "tier": 1
+        },
+        {
+          "ccn3": "728",
+          "tier": 3
+        },
+        {
+          "ccn3": "729",
+          "tier": 2
+        },
+        {
+          "ccn3": "800",
+          "tier": 2
+        },
+        {
+          "ccn3": "834",
+          "tier": 2
+        },
+        {
+          "ccn3": "854",
+          "tier": 5
+        },
+        {
+          "ccn3": "894",
+          "tier": 4
+        }
+      ]
+    }
+  }
+}
