@@ -7017,6 +7017,120 @@
           }
         ]
       }
+    },
+    {
+      "id": "e2_c10_africa_borders",
+      "expedition": "Global Contrasts",
+      "prompt_en": "Which African countries border at least five others?",
+      "prompt_sk": "Ktoré africké krajiny susedia aspoň s piatimi ďalšími?",
+      "rule_description": "region is Africa and there are at least five land borders.",
+      "valid_ccn3": [
+        "012",
+        "120",
+        "140",
+        "148",
+        "178",
+        "180",
+        "231",
+        "324",
+        "384",
+        "404",
+        "434",
+        "466",
+        "508",
+        "562",
+        "686",
+        "710",
+        "728",
+        "729",
+        "800",
+        "834",
+        "854",
+        "894"
+      ],
+      "rarity_en": {
+        "012": 2,
+        "120": 3,
+        "140": 5,
+        "148": 4,
+        "178": 5,
+        "180": 1,
+        "231": 1,
+        "324": 5,
+        "384": 3,
+        "404": 1,
+        "434": 2,
+        "466": 4,
+        "508": 3,
+        "562": 4,
+        "686": 3,
+        "710": 1,
+        "728": 3,
+        "729": 2,
+        "800": 2,
+        "834": 2,
+        "854": 5,
+        "894": 4
+      },
+      "rarity_sk": {
+        "012": 1,
+        "120": 4,
+        "140": 5,
+        "148": 3,
+        "178": 5,
+        "180": 1,
+        "231": 2,
+        "324": 5,
+        "384": 4,
+        "404": 2,
+        "434": 2,
+        "466": 3,
+        "508": 3,
+        "562": 3,
+        "686": 5,
+        "710": 1,
+        "728": 4,
+        "729": 1,
+        "800": 4,
+        "834": 2,
+        "854": 4,
+        "894": 3
+      },
+      "audit_metrics": {
+        "spearman_rho": 0.7551440329218108,
+        "mean_abs_tier_diff": 0.7272727272727273,
+        "tokens_en": 369,
+        "tokens_sk": 464,
+        "token_ratio": 1.2574525745257452,
+        "missing_ratings_en": 0,
+        "missing_ratings_sk": 0,
+        "top_disagreements": [
+          {
+            "ccn3": "686",
+            "name_en": "Senegal",
+            "name_sk": "Senegal",
+            "tier_en": 3,
+            "tier_sk": 5,
+            "abs_tier_diff": 2
+          },
+          {
+            "ccn3": "800",
+            "name_en": "Uganda",
+            "name_sk": "Uganda",
+            "tier_en": 2,
+            "tier_sk": 4,
+            "abs_tier_diff": 2
+          },
+          {
+            "ccn3": "012",
+            "name_en": "Algeria",
+            "name_sk": "Alžírsko",
+            "tier_en": 2,
+            "tier_sk": 1,
+            "abs_tier_diff": 1
+          }
+        ]
+      }
     }
   ],
   "map_audit": {

@@ -1798,6 +1798,101 @@
           "tier": 4
         }
       ]
+    },
+    "sk": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Odhadni subjektívnu geografickú známosť pre typického slovenského alebo českého hráča vedomostnej hry. Pri tejto hádanke znamená úroveň 1 najznámejšiu a najzrejmejšiu odpoveď, ktorá hráčovi napadne ako prvá; úroveň 5 znamená najneznámejšiu alebo najvzdialenejšiu odpoveď. Použi a rozlož krajiny na celej škále od 1 do 5. Vráť presne jedno hodnotenie pre každé zadané ccn3 a nepridávaj iné krajiny.\nHádanka: Ktoré africké krajiny susedia aspoň s piatimi ďalšími?\n\nCountries to rate (JSON):\n[{\"name\":\"Alžírsko\",\"ccn3\":\"012\"},{\"name\":\"Kamerun\",\"ccn3\":\"120\"},{\"name\":\"Stredoafrická republika\",\"ccn3\":\"140\"},{\"name\":\"Čad\",\"ccn3\":\"148\"},{\"name\":\"Kongo\",\"ccn3\":\"178\"},{\"name\":\"Konžská demokratická republika\",\"ccn3\":\"180\"},{\"name\":\"Etiópia\",\"ccn3\":\"231\"},{\"name\":\"Guinea\",\"ccn3\":\"324\"},{\"name\":\"Pobrežie Slonoviny\",\"ccn3\":\"384\"},{\"name\":\"Keňa\",\"ccn3\":\"404\"},{\"name\":\"Líbya\",\"ccn3\":\"434\"},{\"name\":\"Mali\",\"ccn3\":\"466\"},{\"name\":\"Mozambik\",\"ccn3\":\"508\"},{\"name\":\"Niger\",\"ccn3\":\"562\"},{\"name\":\"Senegal\",\"ccn3\":\"686\"},{\"name\":\"Južná Afrika\",\"ccn3\":\"710\"},{\"name\":\"Južný Sudán\",\"ccn3\":\"728\"},{\"name\":\"Sudán\",\"ccn3\":\"729\"},{\"name\":\"Uganda\",\"ccn3\":\"800\"},{\"name\":\"Tanzánia\",\"ccn3\":\"834\"},{\"name\":\"Burkina Faso\",\"ccn3\":\"854\"},{\"name\":\"Zambia\",\"ccn3\":\"894\"}]",
+      "prompt_token_count": 464,
+      "ratings": [
+        {
+          "ccn3": "012",
+          "tier": 1
+        },
+        {
+          "ccn3": "120",
+          "tier": 4
+        },
+        {
+          "ccn3": "140",
+          "tier": 5
+        },
+        {
+          "ccn3": "148",
+          "tier": 3
+        },
+        {
+          "ccn3": "178",
+          "tier": 5
+        },
+        {
+          "ccn3": "180",
+          "tier": 1
+        },
+        {
+          "ccn3": "231",
+          "tier": 2
+        },
+        {
+          "ccn3": "324",
+          "tier": 5
+        },
+        {
+          "ccn3": "384",
+          "tier": 4
+        },
+        {
+          "ccn3": "404",
+          "tier": 2
+        },
+        {
+          "ccn3": "434",
+          "tier": 2
+        },
+        {
+          "ccn3": "466",
+          "tier": 3
+        },
+        {
+          "ccn3": "508",
+          "tier": 3
+        },
+        {
+          "ccn3": "562",
+          "tier": 3
+        },
+        {
+          "ccn3": "686",
+          "tier": 5
+        },
+        {
+          "ccn3": "710",
+          "tier": 1
+        },
+        {
+          "ccn3": "728",
+          "tier": 4
+        },
+        {
+          "ccn3": "729",
+          "tier": 1
+        },
+        {
+          "ccn3": "800",
+          "tier": 4
+        },
+        {
+          "ccn3": "834",
+          "tier": 2
+        },
+        {
+          "ccn3": "854",
+          "tier": 4
+        },
+        {
+          "ccn3": "894",
+          "tier": 3
+        }
+      ]
     }
   }
 }
