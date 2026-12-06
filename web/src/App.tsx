@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { memo, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import {
   ArrowRight,
   BarChart3,
@@ -131,6 +131,25 @@ interface AuditFeedbackEntry {
 
 type CountryFeature = Feature<Geometry, GeoJsonProperties>
 type MapTransform = { scale: number; x: number; y: number }
+type MapPoint = { x: number; y: number }
+
+interface ActiveMapPointer {
+  clientX: number
+  clientY: number
+  startClientX: number
+  startClientY: number
+  startMapX: number
+  startMapY: number
+  startTransform: MapTransform
+  countryId: string | null
+  dragging: boolean
+}
+
+interface PinchGesture {
+  startDistance: number
+  startMidpoint: MapPoint
+  startTransform: MapTransform
+}
 
 const TIER_DETAILS: Record<Tier, { name_en: string; name_sk: string; color: string }> = {
   1: { name_en: 'Tourist', name_sk: 'Turista', color: '#E2D4AE' },
@@ -412,9 +431,10 @@ function clampMapTransform(
   bounds: [[number, number], [number, number]],
   size: { width: number; height: number },
 ): MapTransform {
+  const scale = Math.min(12, Math.max(1, transform.scale))
   const clampAxis = (offset: number, min: number, max: number, frame: number) => {
-    const scaledMin = min * transform.scale
-    const scaledMax = max * transform.scale
+    const scaledMin = min * scale
+    const scaledMax = max * scale
     const contentSize = scaledMax - scaledMin
     const lower = contentSize > frame ? frame - scaledMax : -scaledMin
     const upper = contentSize > frame ? -scaledMin : frame - scaledMax
@@ -422,7 +442,7 @@ function clampMapTransform(
   }
   return {
     ...transform,
-    scale: Math.min(6, Math.max(1, transform.scale)),
+    scale,
     x: clampAxis(transform.x, bounds[0][0], bounds[1][0], size.width),
     y: clampAxis(transform.y, bounds[0][1], bounds[1][1], size.height),
   }
@@ -452,6 +472,70 @@ function ScoreCounter({ value }: { value: number }) {
   return <>{displayed}</>
 }
 
+interface MapPolygonsProps {
+  countries: { feature: CountryFeature; d: string | undefined }[]
+  countryData: Record<string, Country>
+  graticule: string | undefined
+  language: Language
+  selectedId: string | null
+  validIds: Set<string>
+  revealAnswers: boolean
+  guessCorrect?: boolean
+  rarity: Record<string, number>
+  onHover: (id: string | null) => void
+  groupRef: React.RefObject<SVGGElement | null>
+}
+
+const MapPolygons = memo(function MapPolygons({
+  countries,
+  countryData,
+  graticule,
+  language,
+  selectedId,
+  validIds,
+  revealAnswers,
+  guessCorrect,
+  rarity,
+  onHover,
+  groupRef,
+}: MapPolygonsProps) {
+  return (
+    <g ref={groupRef} className="map-content-group">
+      <path className="map-graticule" d={graticule} />
+      {countries.map(({ feature: countryFeature, d }) => {
+        const rawId = countryFeature.id
+        const id = rawId === undefined ? '' : String(rawId).padStart(3, '0')
+        const country = countryData[id]
+        if (!country) return null
+        const isSelected = selectedId === id
+        const isValid = revealAnswers && validIds.has(id)
+        const isWrongGuess = revealAnswers && isSelected && !guessCorrect
+        const tier = isValid ? getTier(rarity[id]) : null
+        return (
+          <path
+            key={id}
+            d={d}
+            className={[
+              'country-shape',
+              isSelected ? 'is-selected' : '',
+              isValid ? 'is-valid' : '',
+              isWrongGuess ? 'is-wrong-guess' : '',
+            ]
+              .filter(Boolean)
+              .join(' ')}
+            data-country-id={id}
+            style={tier ? { fill: TIER_DETAILS[tier].color } : undefined}
+            vectorEffect="non-scaling-stroke"
+            onMouseEnter={() => onHover(id)}
+            onMouseLeave={() => onHover(null)}
+            aria-label={countryName(country, language)}
+          />
+        )
+      })}
+    </g>
+  )
+})
+
 function MapView({
   data,
   language,
@@ -475,19 +559,14 @@ function MapView({
 }) {
   const [features, setFeatures] = useState<CountryFeature[]>([])
   const [size, setSize] = useState({ width: 1000, height: 520 })
-  const [transform, setTransform] = useState<MapTransform>({ scale: 1, x: 0, y: 0 })
   const [hoveredId, setHoveredId] = useState<string | null>(null)
   const svgRef = useRef<SVGSVGElement>(null)
-  const dragRef = useRef<{
-    x: number
-    y: number
-    clientX: number
-    clientY: number
-    countryId: string | null
-    panX: number
-    panY: number
-    dragging: boolean
-  } | null>(null)
+  const groupRef = useRef<SVGGElement>(null)
+  const transformRef = useRef<MapTransform>({ scale: 1, x: 0, y: 0 })
+  const pendingTransformRef = useRef<MapTransform | null>(null)
+  const transformFrameRef = useRef<number | null>(null)
+  const activePointersRef = useRef(new Map<number, ActiveMapPointer>())
+  const pinchRef = useRef<PinchGesture | null>(null)
 
   useEffect(() => {
     let active = true
@@ -515,13 +594,28 @@ function MapView({
   useEffect(() => {
     const svg = svgRef.current
     if (!svg) return
+    const updateSize = (measuredWidth: number) => {
+      const width = Math.max(1, measuredWidth)
+      const mobileHeight = Math.max(260, Math.min(440, window.innerHeight * 0.52))
+      const height = window.innerWidth <= 640
+        ? Math.max(width * 0.52, mobileHeight)
+        : width * 0.52
+      setSize((current) => (
+        current.width === width && current.height === height
+          ? current
+          : { width, height }
+      ))
+    }
     const observer = new ResizeObserver(([entry]) => {
-      if (!entry) return
-      const width = Math.max(300, entry.contentRect.width)
-      setSize({ width, height: width * 0.52 })
+      if (entry) updateSize(entry.contentRect.width)
     })
+    const handleResize = () => updateSize(svg.getBoundingClientRect().width)
     observer.observe(svg)
-    return () => observer.disconnect()
+    window.addEventListener('resize', handleResize)
+    return () => {
+      observer.disconnect()
+      window.removeEventListener('resize', handleResize)
+    }
   }, [])
 
   const mapPaths = useMemo(() => {
@@ -549,8 +643,175 @@ function MapView({
       })),
     }
   }, [features, size])
-  const activeHover = hoveredId ? data.countries[hoveredId] : undefined
-  const boundedTransform = clampMapTransform(transform, mapPaths.bounds, size)
+  const queueTransform = useCallback((next: MapTransform) => {
+    const clamped = clampMapTransform(next, mapPaths.bounds, size)
+    transformRef.current = clamped
+    pendingTransformRef.current = clamped
+    if (transformFrameRef.current !== null) return
+    transformFrameRef.current = requestAnimationFrame(() => {
+      transformFrameRef.current = null
+      const pending = pendingTransformRef.current
+      const group = groupRef.current
+      if (!pending || !group) return
+      group.style.transform = `translate3d(${pending.x}px, ${pending.y}px, 0) scale(${pending.scale})`
+    })
+  }, [mapPaths.bounds, size])
+
+  useEffect(() => {
+    queueTransform(transformRef.current)
+  }, [queueTransform])
+
+  useEffect(() => () => {
+    if (transformFrameRef.current !== null) {
+      cancelAnimationFrame(transformFrameRef.current)
+    }
+  }, [])
+
+  const onHover = useCallback((id: string | null) => {
+    setHoveredId(id)
+  }, [])
+
+  function toMapPoint(clientX: number, clientY: number): MapPoint {
+    const rect = svgRef.current?.getBoundingClientRect()
+    if (!rect || !rect.width || !rect.height) return { x: 0, y: 0 }
+    return {
+      x: ((clientX - rect.left) / rect.width) * size.width,
+      y: ((clientY - rect.top) / rect.height) * size.height,
+    }
+  }
+
+  function beginPinch() {
+    const pointers = [...activePointersRef.current.values()].slice(0, 2)
+    if (pointers.length < 2) return
+    const midpoint = toMapPoint(
+      (pointers[0].clientX + pointers[1].clientX) / 2,
+      (pointers[0].clientY + pointers[1].clientY) / 2,
+    )
+    pinchRef.current = {
+      startDistance: Math.hypot(
+        pointers[1].clientX - pointers[0].clientX,
+        pointers[1].clientY - pointers[0].clientY,
+      ),
+      startMidpoint: midpoint,
+      startTransform: clampMapTransform(transformRef.current, mapPaths.bounds, size),
+    }
+    activePointersRef.current.forEach((pointer) => {
+      pointer.countryId = null
+      pointer.dragging = true
+    })
+  }
+
+  function updatePointer(event: React.PointerEvent<SVGSVGElement>) {
+    const pointer = activePointersRef.current.get(event.pointerId)
+    if (!pointer) return
+    pointer.clientX = event.clientX
+    pointer.clientY = event.clientY
+
+    if (activePointersRef.current.size >= 2) {
+      if (!pinchRef.current) beginPinch()
+      const gesture = pinchRef.current
+      const pointers = [...activePointersRef.current.values()].slice(0, 2)
+      if (!gesture || pointers.length < 2) return
+      const distance = Math.hypot(
+        pointers[1].clientX - pointers[0].clientX,
+        pointers[1].clientY - pointers[0].clientY,
+      )
+      const midpoint = toMapPoint(
+        (pointers[0].clientX + pointers[1].clientX) / 2,
+        (pointers[0].clientY + pointers[1].clientY) / 2,
+      )
+      const scale = Math.min(
+        12,
+        Math.max(1, gesture.startTransform.scale * distance / Math.max(1, gesture.startDistance)),
+      )
+      const ratio = scale / gesture.startTransform.scale
+      queueTransform({
+        scale,
+        x: midpoint.x - (gesture.startMidpoint.x - gesture.startTransform.x) * ratio,
+        y: midpoint.y - (gesture.startMidpoint.y - gesture.startTransform.y) * ratio,
+      })
+      return
+    }
+
+    if (!pointer.dragging && Math.hypot(
+      event.clientX - pointer.startClientX,
+      event.clientY - pointer.startClientY,
+    ) < 5) return
+    pointer.dragging = true
+    const currentPoint = toMapPoint(event.clientX, event.clientY)
+    queueTransform({
+      ...pointer.startTransform,
+      x: pointer.startTransform.x + currentPoint.x - pointer.startMapX,
+      y: pointer.startTransform.y + currentPoint.y - pointer.startMapY,
+    })
+  }
+
+  function resetPointersAfterGesture() {
+    if (activePointersRef.current.size >= 2) {
+      beginPinch()
+      return
+    }
+    pinchRef.current = null
+    const remaining = activePointersRef.current.values().next().value as ActiveMapPointer | undefined
+    if (!remaining) return
+    const point = toMapPoint(remaining.clientX, remaining.clientY)
+    remaining.startClientX = remaining.clientX
+    remaining.startClientY = remaining.clientY
+    remaining.startMapX = point.x
+    remaining.startMapY = point.y
+    remaining.startTransform = clampMapTransform(transformRef.current, mapPaths.bounds, size)
+    remaining.countryId = null
+    remaining.dragging = true
+  }
+
+  function handlePointerDown(event: React.PointerEvent<SVGSVGElement>) {
+    if (event.button !== 0 && event.pointerType === 'mouse') return
+    const countryId = (event.target as Element)
+      .closest('.country-shape')
+      ?.getAttribute('data-country-id') ?? null
+    const point = toMapPoint(event.clientX, event.clientY)
+    activePointersRef.current.set(event.pointerId, {
+      clientX: event.clientX,
+      clientY: event.clientY,
+      startClientX: event.clientX,
+      startClientY: event.clientY,
+      startMapX: point.x,
+      startMapY: point.y,
+      startTransform: clampMapTransform(transformRef.current, mapPaths.bounds, size),
+      countryId,
+      dragging: false,
+    })
+    event.currentTarget.setPointerCapture(event.pointerId)
+    if (activePointersRef.current.size >= 2) beginPinch()
+  }
+
+  function handlePointerUp(event: React.PointerEvent<SVGSVGElement>) {
+    const pointer = activePointersRef.current.get(event.pointerId)
+    if (!pointer) return
+    const wasPinching = pinchRef.current !== null
+    updatePointer(event)
+    if (!wasPinching && !pointer.dragging && pointer.countryId) onSelect(pointer.countryId)
+    activePointersRef.current.delete(event.pointerId)
+    resetPointersAfterGesture()
+  }
+
+  function handlePointerCancel(event: React.PointerEvent<SVGSVGElement>) {
+    activePointersRef.current.delete(event.pointerId)
+    resetPointersAfterGesture()
+  }
+
+  function zoomAtCenter(factor: number) {
+    const current = clampMapTransform(transformRef.current, mapPaths.bounds, size)
+    const scale = Math.min(12, Math.max(1, current.scale * factor))
+    const ratio = scale / current.scale
+    const centerX = size.width / 2
+    const centerY = size.height / 2
+    queueTransform({
+      scale,
+      x: centerX - (centerX - current.x) * ratio,
+      y: centerY - (centerY - current.y) * ratio,
+    })
+  }
 
   useEffect(() => {
     const svg = svgRef.current
@@ -561,91 +822,21 @@ function MapView({
       const rect = svg.getBoundingClientRect()
       const anchorX = ((event.clientX - rect.left) / rect.width) * size.width
       const anchorY = ((event.clientY - rect.top) / rect.height) * size.height
+      const current = clampMapTransform(transformRef.current, mapPaths.bounds, size)
       const factor = Math.exp(-Math.max(-120, Math.min(120, event.deltaY)) * 0.002)
-      setTransform((current) => {
-        const bounded = clampMapTransform(current, mapPaths.bounds, size)
-        const scale = Math.min(6, Math.max(1, bounded.scale * factor))
-        const ratio = scale / bounded.scale
-        return clampMapTransform({
-          scale,
-          x: anchorX - (anchorX - bounded.x) * ratio,
-          y: anchorY - (anchorY - bounded.y) * ratio,
-        }, mapPaths.bounds, size)
+      const scale = Math.min(12, Math.max(1, current.scale * factor))
+      const ratio = scale / current.scale
+      queueTransform({
+        scale,
+        x: anchorX - (anchorX - current.x) * ratio,
+        y: anchorY - (anchorY - current.y) * ratio,
       })
     }
     svg.addEventListener('wheel', handleWheel, { passive: false })
     return () => svg.removeEventListener('wheel', handleWheel)
-  }, [mapPaths.bounds, size])
+  }, [mapPaths.bounds, queueTransform, size])
 
-  function handlePointerDown(event: React.PointerEvent<SVGSVGElement>) {
-    if (event.button !== 0) return
-    const bounds = event.currentTarget.getBoundingClientRect()
-    const countryId = (event.target as Element)
-      .closest('.country-shape')
-      ?.getAttribute('data-country-id') ?? null
-    dragRef.current = {
-      x: ((event.clientX - bounds.left) / bounds.width) * size.width,
-      y: ((event.clientY - bounds.top) / bounds.height) * size.height,
-      clientX: event.clientX,
-      clientY: event.clientY,
-      countryId,
-      panX: boundedTransform.x,
-      panY: boundedTransform.y,
-      dragging: false,
-    }
-    event.currentTarget.setPointerCapture(event.pointerId)
-  }
-
-  function panMapToPointer(event: React.PointerEvent<SVGSVGElement>, point: NonNullable<typeof dragRef.current>) {
-    const bounds = event.currentTarget.getBoundingClientRect()
-    const x = ((event.clientX - bounds.left) / bounds.width) * size.width
-    const y = ((event.clientY - bounds.top) / bounds.height) * size.height
-    setTransform((current) => clampMapTransform({
-      ...clampMapTransform(current, mapPaths.bounds, size),
-      x: point.panX + x - point.x,
-      y: point.panY + y - point.y,
-    }, mapPaths.bounds, size))
-  }
-
-  function handlePointerMove(event: React.PointerEvent<SVGSVGElement>) {
-    const point = dragRef.current
-    if (!point) return
-    if (!point.dragging) {
-      if (Math.hypot(event.clientX - point.clientX, event.clientY - point.clientY) < 5) return
-      point.dragging = true
-    }
-    panMapToPointer(event, point)
-  }
-
-  function handlePointerUp(event: React.PointerEvent<SVGSVGElement>) {
-    const point = dragRef.current
-    if (point) {
-      if (!point.dragging && Math.hypot(
-        event.clientX - point.clientX,
-        event.clientY - point.clientY,
-      ) >= 5) {
-        point.dragging = true
-      }
-      if (point.dragging) panMapToPointer(event, point)
-      else if (point.countryId) onSelect(point.countryId)
-    }
-    dragRef.current = null
-  }
-
-  function zoomAtCenter(nextScale: number) {
-    const scale = Math.min(6, Math.max(1, nextScale))
-    setTransform((current) => {
-      const bounded = clampMapTransform(current, mapPaths.bounds, size)
-      const ratio = scale / bounded.scale
-      const centerX = size.width / 2
-      const centerY = size.height / 2
-      return clampMapTransform({
-        scale,
-        x: centerX - (centerX - bounded.x) * ratio,
-        y: centerY - (centerY - bounded.y) * ratio,
-      }, mapPaths.bounds, size)
-    })
-  }
+  const activeHover = hoveredId ? data.countries[hoveredId] : undefined
 
   return (
     <div className="map-frame">
@@ -655,7 +846,7 @@ function MapView({
             type="button"
             className="icon-button"
             aria-label={copyText.zoomOut}
-            onClick={() => zoomAtCenter(boundedTransform.scale / 1.2)}
+            onClick={() => zoomAtCenter(1 / 1.2)}
           >
             <Minus size={16} />
           </button>
@@ -663,7 +854,7 @@ function MapView({
             type="button"
             className="icon-button"
             aria-label={copyText.zoomIn}
-            onClick={() => zoomAtCenter(boundedTransform.scale * 1.2)}
+            onClick={() => zoomAtCenter(1.2)}
           >
             <Plus size={16} />
           </button>
@@ -671,9 +862,7 @@ function MapView({
             type="button"
             className="icon-button"
             aria-label={copyText.resetMap}
-            onClick={() => {
-              setTransform(clampMapTransform({ scale: 1, x: 0, y: 0 }, mapPaths.bounds, size))
-            }}
+            onClick={() => queueTransform({ scale: 1, x: 0, y: 0 })}
           >
             <RotateCcw size={15} />
           </button>
@@ -687,11 +876,9 @@ function MapView({
           role="img"
           aria-label={copyText.mapLabel}
           onPointerDown={handlePointerDown}
-          onPointerMove={handlePointerMove}
+          onPointerMove={updatePointer}
           onPointerUp={handlePointerUp}
-          onPointerCancel={() => {
-            dragRef.current = null
-          }}
+          onPointerCancel={handlePointerCancel}
         >
           <defs>
             <pattern
@@ -704,40 +891,19 @@ function MapView({
             </pattern>
           </defs>
           <rect width={size.width} height={size.height} fill="url(#map-grid)" />
-          <g transform={`translate(${boundedTransform.x} ${boundedTransform.y}) scale(${boundedTransform.scale})`}>
-            <path className="map-graticule" d={mapPaths.graticule} />
-            {mapPaths.countries.map(({ feature: countryFeature, d }) => {
-              const rawId = countryFeature.id
-              const id = rawId === undefined ? '' : String(rawId).padStart(3, '0')
-              const country = data.countries[id]
-              if (!country) return null
-              const isSelected = selectedId === id
-              const isHovered = hoveredId === id
-              const isValid = revealAnswers && validIds.has(id)
-              const isWrongGuess = revealAnswers && isSelected && !guessCorrect
-              const tier = isValid ? getTier(rarity[id]) : null
-              return (
-                <path
-                  key={id}
-                  d={d}
-                  className={[
-                    'country-shape',
-                    isSelected ? 'is-selected' : '',
-                    isHovered ? 'is-hovered' : '',
-                    isValid ? 'is-valid' : '',
-                    isWrongGuess ? 'is-wrong-guess' : '',
-                  ]
-                    .filter(Boolean)
-                    .join(' ')}
-                  data-country-id={id}
-                  style={tier ? { fill: TIER_DETAILS[tier].color } : undefined}
-                  onMouseEnter={() => setHoveredId(id)}
-                  onMouseLeave={() => setHoveredId(null)}
-                  aria-label={countryName(country, language)}
-                />
-              )
-            })}
-          </g>
+          <MapPolygons
+            countries={mapPaths.countries}
+            countryData={data.countries}
+            graticule={mapPaths.graticule}
+            language={language}
+            selectedId={selectedId}
+            validIds={validIds}
+            revealAnswers={revealAnswers}
+            guessCorrect={guessCorrect}
+            rarity={rarity}
+            onHover={onHover}
+            groupRef={groupRef}
+          />
         </svg>
         <div className="map-tooltip" aria-live="polite">
           <span className="tooltip-pin">
@@ -781,7 +947,7 @@ function AuditMetrics({ clue, data, language }: { clue: Clue; data: GameData; la
         </div>
         <span className="metric-chip">
           <BarChart3 size={14} />
-          {text.auditedClues}
+          {data.clues.length} {text.auditedClues}
         </span>
       </div>
       <div className="metric-grid">

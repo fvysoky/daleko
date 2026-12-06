@@ -499,6 +499,7 @@
 
 .map-canvas {
   position: relative;
+  touch-action: none;
   background-color: var(--ocean);
   background-image:
     linear-gradient(rgba(30, 53, 77, .055) 1px, transparent 1px),
@@ -564,8 +565,11 @@
   stroke-dasharray: 3 2;
 }
 
-.world-map > g {
-  transition: transform .12s ease-out;
+.map-content-group {
+  transform: translate3d(0, 0, 0) scale(1);
+  transform-box: view-box;
+  transform-origin: 0 0;
+  will-change: transform;
 }
 
 .map-tooltip {
@@ -1246,6 +1250,7 @@
   display: inline-flex;
   align-items: center;
   gap: 5px;
+  white-space: nowrap;
   color: #625e55;
   font-family: "IBM Plex Mono", monospace;
   font-size: 7px;
@@ -2373,5 +2378,59 @@
 
   .round-audit-row span:last-child {
     display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  html,
+  body,
+  #root {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  .app-shell,
+  .game-layout,
+  .game-column,
+  .audit-overview {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .app-shell {
+    width: 100%;
+    padding-inline: 12px;
+    overflow-x: clip;
+  }
+
+  .audit-notes-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .metric-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .audit-card,
+  .audit-table-card,
+  .feedback-log-card,
+  .audit-note-card {
+    min-width: 0;
+  }
+
+  .section-heading {
+    min-width: 0;
+    flex-wrap: wrap;
+  }
+
+  .metric-chip {
+    white-space: normal;
+  }
+
+  .map-canvas,
+  .world-map {
+    touch-action: none;
   }
 }
