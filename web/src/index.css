@@ -1,14 +1,13 @@
 @import "tailwindcss";
 
 :root {
-  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  color: #e2e8f0;
-  background: #080e19;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #1f1d1b;
+  background: #f4efe2;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  font-optical-sizing: auto;
   font-weight: 400;
 }
 
@@ -20,9 +19,12 @@ body {
   margin: 0;
   min-width: 360px;
   min-height: 100vh;
-  background:
-    radial-gradient(ellipse at 42% -20%, rgba(32, 63, 105, .2), transparent 55%),
-    #080e19;
+  background-color: #f4efe2;
+  background-image:
+    radial-gradient(rgba(31, 29, 27, .035) .55px, transparent .55px),
+    radial-gradient(rgba(31, 29, 27, .018) .55px, transparent .55px);
+  background-position: 0 0, 4px 4px;
+  background-size: 8px 8px;
 }
 
 button,
@@ -38,11 +40,11 @@ button {
 button:focus-visible,
 input:focus-visible,
 select:focus-visible {
-  outline: 2px solid #65d8bb;
+  outline: 2px solid #b83b2a;
   outline-offset: 2px;
 }
 
 ::selection {
-  color: #06120f;
-  background: #65d8bb;
+  color: #f4efe2;
+  background: #1e354d;
 }

@@ -19,7 +19,7 @@ import {
   Trophy,
   X,
 } from 'lucide-react'
-import { geoNaturalEarth1, geoPath } from 'd3-geo'
+import { geoGraticule10, geoNaturalEarth1, geoPath } from 'd3-geo'
 import type {
   Feature,
   FeatureCollection,
@@ -126,7 +126,6 @@ const copy = {
     expeditionOne: 'Europe & Central Europe',
     expeditionTwo: 'Global contrasts',
     yourScore: 'YOUR SCORE',
-    clues: 'clues',
     clue: 'CLUE',
     clueOf: 'of',
     chooseCountry: 'Choose a country',
@@ -200,7 +199,6 @@ const copy = {
     expeditionOne: 'Európa a stredná Európa',
     expeditionTwo: 'Globálne kontrasty',
     yourScore: 'TVOJE BODY',
-    clues: 'hádanky',
     clue: 'HÁDANKA',
     clueOf: 'z',
     chooseCountry: 'Vyber krajinu',
@@ -271,6 +269,17 @@ const copy = {
 function countryName(country: Country | undefined, language: Language) {
   if (!country) return ''
   return language === 'sk' ? country.name_sk : country.name_en
+}
+
+function clueCountLabel(count: number, language: Language) {
+  if (language === 'en') return count === 1 ? 'clue' : 'clues'
+  const lastTwoDigits = count % 100
+  const lastDigit = count % 10
+  if (lastTwoDigits === 1) return 'hádanka'
+  if (lastDigit >= 2 && lastDigit <= 4 && (lastTwoDigits < 12 || lastTwoDigits > 14)) {
+    return 'hádanky'
+  }
+  return 'hádaniek'
 }
 
 function ruleDescription(clue: Clue, language: Language) {
@@ -372,18 +381,23 @@ function MapView({
     return () => observer.disconnect()
   }, [])
 
-  const projection = useMemo(
-    () =>
-      geoNaturalEarth1().fitSize(
+  const mapPaths = useMemo(() => {
+    const projection = geoNaturalEarth1().fitSize(
         [size.width - 30, size.height - 32],
         {
           type: 'FeatureCollection',
           features,
         },
-      ),
-    [features, size],
-  )
-  const path = useMemo(() => geoPath(projection), [projection])
+      )
+    const path = geoPath(projection)
+    return {
+      graticule: path(geoGraticule10()) ?? undefined,
+      countries: features.map((countryFeature) => ({
+        feature: countryFeature,
+        d: path(countryFeature) ?? undefined,
+      })),
+    }
+  }, [features, size])
   const activeHover = hoveredId ? data.countries[hoveredId] : undefined
 
   function handleWheel(event: React.WheelEvent<SVGSVGElement>) {
@@ -480,12 +494,13 @@ function MapView({
               height="38"
               patternUnits="userSpaceOnUse"
             >
-              <circle cx="1" cy="1" r="1" fill="#334155" opacity=".34" />
+              <circle cx="1" cy="1" r="1" fill="#1e354d" opacity=".16" />
             </pattern>
           </defs>
           <rect width={size.width} height={size.height} fill="url(#map-grid)" />
           <g transform={`translate(${pan.x} ${pan.y}) scale(${zoom})`}>
-            {features.map((countryFeature) => {
+            <path className="map-graticule" d={mapPaths.graticule} />
+            {mapPaths.countries.map(({ feature: countryFeature, d }) => {
               const rawId = countryFeature.id
               const id = rawId === undefined ? '' : String(rawId).padStart(3, '0')
               const country = data.countries[id]
@@ -493,7 +508,6 @@ function MapView({
               const isSelected = selectedId === id
               const isHovered = hoveredId === id
               const isValid = validCountries.has(id)
-              const d = path(countryFeature) ?? undefined
               return (
                 <path
                   key={id}
@@ -628,7 +642,6 @@ function AuditOverview({ data, language }: { data: GameData; language: Language 
           <div className="patch-list">
             {patches.filter((patch) => patch.changed).map((patch) => (
               <div className="name-patch-row" key={patch.ccn3}>
-                <span className="country-code">{patch.ccn3}</span>
                 <del>{patch.name_sk_before}</del>
                 <ArrowRight size={13} />
                 <b>{patch.name_sk_after}</b>
@@ -876,7 +889,7 @@ function App() {
               <div className="progress-wrap">
                 <div className="progress-meta">
                   <span>{text.expeditionProgress}</span>
-                  <b>{playedCount} / {expeditionClues.length} {text.clues}</b>
+                  <b>{playedCount} / {expeditionClues.length} {clueCountLabel(expeditionClues.length, language)}</b>
                 </div>
                 <div className="progress-track"><span style={{ width: `${clueProgress}%` }} /></div>
               </div>
@@ -1047,7 +1060,7 @@ function App() {
               {currentAnswer && <div className="mini-country-list">
                 {currentClue?.valid_ccn3.slice(0, 4).map((id) => (
                   <button type="button" key={id} disabled={Boolean(currentAnswer)} onClick={() => { setSelectedId(id); setSearchText(countryName(data.countries[id], language)) }}>
-                    <span>{countryName(data.countries[id], language)}</span><span>{id}</span>
+                    <span>{countryName(data.countries[id], language)}</span>
                   </button>
                 ))}
               </div>}
@@ -1056,7 +1069,7 @@ function App() {
               <div className="side-card-heading"><span className="side-icon gold"><Trophy size={16} /></span><div><h3>{text.yourScore}</h3><span>{text.expeditionProgress}</span></div></div>
               <div className="score-summary-number">{expeditionScore}<small> pts</small></div>
               <div className="score-progress-track"><span style={{ width: `${clueProgress}%` }} /></div>
-              <div className="score-summary-footer"><span>{playedCount} / {expeditionClues.length} {text.clues}</span><span>{Object.keys(votes).length} {text.communityVotes}</span></div>
+              <div className="score-summary-footer"><span>{playedCount} / {expeditionClues.length} {clueCountLabel(expeditionClues.length, language)}</span><span>{Object.keys(votes).length} {text.communityVotes}</span></div>
             </section>
             <div className="side-note"><ShieldCheck size={15} /><span>{text.dataNote}</span></div>
           </aside>
