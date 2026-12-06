@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import {
-  ArrowDownRight,
   ArrowRight,
   BarChart3,
   Check,
@@ -108,14 +107,40 @@ interface GuessResult {
   correct: boolean
 }
 
-interface CommunityVote {
-  tier: Tier
+type AiRarityFeedback = 'agree' | 'disagree'
+type FeedbackReason =
+  | 'translation_mismatch'
+  | 'outdated_disputed_data'
+  | 'ambiguous_clue'
+
+interface AuditFeedbackEntry {
+  clueId: string
+  ccn3: string
+  clueTitleEn: string
+  clueTitleSk: string
+  countryNameEn: string
+  countryNameSk: string
+  aiRarity?: AiRarityFeedback
+  suggestedTier?: Tier
+  clueFlag?: {
+    reasons: FeedbackReason[]
+    note: string
+  }
   updatedAt: number
 }
 
 type CountryFeature = Feature<Geometry, GeoJsonProperties>
+type MapTransform = { scale: number; x: number; y: number }
 
-const VOTE_STORAGE_KEY = 'daleko.communityVotes.v1'
+const TIER_DETAILS: Record<Tier, { name_en: string; name_sk: string; color: string }> = {
+  1: { name_en: 'Tourist', name_sk: 'Turista', color: '#E2D4AE' },
+  2: { name_en: 'Wayfarer', name_sk: 'Pútnik', color: '#9AB396' },
+  3: { name_en: 'Explorer', name_sk: 'Prieskumník', color: '#D4A24C' },
+  4: { name_en: 'Cartographer', name_sk: 'Kartograf', color: '#C8643C' },
+  5: { name_en: 'Navigator', name_sk: 'Moreplavec', color: '#8F2424' },
+}
+
+const FEEDBACK_STORAGE_KEY = 'daleko.communityAuditFeedback.v1'
 
 const copy = {
   en: {
@@ -156,14 +181,14 @@ const copy = {
     tokenRatio: 'SK prompt-token tax',
     disagreements: 'Where familiarity differs',
     noDisagreements: 'The two ratings agree for this clue.',
-    community: 'Community adjustment',
-    disagree: 'Disagree with AI tier?',
-    yourTier: 'Your familiarity tier',
-    voteSaved: 'Vote saved',
-    currentTier: 'Current community tier',
-    adjustedScore: 'Community-adjusted score',
+    community: 'Community audit feedback',
+    disagree: 'Disagree',
+    yourTier: 'Suggested AI tier',
+    voteSaved: 'Feedback saved',
+    currentTier: 'Suggested tier',
+    adjustedScore: 'AI-estimated score',
     mapLabel: 'WORLD MAP',
-    mapHelp: 'Scroll to zoom · drag empty space to pan',
+    mapHelp: 'Scroll to zoom · drag map to pan',
     countrySelected: 'Selected country',
     mapHover: 'Hover a country to explore',
     zoomIn: 'Zoom in',
@@ -182,7 +207,7 @@ const copy = {
     expeditionProgress: 'Expedition progress',
     answers: 'answers',
     pointsShort: 'PTS',
-    communityVotes: 'community votes',
+    communityVotes: 'feedback entries',
     dataNote: 'Clue validity is computed deterministically. AI is used only for subjective familiarity tiers.',
     loading: 'Preparing your map…',
     loadError: 'The game data could not be loaded.',
@@ -190,6 +215,34 @@ const copy = {
     auditedClues: 'audited clues',
     voteFor: 'Vote tier',
     noCountry: 'No country selected',
+    rank: 'Traveler rank',
+    route: 'EXPEDITION ROUTE',
+    averageMetrics: 'Average metrics across all clues',
+    clueTitle: 'Clue',
+    rho: 'Spearman ρ (EN/SK)',
+    meanTierDiff: 'Mean tier diff',
+    tokenTax: 'SK token tax',
+    topDisagreement: 'Top EN vs. SK disagreement',
+    aiRarityFeedback: 'AI Rarity Feedback',
+    agree: 'Agree',
+    suggestedTier: 'Suggested tier',
+    flagClueOrAnswer: 'Flag clue or factual answer',
+    translationMismatch: 'Translation mismatch',
+    outdatedDisputedData: 'Outdated or disputed data',
+    ambiguousClue: 'Ambiguous clue',
+    optionalNote: 'Optional short note',
+    notePlaceholder: 'Add context (max 240 characters)',
+    saveFeedback: 'Save clue feedback',
+    savedFeedback: 'Saved',
+    noFeedbackEntries: 'No community audit feedback has been saved on this device.',
+    downloadJson: 'Download JSON',
+    clearLocalLog: 'Clear local log',
+    aiEstimatedPoints: 'AI-est. pts',
+    loggedAt: 'Updated',
+    communityFeedbackLog: 'Community Audit Feedback',
+    aiAgreeLabel: 'Agreed with AI rarity',
+    aiDisagreeLabel: 'Disagreed with AI rarity',
+    factualFlagLabel: 'Clue / answer flag',
   },
   sk: {
     subtitle: 'O kúsok bližšie ku všetkým',
@@ -229,14 +282,14 @@ const copy = {
     tokenRatio: 'Daň za SK tokeny',
     disagreements: 'Rozdiely v známosti',
     noDisagreements: 'Pri tejto hádanke sa odhady zhodujú.',
-    community: 'Úprava komunity',
-    disagree: 'Nesúhlasíš s úrovňou AI?',
+    community: 'Spätná väzba komunity',
+    disagree: 'Nesúhlasím',
     yourTier: 'Tvoja úroveň známosti',
     voteSaved: 'Hlas uložený',
-    currentTier: 'Aktuálna komunitná úroveň',
-    adjustedScore: 'Body po úprave komunity',
+    currentTier: 'Navrhovaná úroveň',
+    adjustedScore: 'Body podľa AI odhadu',
     mapLabel: 'MAPA SVETA',
-    mapHelp: 'Kolieskom približuj · prázdnu plochu potiahni',
+    mapHelp: 'Kolieskom približuj · potiahni mapu',
     countrySelected: 'Vybraná krajina',
     mapHover: 'Preskúmaj krajiny kurzorom',
     zoomIn: 'Priblížiť',
@@ -255,7 +308,7 @@ const copy = {
     expeditionProgress: 'Priebeh expedície',
     answers: 'odpovedí',
     pointsShort: 'BODY',
-    communityVotes: 'hlasy komunity',
+    communityVotes: 'záznamov spätnej väzby',
     dataNote: 'Platnosť hádaniek sa počíta deterministicky. AI odhaduje iba subjektívnu známosť.',
     loading: 'Pripravujeme mapu…',
     loadError: 'Herné dáta sa nepodarilo načítať.',
@@ -263,6 +316,34 @@ const copy = {
     auditedClues: 'auditovaných hádaniek',
     voteFor: 'Hlasovať za úroveň',
     noCountry: 'Nie je vybraná krajina',
+    rank: 'Pútnická hodnosť',
+    route: 'TRASA EXPEDÍCIE',
+    averageMetrics: 'Priemerné metriky všetkých hádaniek',
+    clueTitle: 'Hádanka',
+    rho: 'Spearmanovo ρ (EN/SK)',
+    meanTierDiff: 'Priemerný rozdiel úrovní',
+    tokenTax: 'Daň za SK tokeny',
+    topDisagreement: 'Najväčší rozdiel EN vs. SK',
+    aiRarityFeedback: 'Spätná väzba k AI známosti',
+    agree: 'Súhlasím',
+    suggestedTier: 'Navrhovaná úroveň',
+    flagClueOrAnswer: 'Označiť hádanku alebo faktickú odpoveď',
+    translationMismatch: 'Nesúlad v preklade',
+    outdatedDisputedData: 'Neaktuálne alebo sporné údaje',
+    ambiguousClue: 'Nejednoznačná hádanka',
+    optionalNote: 'Voliteľná krátka poznámka',
+    notePlaceholder: 'Doplň kontext (max. 240 znakov)',
+    saveFeedback: 'Uložiť spätnú väzbu',
+    savedFeedback: 'Uložené',
+    noFeedbackEntries: 'V tomto zariadení zatiaľ nie je uložená žiadna spätná väzba.',
+    downloadJson: 'Stiahnuť JSON',
+    clearLocalLog: 'Vymazať miestny záznam',
+    aiEstimatedPoints: 'AI odhad bodov',
+    loggedAt: 'Aktualizované',
+    communityFeedbackLog: 'Spätná väzba auditu komunity',
+    aiAgreeLabel: 'Súhlas s AI známosťou',
+    aiDisagreeLabel: 'Nesúhlas s AI známosťou',
+    factualFlagLabel: 'Označenie hádanky / odpovede',
   },
 } as const
 
@@ -300,23 +381,75 @@ function ruleDescription(clue: Clue, language: Language) {
     : clue.rule_description
 }
 
+function feedbackReasonLabel(reason: FeedbackReason, language: Language) {
+  const labels = copy[language]
+  if (reason === 'translation_mismatch') return labels.translationMismatch
+  if (reason === 'outdated_disputed_data') return labels.outdatedDisputedData
+  return labels.ambiguousClue
+}
+
 function getTier(value: number | undefined): Tier | null {
   if (!value || value < 1 || value > 5) return null
   return value as Tier
 }
 
-function readVotes(): Record<string, CommunityVote> {
+function readFeedbackLog(): AuditFeedbackEntry[] {
   try {
-    const stored = localStorage.getItem(VOTE_STORAGE_KEY)
-    return stored ? (JSON.parse(stored) as Record<string, CommunityVote>) : {}
+    const stored = localStorage.getItem(FEEDBACK_STORAGE_KEY)
+    return stored ? (JSON.parse(stored) as AuditFeedbackEntry[]) : []
   } catch (error) {
-    console.error('Could not read Daleko community votes from localStorage.', error)
-    return {}
+    console.error('Could not read Daleko audit feedback from localStorage.', error)
+    return []
   }
 }
 
 function tierPoints(tier: Tier | null) {
   return tier ? tier * 20 : 0
+}
+
+function clampMapTransform(
+  transform: MapTransform,
+  bounds: [[number, number], [number, number]],
+  size: { width: number; height: number },
+): MapTransform {
+  const clampAxis = (offset: number, min: number, max: number, frame: number) => {
+    const scaledMin = min * transform.scale
+    const scaledMax = max * transform.scale
+    const contentSize = scaledMax - scaledMin
+    const lower = contentSize > frame ? frame - scaledMax : -scaledMin
+    const upper = contentSize > frame ? -scaledMin : frame - scaledMax
+    return Math.min(upper, Math.max(lower, offset))
+  }
+  return {
+    ...transform,
+    scale: Math.min(6, Math.max(1, transform.scale)),
+    x: clampAxis(transform.x, bounds[0][0], bounds[1][0], size.width),
+    y: clampAxis(transform.y, bounds[0][1], bounds[1][1], size.height),
+  }
+}
+
+function ScoreCounter({ value }: { value: number }) {
+  const [displayed, setDisplayed] = useState(value)
+  const displayedRef = useRef(value)
+
+  useEffect(() => {
+    const startValue = displayedRef.current
+    let startTime: number | null = null
+    let frame = 0
+    const animate = (time: number) => {
+      startTime ??= time
+      const progress = Math.min(1, (time - startTime) / 420)
+      const eased = 1 - (1 - progress) ** 3
+      const next = Math.round(startValue + (value - startValue) * eased)
+      displayedRef.current = next
+      setDisplayed(next)
+      if (progress < 1) frame = requestAnimationFrame(animate)
+    }
+    frame = requestAnimationFrame(animate)
+    return () => cancelAnimationFrame(frame)
+  }, [value])
+
+  return <>{displayed}</>
 }
 
 function MapView({
@@ -326,6 +459,8 @@ function MapView({
   onSelect,
   validIds,
   revealAnswers,
+  guessCorrect,
+  rarity,
   copyText,
 }: {
   data: GameData
@@ -334,17 +469,25 @@ function MapView({
   onSelect: (id: string) => void
   validIds: Set<string>
   revealAnswers: boolean
+  guessCorrect?: boolean
+  rarity: Record<string, number>
   copyText: typeof copy.en | typeof copy.sk
 }) {
   const [features, setFeatures] = useState<CountryFeature[]>([])
   const [size, setSize] = useState({ width: 1000, height: 520 })
-  const [zoom, setZoom] = useState(1)
-  const [pan, setPan] = useState({ x: 0, y: 0 })
+  const [transform, setTransform] = useState<MapTransform>({ scale: 1, x: 0, y: 0 })
   const [hoveredId, setHoveredId] = useState<string | null>(null)
   const svgRef = useRef<SVGSVGElement>(null)
-  const dragRef = useRef<{ x: number; y: number; panX: number; panY: number } | null>(
-    null,
-  )
+  const dragRef = useRef<{
+    x: number
+    y: number
+    clientX: number
+    clientY: number
+    countryId: string | null
+    panX: number
+    panY: number
+    dragging: boolean
+  } | null>(null)
 
   useEffect(() => {
     let active = true
@@ -390,8 +533,16 @@ function MapView({
         },
       )
     const path = geoPath(projection)
+    const collection: FeatureCollection<Geometry, GeoJsonProperties> = {
+      type: 'FeatureCollection',
+      features,
+    }
+    const bounds: [[number, number], [number, number]] = features.length
+      ? path.bounds(collection)
+      : [[15, 16], [size.width - 15, size.height - 16]]
     return {
       graticule: path(geoGraticule10()) ?? undefined,
+      bounds,
       countries: features.map((countryFeature) => ({
         feature: countryFeature,
         d: path(countryFeature) ?? undefined,
@@ -399,53 +550,112 @@ function MapView({
     }
   }, [features, size])
   const activeHover = hoveredId ? data.countries[hoveredId] : undefined
+  const boundedTransform = clampMapTransform(transform, mapPaths.bounds, size)
 
-  function handleWheel(event: React.WheelEvent<SVGSVGElement>) {
-    event.preventDefault()
-    setZoom((current) =>
-      Math.min(4, Math.max(0.85, current * (event.deltaY < 0 ? 1.12 : 0.89))),
-    )
-  }
+  useEffect(() => {
+    const svg = svgRef.current
+    if (!svg) return
+    const handleWheel = (event: WheelEvent) => {
+      event.preventDefault()
+      if (!event.deltaY) return
+      const rect = svg.getBoundingClientRect()
+      const anchorX = ((event.clientX - rect.left) / rect.width) * size.width
+      const anchorY = ((event.clientY - rect.top) / rect.height) * size.height
+      const factor = Math.exp(-Math.max(-120, Math.min(120, event.deltaY)) * 0.002)
+      setTransform((current) => {
+        const bounded = clampMapTransform(current, mapPaths.bounds, size)
+        const scale = Math.min(6, Math.max(1, bounded.scale * factor))
+        const ratio = scale / bounded.scale
+        return clampMapTransform({
+          scale,
+          x: anchorX - (anchorX - bounded.x) * ratio,
+          y: anchorY - (anchorY - bounded.y) * ratio,
+        }, mapPaths.bounds, size)
+      })
+    }
+    svg.addEventListener('wheel', handleWheel, { passive: false })
+    return () => svg.removeEventListener('wheel', handleWheel)
+  }, [mapPaths.bounds, size])
 
   function handlePointerDown(event: React.PointerEvent<SVGSVGElement>) {
-    if ((event.target as Element).closest('.country-shape')) return
+    if (event.button !== 0) return
     const bounds = event.currentTarget.getBoundingClientRect()
+    const countryId = (event.target as Element)
+      .closest('.country-shape')
+      ?.getAttribute('data-country-id') ?? null
     dragRef.current = {
-      x: event.clientX - bounds.left,
-      y: event.clientY - bounds.top,
-      panX: pan.x,
-      panY: pan.y,
+      x: ((event.clientX - bounds.left) / bounds.width) * size.width,
+      y: ((event.clientY - bounds.top) / bounds.height) * size.height,
+      clientX: event.clientX,
+      clientY: event.clientY,
+      countryId,
+      panX: boundedTransform.x,
+      panY: boundedTransform.y,
+      dragging: false,
     }
     event.currentTarget.setPointerCapture(event.pointerId)
   }
 
-  function handlePointerMove(event: React.PointerEvent<SVGSVGElement>) {
-    if (!dragRef.current) return
+  function panMapToPointer(event: React.PointerEvent<SVGSVGElement>, point: NonNullable<typeof dragRef.current>) {
     const bounds = event.currentTarget.getBoundingClientRect()
-    const point = dragRef.current
-    setPan({
-      x: point.panX + event.clientX - bounds.left - point.x,
-      y: point.panY + event.clientY - bounds.top - point.y,
-    })
+    const x = ((event.clientX - bounds.left) / bounds.width) * size.width
+    const y = ((event.clientY - bounds.top) / bounds.height) * size.height
+    setTransform((current) => clampMapTransform({
+      ...clampMapTransform(current, mapPaths.bounds, size),
+      x: point.panX + x - point.x,
+      y: point.panY + y - point.y,
+    }, mapPaths.bounds, size))
   }
 
-  const validCountries = revealAnswers
-    ? new Set(validIds)
-    : new Set<string>()
+  function handlePointerMove(event: React.PointerEvent<SVGSVGElement>) {
+    const point = dragRef.current
+    if (!point) return
+    if (!point.dragging) {
+      if (Math.hypot(event.clientX - point.clientX, event.clientY - point.clientY) < 5) return
+      point.dragging = true
+    }
+    panMapToPointer(event, point)
+  }
+
+  function handlePointerUp(event: React.PointerEvent<SVGSVGElement>) {
+    const point = dragRef.current
+    if (point) {
+      if (!point.dragging && Math.hypot(
+        event.clientX - point.clientX,
+        event.clientY - point.clientY,
+      ) >= 5) {
+        point.dragging = true
+      }
+      if (point.dragging) panMapToPointer(event, point)
+      else if (point.countryId) onSelect(point.countryId)
+    }
+    dragRef.current = null
+  }
+
+  function zoomAtCenter(nextScale: number) {
+    const scale = Math.min(6, Math.max(1, nextScale))
+    setTransform((current) => {
+      const bounded = clampMapTransform(current, mapPaths.bounds, size)
+      const ratio = scale / bounded.scale
+      const centerX = size.width / 2
+      const centerY = size.height / 2
+      return clampMapTransform({
+        scale,
+        x: centerX - (centerX - bounded.x) * ratio,
+        y: centerY - (centerY - bounded.y) * ratio,
+      }, mapPaths.bounds, size)
+    })
+  }
 
   return (
     <div className="map-frame">
       <div className="map-toolbar">
-        <div className="map-label">
-          <span className="live-dot" />
-          {copyText.mapLabel}
-        </div>
         <div className="map-controls">
           <button
             type="button"
             className="icon-button"
             aria-label={copyText.zoomOut}
-            onClick={() => setZoom((current) => Math.max(0.85, current / 1.2))}
+            onClick={() => zoomAtCenter(boundedTransform.scale / 1.2)}
           >
             <Minus size={16} />
           </button>
@@ -453,7 +663,7 @@ function MapView({
             type="button"
             className="icon-button"
             aria-label={copyText.zoomIn}
-            onClick={() => setZoom((current) => Math.min(4, current * 1.2))}
+            onClick={() => zoomAtCenter(boundedTransform.scale * 1.2)}
           >
             <Plus size={16} />
           </button>
@@ -462,8 +672,7 @@ function MapView({
             className="icon-button"
             aria-label={copyText.resetMap}
             onClick={() => {
-              setZoom(1)
-              setPan({ x: 0, y: 0 })
+              setTransform(clampMapTransform({ scale: 1, x: 0, y: 0 }, mapPaths.bounds, size))
             }}
           >
             <RotateCcw size={15} />
@@ -477,12 +686,9 @@ function MapView({
           viewBox={`0 0 ${size.width} ${size.height}`}
           role="img"
           aria-label={copyText.mapLabel}
-          onWheel={handleWheel}
           onPointerDown={handlePointerDown}
           onPointerMove={handlePointerMove}
-          onPointerUp={() => {
-            dragRef.current = null
-          }}
+          onPointerUp={handlePointerUp}
           onPointerCancel={() => {
             dragRef.current = null
           }}
@@ -498,7 +704,7 @@ function MapView({
             </pattern>
           </defs>
           <rect width={size.width} height={size.height} fill="url(#map-grid)" />
-          <g transform={`translate(${pan.x} ${pan.y}) scale(${zoom})`}>
+          <g transform={`translate(${boundedTransform.x} ${boundedTransform.y}) scale(${boundedTransform.scale})`}>
             <path className="map-graticule" d={mapPaths.graticule} />
             {mapPaths.countries.map(({ feature: countryFeature, d }) => {
               const rawId = countryFeature.id
@@ -507,7 +713,9 @@ function MapView({
               if (!country) return null
               const isSelected = selectedId === id
               const isHovered = hoveredId === id
-              const isValid = validCountries.has(id)
+              const isValid = revealAnswers && validIds.has(id)
+              const isWrongGuess = revealAnswers && isSelected && !guessCorrect
+              const tier = isValid ? getTier(rarity[id]) : null
               return (
                 <path
                   key={id}
@@ -517,12 +725,14 @@ function MapView({
                     isSelected ? 'is-selected' : '',
                     isHovered ? 'is-hovered' : '',
                     isValid ? 'is-valid' : '',
+                    isWrongGuess ? 'is-wrong-guess' : '',
                   ]
                     .filter(Boolean)
                     .join(' ')}
+                  data-country-id={id}
+                  style={tier ? { fill: TIER_DETAILS[tier].color } : undefined}
                   onMouseEnter={() => setHoveredId(id)}
                   onMouseLeave={() => setHoveredId(null)}
-                  onClick={() => onSelect(id)}
                   aria-label={countryName(country, language)}
                 />
               )
@@ -608,10 +818,31 @@ function AuditMetrics({ clue, data, language }: { clue: Clue; data: GameData; la
   )
 }
 
-function AuditOverview({ data, language }: { data: GameData; language: Language }) {
+function AuditOverview({
+  data,
+  language,
+  feedbackLog,
+  onDownloadFeedback,
+  onClearFeedback,
+}: {
+  data: GameData
+  language: Language
+  feedbackLog: AuditFeedbackEntry[]
+  onDownloadFeedback: () => void
+  onClearFeedback: () => void
+}) {
   const text = copy[language]
   const patches = data.map_audit.slovak_name_patches ?? []
   const unmatched = data.map_audit.geometries_without_id_names
+  const rhoValues = data.clues
+    .map((clue) => clue.audit_metrics.spearman_rho)
+    .filter((value): value is number => value !== null)
+  const average = (values: number[]) =>
+    values.length ? values.reduce((sum, value) => sum + value, 0) / values.length : null
+  const averageRho = average(rhoValues)
+  const averageTierDiff = average(data.clues.map((clue) => clue.audit_metrics.mean_abs_tier_diff))
+  const averageTokenRatio = average(data.clues.map((clue) => clue.audit_metrics.token_ratio))
+  const sortedFeedback = [...feedbackLog].sort((a, b) => b.updatedAt - a.updatedAt)
   return (
     <main className="audit-overview">
       <section className="audit-hero">
@@ -661,6 +892,106 @@ function AuditOverview({ data, language }: { data: GameData; language: Language 
           <div className="audit-footnote">{data.map_audit.geometries_without_id_count} {language === 'sk' ? 'geometrie bez ID' : 'geometries without IDs'}</div>
         </section>
       </div>
+      <section className="audit-table-card">
+        <div className="audit-table-heading">
+          <div className="eyebrow"><BarChart3 size={14} /> {text.auditAi}</div>
+          <h2>{language === 'sk' ? 'Porovnanie jazykových odhadov' : 'Language bias by clue'}</h2>
+        </div>
+        <div className="audit-average-heading">{text.averageMetrics}</div>
+        <div className="audit-average-grid">
+          <div><span>{text.rho}</span><b>{averageRho?.toFixed(2) ?? '—'}</b></div>
+          <div><span>{text.meanTierDiff}</span><b>{averageTierDiff?.toFixed(2) ?? '—'}</b></div>
+          <div><span>{text.tokenTax}</span><b>{averageTokenRatio?.toFixed(2) ?? '—'}×</b></div>
+        </div>
+        <div className="audit-table-scroll">
+          <table className="audit-bias-table">
+            <thead>
+              <tr>
+                <th>{text.clueTitle}</th>
+                <th>{text.rho}</th>
+                <th>{text.meanTierDiff}</th>
+                <th>{text.tokenTax}</th>
+                <th>{text.topDisagreement}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {data.clues.map((clue) => {
+                const disagreement = clue.audit_metrics.top_disagreements?.reduce(
+                  (top, item) => item.abs_tier_diff > top.abs_tier_diff ? item : top,
+                )
+                const country = disagreement ? data.countries[disagreement.ccn3] : undefined
+                const disagreementName = countryName(country, language) || (
+                  disagreement
+                    ? language === 'sk' ? disagreement.name_sk : disagreement.name_en
+                    : '—'
+                )
+                return (
+                  <tr key={clue.id}>
+                    <td>{language === 'sk' ? clue.prompt_sk : clue.prompt_en}</td>
+                    <td>{clue.audit_metrics.spearman_rho?.toFixed(2) ?? '—'}</td>
+                    <td>{clue.audit_metrics.mean_abs_tier_diff.toFixed(2)}</td>
+                    <td>{clue.audit_metrics.token_ratio.toFixed(2)}×</td>
+                    <td>{disagreement ? `${disagreementName} · EN ${disagreement.tier_en} / SK ${disagreement.tier_sk}` : '—'}</td>
+                  </tr>
+                )
+              })}
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section className="feedback-log-card">
+        <div className="feedback-log-heading">
+          <div>
+            <div className="eyebrow"><Sparkles size={14} /> {text.community}</div>
+            <h2>{text.communityFeedbackLog}</h2>
+          </div>
+          <div className="feedback-log-actions">
+            <button type="button" className="secondary-button" onClick={onDownloadFeedback}>
+              {text.downloadJson}
+            </button>
+            <button
+              type="button"
+              className="secondary-button"
+              onClick={onClearFeedback}
+              disabled={!feedbackLog.length}
+            >
+              {text.clearLocalLog}
+            </button>
+          </div>
+        </div>
+        {sortedFeedback.length ? (
+          <ul className="feedback-log-list">
+            {sortedFeedback.map((entry) => (
+              <li className="feedback-log-entry" key={`${entry.clueId}:${entry.ccn3}`}>
+                <div className="feedback-log-entry-heading">
+                  <div>
+                    <strong>{language === 'sk' ? entry.clueTitleSk : entry.clueTitleEn}</strong>
+                    <span>{language === 'sk' ? entry.countryNameSk : entry.countryNameEn} · {entry.ccn3}</span>
+                  </div>
+                  <time>{text.loggedAt} · {new Date(entry.updatedAt).toLocaleString(language === 'sk' ? 'sk-SK' : 'en-US')}</time>
+                </div>
+                <div className="feedback-log-details">
+                  {entry.aiRarity && (
+                    <span className={`feedback-log-chip ${entry.aiRarity}`}>
+                      {entry.aiRarity === 'agree' ? text.aiAgreeLabel : text.aiDisagreeLabel}
+                      {entry.suggestedTier ? ` · ${text.suggestedTier} ${entry.suggestedTier}` : ''}
+                    </span>
+                  )}
+                  {entry.clueFlag && (
+                    <div className="feedback-log-flag">
+                      <b>{text.factualFlagLabel}</b>
+                      <span>{entry.clueFlag.reasons.map((reason) => feedbackReasonLabel(reason, language)).join(' · ')}</span>
+                      {entry.clueFlag.note && <p>{entry.clueFlag.note}</p>}
+                    </div>
+                  )}
+                </div>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p className="feedback-log-empty">{text.noFeedbackEntries}</p>
+        )}
+      </section>
       <p className="data-integrity-note"><ShieldCheck size={15} /> {text.dataNote}</p>
     </main>
   )
@@ -676,8 +1007,10 @@ function App() {
   const [selectedId, setSelectedId] = useState<string | null>(null)
   const [searchText, setSearchText] = useState('')
   const [answers, setAnswers] = useState<Record<string, GuessResult>>({})
-  const [votes, setVotes] = useState<Record<string, CommunityVote>>(readVotes)
-  const [showVote, setShowVote] = useState(false)
+  const [feedbackLog, setFeedbackLog] = useState<AuditFeedbackEntry[]>(readFeedbackLog)
+  const [showClueFeedback, setShowClueFeedback] = useState(false)
+  const [feedbackReasons, setFeedbackReasons] = useState<FeedbackReason[]>([])
+  const [feedbackNote, setFeedbackNote] = useState('')
 
   const text = copy[language]
 
@@ -705,11 +1038,11 @@ function App() {
 
   useEffect(() => {
     try {
-      localStorage.setItem(VOTE_STORAGE_KEY, JSON.stringify(votes))
+      localStorage.setItem(FEEDBACK_STORAGE_KEY, JSON.stringify(feedbackLog))
     } catch (error) {
-      console.error('Could not save Daleko community votes to localStorage.', error)
+      console.error('Could not save Daleko audit feedback to localStorage.', error)
     }
-  }, [votes])
+  }, [feedbackLog])
 
   const expeditions = useMemo(
     () => [...new Set(data?.clues.map((clue) => clue.expedition) ?? [])],
@@ -733,39 +1066,75 @@ function App() {
     ? data.clues.reduce((sum, clue) => {
         const answer = answers[clue.id]
         if (!answer?.correct) return sum
-        const vote = votes[`${clue.id}:${answer.ccn3}`]
-        const tier = vote?.tier ?? getTier(clue.rarity_sk[answer.ccn3])
-        return sum + tierPoints(tier)
+        return sum + tierPoints(getTier(clue.rarity_sk[answer.ccn3]))
       }, 0)
     : 0
   const expeditionScore = expeditionClues.reduce((sum, clue) => {
     const answer = answers[clue.id]
     if (!answer?.correct) return sum
-    return sum + tierPoints(
-      votes[`${clue.id}:${answer.ccn3}`]?.tier ?? getTier(clue.rarity_sk[answer.ccn3]),
-    )
+    return sum + tierPoints(getTier(clue.rarity_sk[answer.ccn3]))
   }, 0)
   const playedCount = expeditionClues.filter((clue) => answers[clue.id]).length
   const isRoundComplete = expeditionClues.length > 0 && clueIndex >= expeditionClues.length
-  const voteKey = currentClue && currentAnswer
-    ? `${currentClue.id}:${currentAnswer.ccn3}`
-    : ''
-  const currentVote = voteKey ? votes[voteKey] : undefined
+  const currentFeedback = currentClue && currentAnswer
+    ? feedbackLog.find((entry) => (
+      entry.clueId === currentClue.id && entry.ccn3 === currentAnswer.ccn3
+    ))
+    : undefined
   const guessedTierSk = currentClue && currentAnswer
     ? getTier(currentClue.rarity_sk[currentAnswer.ccn3])
     : null
   const guessedTierEn = currentClue && currentAnswer
     ? getTier(currentClue.rarity_en[currentAnswer.ccn3])
     : null
-  const scoreTier = currentVote?.tier ?? guessedTierSk
+  const scoreTier = guessedTierSk
   const pointsEarned = currentAnswer?.correct ? tierPoints(scoreTier) : 0
+
+  function updateFeedback(
+    patch: Partial<Pick<AuditFeedbackEntry, 'aiRarity' | 'suggestedTier' | 'clueFlag'>>,
+  ) {
+    if (!data || !currentClue || !currentAnswer) return
+    const country = data.countries[currentAnswer.ccn3]
+    if (!country) {
+      console.error(`Cannot save feedback for unknown country ${currentAnswer.ccn3}.`)
+      return
+    }
+    setFeedbackLog((previous) => {
+      const existing = previous.find((entry) => (
+        entry.clueId === currentClue.id && entry.ccn3 === currentAnswer.ccn3
+      ))
+      const updated: AuditFeedbackEntry = {
+        clueId: currentClue.id,
+        ccn3: currentAnswer.ccn3,
+        clueTitleEn: currentClue.prompt_en,
+        clueTitleSk: currentClue.prompt_sk,
+        countryNameEn: country.name_en,
+        countryNameSk: country.name_sk,
+        ...existing,
+        ...patch,
+        updatedAt: Date.now(),
+      }
+      return [
+        ...previous.filter((entry) => (
+          entry.clueId !== currentClue.id || entry.ccn3 !== currentAnswer.ccn3
+        )),
+        updated,
+      ]
+    })
+  }
+
+  function resetFeedbackDraft() {
+    setShowClueFeedback(false)
+    setFeedbackReasons([])
+    setFeedbackNote('')
+  }
 
   function changeExpedition(value: string) {
     setExpedition(value)
     setClueIndex(0)
     setSelectedId(null)
     setSearchText('')
-    setShowVote(false)
+    resetFeedbackDraft()
   }
 
   function replayExpedition() {
@@ -778,7 +1147,7 @@ function App() {
     setClueIndex(0)
     setSelectedId(null)
     setSearchText('')
-    setShowVote(false)
+    resetFeedbackDraft()
   }
 
   function submitGuess() {
@@ -790,15 +1159,19 @@ function App() {
         correct: currentClue.valid_ccn3.includes(selectedId),
       },
     }))
-    setShowVote(false)
+    resetFeedbackDraft()
   }
 
-  function saveVote(tier: Tier) {
-    if (!voteKey) return
-    setVotes((previous) => ({
-      ...previous,
-      [voteKey]: { tier, updatedAt: Date.now() },
-    }))
+  function downloadFeedbackLog() {
+    const blob = new Blob([JSON.stringify(feedbackLog, null, 2)], {
+      type: 'application/json',
+    })
+    const url = URL.createObjectURL(blob)
+    const link = document.createElement('a')
+    link.href = url
+    link.download = 'daleko-community-audit-feedback.json'
+    link.click()
+    URL.revokeObjectURL(url)
   }
 
   if (!data) {
@@ -870,7 +1243,13 @@ function App() {
       </header>
 
       {view === 'audit' ? (
-        <AuditOverview data={data} language={language} />
+        <AuditOverview
+          data={data}
+          language={language}
+          feedbackLog={feedbackLog}
+          onDownloadFeedback={downloadFeedbackLog}
+          onClearFeedback={() => setFeedbackLog([])}
+        />
       ) : (
         <main className="game-layout">
           <section className="game-column">
@@ -883,7 +1262,7 @@ function App() {
                 </div>
                 <div className="score-card">
                   <div className="score-icon"><Trophy size={17} /></div>
-                  <div><span>{text.yourScore}</span><b>{score}<small> pts</small></b></div>
+                    <div><span>{text.yourScore}</span><b><ScoreCounter value={score} /><small> pts</small></b></div>
                 </div>
               </div>
               <div className="progress-wrap">
@@ -949,6 +1328,8 @@ function App() {
                   }}
                   validIds={visibleValidIds}
                   revealAnswers={Boolean(currentAnswer)}
+                  guessCorrect={currentAnswer?.correct}
+                  rarity={language === 'sk' ? currentClue.rarity_sk : currentClue.rarity_en}
                   copyText={text}
                 />
                 <section className="guess-controls card-surface">
@@ -1005,42 +1386,133 @@ function App() {
                         </div>
                       </div>
                       <div className="result-rarities">
-                        <TierPill tier={guessedTierSk} label={text.slovak} />
-                        <TierPill tier={guessedTierEn} label={text.english} />
-                        <div className="points-earned"><span>+{pointsEarned}</span><small>{text.points}</small></div>
+                        <TierPill tier={guessedTierSk} label={language === 'sk' ? 'SK AI úroveň' : 'SK AI Tier'} />
+                        <TierPill tier={guessedTierEn} label={language === 'sk' ? 'EN AI úroveň' : 'EN AI Tier'} />
+                        {currentAnswer.correct && scoreTier && (
+                          <div
+                            className="rank-badge"
+                            style={{ backgroundColor: TIER_DETAILS[scoreTier].color }}
+                          >
+                            <Compass size={14} />
+                            <span>{text.rank}</span>
+                            <b>{language === 'sk' ? TIER_DETAILS[scoreTier].name_sk : TIER_DETAILS[scoreTier].name_en}</b>
+                          </div>
+                        )}
+                        <div className="points-earned"><span>+{pointsEarned}</span><small>{text.aiEstimatedPoints}</small></div>
                       </div>
                       <div className="verified-answer-line"><ShieldCheck size={14} /> {text.answer}: {currentClue.valid_ccn3.slice(0, 6).map((id) => countryName(data.countries[id], language)).join(', ')}{currentClue.valid_ccn3.length > 6 ? ` +${currentClue.valid_ccn3.length - 6}` : ''}</div>
                     </section>
-                    <section className="community-card card-surface">
-                      <div className="community-copy">
-                        <span className="eyebrow"><Sparkles size={13} /> {text.community}</span>
-                        <p>{text.disagree}</p>
-                        {currentVote && <small>{text.currentTier}: <b>{currentVote.tier}</b> · {text.voteSaved}</small>}
-                      </div>
-                      <div className="community-actions">
-                        {!showVote ? (
-                          <button type="button" className="secondary-button vote-open" onClick={() => setShowVote(true)}><ArrowDownRight size={15} /> {text.disagree}</button>
-                        ) : (
-                          <div className="tier-vote-control" aria-label={text.yourTier}>
-                            <span>{text.voteFor}</span>
-                            {[1, 2, 3, 4, 5].map((tier) => (
-                              <button type="button" key={tier} className={currentVote?.tier === tier ? 'selected' : ''} onClick={() => saveVote(tier as Tier)}>{tier}</button>
+                    <section className="community-card feedback-card card-surface">
+                      <div className="feedback-block">
+                        <div className="eyebrow"><Sparkles size={13} /> {text.aiRarityFeedback}</div>
+                        <div className="feedback-action-row">
+                          <button
+                            type="button"
+                            className={`feedback-action ${currentFeedback?.aiRarity === 'agree' ? 'selected' : ''}`}
+                            aria-pressed={currentFeedback?.aiRarity === 'agree'}
+                            onClick={() => updateFeedback({ aiRarity: 'agree', suggestedTier: undefined })}
+                          >
+                            {text.agree}
+                          </button>
+                          <button
+                            type="button"
+                            className={`feedback-action ${currentFeedback?.aiRarity === 'disagree' ? 'selected' : ''}`}
+                            aria-pressed={currentFeedback?.aiRarity === 'disagree'}
+                            onClick={() => updateFeedback({ aiRarity: 'disagree' })}
+                          >
+                            {text.disagree}
+                          </button>
+                          {currentFeedback?.aiRarity && <small className="feedback-saved">{text.savedFeedback}</small>}
+                        </div>
+                        {currentFeedback?.aiRarity === 'disagree' && (
+                          <div className="suggested-tier-picker" aria-label={text.suggestedTier}>
+                            <span>{text.suggestedTier}</span>
+                            {([1, 2, 3, 4, 5] as Tier[]).map((tier) => (
+                              <button
+                                type="button"
+                                key={tier}
+                                className={currentFeedback.suggestedTier === tier ? 'selected' : ''}
+                                aria-pressed={currentFeedback.suggestedTier === tier}
+                                onClick={() => updateFeedback({ aiRarity: 'disagree', suggestedTier: tier })}
+                              >
+                                {tier}
+                              </button>
                             ))}
-                            <button type="button" className="close-vote" aria-label="Close vote" onClick={() => setShowVote(false)}><X size={14} /></button>
+                          </div>
+                        )}
+                      </div>
+                      <div className="feedback-block clue-feedback-block">
+                        <button
+                          type="button"
+                          className="feedback-toggle"
+                          aria-expanded={showClueFeedback}
+                          onClick={() => {
+                            if (!showClueFeedback) {
+                              setFeedbackReasons(currentFeedback?.clueFlag?.reasons ?? [])
+                              setFeedbackNote(currentFeedback?.clueFlag?.note ?? '')
+                            }
+                            setShowClueFeedback((open) => !open)
+                          }}
+                        >
+                          <ShieldCheck size={14} /> {text.flagClueOrAnswer}
+                          <ChevronDown size={14} />
+                        </button>
+                        {showClueFeedback && (
+                          <div className="clue-feedback-form">
+                            <div className="feedback-reason-chips">
+                              {([
+                                'translation_mismatch',
+                                'outdated_disputed_data',
+                                'ambiguous_clue',
+                              ] as FeedbackReason[]).map((reason) => (
+                                <button
+                                  type="button"
+                                  key={reason}
+                                  className={feedbackReasons.includes(reason) ? 'selected' : ''}
+                                  aria-pressed={feedbackReasons.includes(reason)}
+                                  onClick={() => setFeedbackReasons((selected) => (
+                                    selected.includes(reason)
+                                      ? selected.filter((item) => item !== reason)
+                                      : [...selected, reason]
+                                  ))}
+                                >
+                                  {feedbackReasonLabel(reason, language)}
+                                </button>
+                              ))}
+                            </div>
+                            <label className="feedback-note-label">
+                              {text.optionalNote}
+                              <textarea
+                                value={feedbackNote}
+                                maxLength={240}
+                                placeholder={text.notePlaceholder}
+                                onChange={(event) => setFeedbackNote(event.target.value)}
+                              />
+                            </label>
+                            <div className="feedback-form-footer">
+                              {currentFeedback?.clueFlag && <small>{text.savedFeedback}</small>}
+                              <button
+                                type="button"
+                                className="primary-button"
+                                disabled={!feedbackReasons.length && !feedbackNote.trim()}
+                                onClick={() => updateFeedback({
+                                  clueFlag: {
+                                    reasons: feedbackReasons,
+                                    note: feedbackNote.trim(),
+                                  },
+                                })}
+                              >
+                                {text.saveFeedback}
+                              </button>
+                            </div>
                           </div>
                         )}
                       </div>
                     </section>
-                    {currentVote && (
-                      <div className="adjusted-score-note">
-                        <Trophy size={15} /> {text.adjustedScore}: <b>{score} pts</b>
-                        <span>({text.currentTier}: {currentVote.tier})</span>
-                      </div>
-                    )}
                     <AuditMetrics clue={currentClue} data={data} language={language} />
                     <div className="next-action">
                       <span>{clueIndex + 1 < expeditionClues.length ? `${text.clue} ${clueIndex + 2} / ${expeditionClues.length}` : text.roundComplete}</span>
-                      <button type="button" className="primary-button" onClick={() => { setClueIndex((index) => index + 1); setSelectedId(null); setSearchText(''); setShowVote(false) }}>
+                      <button type="button" className="primary-button" onClick={() => { setClueIndex((index) => index + 1); setSelectedId(null); setSearchText(''); resetFeedbackDraft() }}>
                         {clueIndex + 1 < expeditionClues.length ? text.nextClue : text.finishRound} <ArrowRight size={16} />
                       </button>
                     </div>
@@ -1067,9 +1539,33 @@ function App() {
             </section>
             <section className="side-card score-summary">
               <div className="side-card-heading"><span className="side-icon gold"><Trophy size={16} /></span><div><h3>{text.yourScore}</h3><span>{text.expeditionProgress}</span></div></div>
-              <div className="score-summary-number">{expeditionScore}<small> pts</small></div>
+              <div className="score-summary-number"><ScoreCounter value={expeditionScore} /><small> pts</small></div>
+              <div className="expedition-route">
+                <div className="route-track" aria-label={`${text.route}: 0–500 points`}>
+                  <span className="route-dash-line" />
+                  {[0, 20, 40, 60, 80, 100].map((milestone) => (
+                    <i className="route-milestone" key={milestone} style={{ left: `${milestone}%` }} />
+                  ))}
+                  <span className="route-pin" style={{ left: `${Math.min(100, expeditionScore / 5)}%` }}>
+                    <Compass size={15} />
+                  </span>
+                </div>
+                <div className="route-labels"><span>0</span><span>100</span><span>200</span><span>300</span><span>400</span><span>500 pts</span></div>
+              </div>
               <div className="score-progress-track"><span style={{ width: `${clueProgress}%` }} /></div>
-              <div className="score-summary-footer"><span>{playedCount} / {expeditionClues.length} {clueCountLabel(expeditionClues.length, language)}</span><span>{Object.keys(votes).length} {text.communityVotes}</span></div>
+              <div className="score-summary-footer"><span>{playedCount} / {expeditionClues.length} {clueCountLabel(expeditionClues.length, language)}</span><span>{feedbackLog.length} {text.communityVotes}</span></div>
+            </section>
+            <section className="side-card tier-legend-card">
+              <div className="tier-legend-title">{language === 'sk' ? 'Pútnické hodnosti' : 'Traveler tiers'}</div>
+              <div className="tier-legend-list">
+                {([1, 2, 3, 4, 5] as Tier[]).map((tier) => (
+                  <div className="tier-legend-row" key={tier}>
+                    <i style={{ backgroundColor: TIER_DETAILS[tier].color }} />
+                    <span>{tier}. {language === 'sk' ? TIER_DETAILS[tier].name_sk : TIER_DETAILS[tier].name_en}</span>
+                    <b>{tier * 20}</b>
+                  </div>
+                ))}
+              </div>
             </section>
             <div className="side-note"><ShieldCheck size={15} /><span>{text.dataNote}</span></div>
           </aside>
