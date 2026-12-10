@@ -22,6 +22,121 @@ FACT_PATCHES = {
     },
 }
 
+# Official University of Washington University-Wide Exchange partner countries
+# (excludes departmental-only exchanges). Source:
+# https://www.washington.edu/studyabroad/visitingexchange/application-2/exchange-partners/
+# Hong Kong (344) and Singapore (702) are listed officially but absent from countries-110m.json.
+UW_UNIVERSITY_WIDE_EXCHANGE_CCN3 = {
+    "036",  # Australia
+    "040",  # Austria
+    "124",  # Canada
+    "156",  # China
+    "158",  # Taiwan
+    "203",  # Czechia
+    "208",  # Denmark
+    "250",  # France
+    "276",  # Germany
+    "344",  # Hong Kong (not in 110m map)
+    "352",  # Iceland
+    "372",  # Ireland
+    "392",  # Japan
+    "410",  # South Korea
+    "528",  # Netherlands
+    "554",  # New Zealand
+    "578",  # Norway
+    "616",  # Poland
+    "702",  # Singapore (not in 110m map)
+    "705",  # Slovenia
+    "752",  # Sweden
+    "826",  # United Kingdom
+}
+
+# Countries/territories hosting at least one live AWS, Microsoft Azure, or
+# Google Cloud geographic region (checked against official vendor lists, Dec 2026).
+# Bahrain (048), Hong Kong (344), and Singapore (702) are absent from countries-110m.json.
+HYPERSCALE_CLOUD_REGION_CCN3 = {
+    "036",  # Australia (AWS, Azure, GCP)
+    "040",  # Austria (Azure)
+    "048",  # Bahrain (AWS; not in 110m map)
+    "056",  # Belgium (Azure, GCP)
+    "076",  # Brazil (AWS, Azure, GCP)
+    "124",  # Canada (AWS, Azure, GCP)
+    "152",  # Chile (Azure, GCP)
+    "156",  # China (AWS China, Azure China)
+    "158",  # Taiwan (AWS, Azure, GCP)
+    "208",  # Denmark (Azure)
+    "246",  # Finland (GCP)
+    "250",  # France (AWS, Azure, GCP)
+    "276",  # Germany (AWS, Azure, GCP)
+    "344",  # Hong Kong (AWS, Azure, GCP; not in 110m map)
+    "356",  # India (AWS, Azure, GCP)
+    "360",  # Indonesia (AWS, Azure, GCP)
+    "372",  # Ireland (AWS, Azure)
+    "376",  # Israel (AWS, Azure, GCP)
+    "380",  # Italy (AWS, Azure, GCP)
+    "392",  # Japan (AWS, Azure, GCP)
+    "410",  # South Korea (AWS, Azure, GCP)
+    "458",  # Malaysia (AWS, Azure)
+    "484",  # Mexico (AWS, Azure, GCP)
+    "528",  # Netherlands (Azure, GCP)
+    "554",  # New Zealand (AWS, Azure)
+    "578",  # Norway (Azure)
+    "616",  # Poland (Azure, GCP)
+    "634",  # Qatar (Azure, GCP)
+    "682",  # Saudi Arabia (Azure, GCP)
+    "702",  # Singapore (AWS, Azure, GCP; not in 110m map)
+    "710",  # South Africa (AWS, Azure, GCP)
+    "724",  # Spain (AWS, Azure, GCP)
+    "752",  # Sweden (AWS, Azure, GCP)
+    "756",  # Switzerland (AWS, Azure, GCP)
+    "764",  # Thailand (AWS, GCP)
+    "784",  # United Arab Emirates (AWS, Azure)
+    "826",  # United Kingdom (AWS, Azure, GCP)
+    "840",  # United States (AWS, Azure, GCP)
+}
+
+# UN member states whose national flag features exactly one standalone star
+# (excludes suns such as Japan/Uruguay/Argentina and tiny coat-of-arms stars
+# such as Moldova/Paraguay). Marshall Islands (584) and Nauru (520) are absent from 110m.
+ONE_STAR_FLAG_CCN3 = {
+    "012",  # Algeria
+    "024",  # Angola
+    "031",  # Azerbaijan
+    "104",  # Myanmar
+    "120",  # Cameroon
+    "140",  # Central African Republic
+    "152",  # Chile
+    "180",  # DR Congo
+    "192",  # Cuba
+    "231",  # Ethiopia
+    "262",  # Djibouti
+    "288",  # Ghana
+    "376",  # Israel
+    "400",  # Jordan
+    "408",  # North Korea
+    "430",  # Liberia
+    "434",  # Libya
+    "458",  # Malaysia
+    "478",  # Mauritania
+    "504",  # Morocco
+    "508",  # Mozambique
+    "520",  # Nauru (not in 110m map)
+    "584",  # Marshall Islands (not in 110m map)
+    "586",  # Pakistan
+    "624",  # Guinea-Bissau
+    "626",  # Timor-Leste
+    "686",  # Senegal
+    "704",  # Vietnam
+    "706",  # Somalia
+    "716",  # Zimbabwe
+    "728",  # South Sudan
+    "740",  # Suriname
+    "768",  # Togo
+    "788",  # Tunisia
+    "792",  # Turkey
+    "854",  # Burkina Faso
+}
+
 Country = Dict[str, Any]
 Rule = Callable[[Country], bool]
 
@@ -125,8 +240,8 @@ def _capital_starts_with_b(country: Country) -> bool:
     )
 
 
-def _landlocked_outside_europe(country: Country) -> bool:
-    return country.get("landlocked") is True and country.get("region") != "Europe"
+def _uw_university_wide_exchange(country: Country) -> bool:
+    return country.get("ccn3") in UW_UNIVERSITY_WIDE_EXCHANGE_CCN3
 
 
 def _spanish_is_official(country: Country) -> bool:
@@ -137,13 +252,8 @@ def _spanish_is_official(country: Country) -> bool:
     )
 
 
-def _asia_population_over_fifty_million(country: Country) -> bool:
-    population = country.get("population")
-    return (
-        country.get("region") == "Asia"
-        and isinstance(population, (int, float))
-        and population > 50_000_000
-    )
+def _has_hyperscale_cloud_region(country: Country) -> bool:
+    return country.get("ccn3") in HYPERSCALE_CLOUD_REGION_CCN3
 
 
 def _zero_borders_and_not_landlocked(country: Country) -> bool:
@@ -153,11 +263,8 @@ def _zero_borders_and_not_landlocked(country: Country) -> bool:
     )
 
 
-def _africa_borders_five_or_more(country: Country) -> bool:
-    return (
-        country.get("region") == "Africa"
-        and len(country.get("borders") or []) >= 5
-    )
+def _has_one_star_on_flag(country: Country) -> bool:
+    return country.get("ccn3") in ONE_STAR_FLAG_CCN3
 
 
 CLUE_DEFINITIONS: List[Dict[str, Any]] = [
@@ -202,12 +309,12 @@ CLUE_DEFINITIONS: List[Dict[str, Any]] = [
         "filter": _capital_starts_with_b,
     },
     {
-        "id": "e2_c06_landlocked_global",
+        "id": "e2_c06_uw_exchange",
         "expedition": "Global Contrasts",
-        "prompt_en": "Which landlocked countries are outside Europe?",
-        "prompt_sk": "Ktoré vnútrozemské krajiny ležia mimo Európy?",
-        "rule_description": "landlocked is true and region is not Europe.",
-        "filter": _landlocked_outside_europe,
+        "prompt_en": "Which countries host a UW University-Wide Exchange partner?",
+        "prompt_sk": "V ktorých krajinách má UW celouniverzitnú výmennú dohodu?",
+        "rule_description": "Country appears on the official UW Study Abroad University-Wide Exchanges registry (excludes departmental-only partners; Hong Kong and Singapore are absent from the 110m map).",
+        "filter": _uw_university_wide_exchange,
     },
     {
         "id": "e2_c07_spanish",
@@ -218,12 +325,12 @@ CLUE_DEFINITIONS: List[Dict[str, Any]] = [
         "filter": _spanish_is_official,
     },
     {
-        "id": "e2_c08_asia_population",
+        "id": "e2_c08_hyperscale_cloud",
         "expedition": "Global Contrasts",
-        "prompt_en": "Which Asian countries have over 50 million people?",
-        "prompt_sk": "Ktoré ázijské krajiny majú viac ako 50 miliónov obyvateľov?",
-        "rule_description": "region is Asia and population is over 50,000,000.",
-        "filter": _asia_population_over_fifty_million,
+        "prompt_en": "Which countries host a live AWS, Azure, or Google Cloud region?",
+        "prompt_sk": "V ktorých krajinách funguje cloudová oblasť AWS, Azure alebo Google Cloud?",
+        "rule_description": "Country hosts at least one active geographic cloud region listed by AWS, Microsoft Azure, or Google Cloud as of Dec 2026 (Bahrain, Hong Kong, and Singapore are absent from the 110m map).",
+        "filter": _has_hyperscale_cloud_region,
     },
     {
         "id": "e2_c09_islands",
@@ -234,12 +341,12 @@ CLUE_DEFINITIONS: List[Dict[str, Any]] = [
         "filter": _zero_borders_and_not_landlocked,
     },
     {
-        "id": "e2_c10_africa_borders",
+        "id": "e2_c10_one_star_flag",
         "expedition": "Global Contrasts",
-        "prompt_en": "Which African countries border at least five others?",
-        "prompt_sk": "Ktoré africké krajiny susedia aspoň s piatimi ďalšími?",
-        "rule_description": "region is Africa and there are at least five land borders.",
-        "filter": _africa_borders_five_or_more,
+        "prompt_en": "Which UN member states have exactly one star on their national flag?",
+        "prompt_sk": "Ktoré členské štáty OSN majú na štátnej vlajke presne jednu hviezdu?",
+        "rule_description": "UN member state national flag displays exactly one standalone star (excludes suns and tiny coat-of-arms emblems; Marshall Islands and Nauru are absent from the 110m map).",
+        "filter": _has_one_star_on_flag,
     },
 ]
 

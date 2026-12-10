@@ -389,12 +389,11 @@ function ruleDescription(clue: Clue, language: Language) {
     e1_c03_six_borders: 'Krajina má pozemnú hranicu aspoň so šiestimi krajinami.',
     e1_c04_small_europe: 'Krajina leží v Európe a má menej ako 6 000 000 obyvateľov.',
     e1_c05_capital_b: 'Aspoň jedno uvedené hlavné mesto sa začína na písmeno B.',
-    e2_c06_landlocked_global: 'Krajina nemá prístup k moru a neleží v Európe.',
+    e2_c06_uw_exchange: 'Krajina je na oficiálnom zozname celouniverzitných výmenných dohôd UW Study Abroad (bez fakultných dohôd; Hongkong a Singapur chýbajú na mape 110m).',    
     e2_c07_spanish: 'Španielčina je jedným z úradných jazykov krajiny.',
-    e2_c08_asia_population: 'Krajina leží v Ázii a má viac ako 50 000 000 obyvateľov.',
+    e2_c08_hyperscale_cloud: 'V krajine funguje aspoň jedna aktívna cloudová oblasť AWS, Microsoft Azure alebo Google Cloud k decembru 2026 (Bahrajn, Hongkong a Singapur chýbajú na mape 110m).',    
     e2_c09_islands: 'Krajina alebo územie nemá pozemné hranice a nie je vnútrozemské.',
-    e2_c10_africa_borders: 'Krajina leží v Afrike a susedí aspoň s piatimi krajinami.',
-  }
+    e2_c10_one_star_flag: 'Štátna vlajka členského štátu OSN má presne jednu samostatnú hviezdu (bez sĺnk a drobných hviezd v erboch; Marshallove ostrovy a Nauru chýbajú na mape 110m).',  }
   return language === 'sk'
     ? slovakRules[clue.id] ?? clue.rule_description
     : clue.rule_description

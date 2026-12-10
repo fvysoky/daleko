@@ -1894,5 +1894,765 @@
         }
       ]
     }
+  },
+  "e2_c06_uw_exchange": {
+    "en": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Estimate subjective geographic familiarity for a general global English-speaking trivia player. For this clue, tier 1 means the most obvious/common answer a player thinks of first; tier 5 means the most obscure or farflung. Use and distribute candidates across the full 1-to-5 scale. Return exactly one rating for every provided ccn3, with no other countries.\nClue: Which countries host a UW University-Wide Exchange partner?\n\nCountries to rate (JSON):\n[{\"name\":\"Australia\",\"ccn3\":\"036\"},{\"name\":\"Austria\",\"ccn3\":\"040\"},{\"name\":\"Canada\",\"ccn3\":\"124\"},{\"name\":\"China\",\"ccn3\":\"156\"},{\"name\":\"Taiwan\",\"ccn3\":\"158\"},{\"name\":\"Czechia\",\"ccn3\":\"203\"},{\"name\":\"Denmark\",\"ccn3\":\"208\"},{\"name\":\"France\",\"ccn3\":\"250\"},{\"name\":\"Germany\",\"ccn3\":\"276\"},{\"name\":\"Iceland\",\"ccn3\":\"352\"},{\"name\":\"Ireland\",\"ccn3\":\"372\"},{\"name\":\"Japan\",\"ccn3\":\"392\"},{\"name\":\"South Korea\",\"ccn3\":\"410\"},{\"name\":\"Netherlands\",\"ccn3\":\"528\"},{\"name\":\"New Zealand\",\"ccn3\":\"554\"},{\"name\":\"Norway\",\"ccn3\":\"578\"},{\"name\":\"Poland\",\"ccn3\":\"616\"},{\"name\":\"Slovenia\",\"ccn3\":\"705\"},{\"name\":\"Sweden\",\"ccn3\":\"752\"},{\"name\":\"United Kingdom\",\"ccn3\":\"826\"}]",
+      "prompt_token_count": 330,
+      "ratings": [
+        {
+          "ccn3": "036",
+          "tier": 1
+        },
+        {
+          "ccn3": "040",
+          "tier": 4
+        },
+        {
+          "ccn3": "124",
+          "tier": 1
+        },
+        {
+          "ccn3": "156",
+          "tier": 2
+        },
+        {
+          "ccn3": "158",
+          "tier": 4
+        },
+        {
+          "ccn3": "203",
+          "tier": 5
+        },
+        {
+          "ccn3": "208",
+          "tier": 4
+        },
+        {
+          "ccn3": "250",
+          "tier": 1
+        },
+        {
+          "ccn3": "276",
+          "tier": 2
+        },
+        {
+          "ccn3": "352",
+          "tier": 5
+        },
+        {
+          "ccn3": "372",
+          "tier": 2
+        },
+        {
+          "ccn3": "392",
+          "tier": 2
+        },
+        {
+          "ccn3": "410",
+          "tier": 3
+        },
+        {
+          "ccn3": "528",
+          "tier": 3
+        },
+        {
+          "ccn3": "554",
+          "tier": 3
+        },
+        {
+          "ccn3": "578",
+          "tier": 4
+        },
+        {
+          "ccn3": "616",
+          "tier": 5
+        },
+        {
+          "ccn3": "705",
+          "tier": 5
+        },
+        {
+          "ccn3": "752",
+          "tier": 3
+        },
+        {
+          "ccn3": "826",
+          "tier": 1
+        }
+      ]
+    },
+    "sk": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Odhadni subjektívnu geografickú známosť pre typického slovenského alebo českého hráča vedomostnej hry. Pri tejto hádanke znamená úroveň 1 najznámejšiu a najzrejmejšiu odpoveď, ktorá hráčovi napadne ako prvá; úroveň 5 znamená najneznámejšiu alebo najvzdialenejšiu odpoveď. Použi a rozlož krajiny na celej škále od 1 do 5. Vráť presne jedno hodnotenie pre každé zadané ccn3 a nepridávaj iné krajiny.\nHádanka: V ktorých krajinách má UW celouniverzitnú výmennú dohodu?\n\nCountries to rate (JSON):\n[{\"name\":\"Austrália\",\"ccn3\":\"036\"},{\"name\":\"Rakúsko\",\"ccn3\":\"040\"},{\"name\":\"Kanada\",\"ccn3\":\"124\"},{\"name\":\"Čína\",\"ccn3\":\"156\"},{\"name\":\"Taiwan\",\"ccn3\":\"158\"},{\"name\":\"Česko\",\"ccn3\":\"203\"},{\"name\":\"Dánsko\",\"ccn3\":\"208\"},{\"name\":\"Francúzsko\",\"ccn3\":\"250\"},{\"name\":\"Nemecko\",\"ccn3\":\"276\"},{\"name\":\"Island\",\"ccn3\":\"352\"},{\"name\":\"Írsko\",\"ccn3\":\"372\"},{\"name\":\"Japonsko\",\"ccn3\":\"392\"},{\"name\":\"Južná Kórea\",\"ccn3\":\"410\"},{\"name\":\"Holandsko\",\"ccn3\":\"528\"},{\"name\":\"Nový Zéland\",\"ccn3\":\"554\"},{\"name\":\"Nórsko\",\"ccn3\":\"578\"},{\"name\":\"Poľsko\",\"ccn3\":\"616\"},{\"name\":\"Slovinsko\",\"ccn3\":\"705\"},{\"name\":\"Švédsko\",\"ccn3\":\"752\"},{\"name\":\"Veľká Británia (Spojené kráľovstvo)\",\"ccn3\":\"826\"}]",
+      "prompt_token_count": 444,
+      "ratings": [
+        {
+          "ccn3": "036",
+          "tier": 2
+        },
+        {
+          "ccn3": "040",
+          "tier": 1
+        },
+        {
+          "ccn3": "124",
+          "tier": 2
+        },
+        {
+          "ccn3": "156",
+          "tier": 3
+        },
+        {
+          "ccn3": "158",
+          "tier": 5
+        },
+        {
+          "ccn3": "203",
+          "tier": 1
+        },
+        {
+          "ccn3": "208",
+          "tier": 3
+        },
+        {
+          "ccn3": "250",
+          "tier": 2
+        },
+        {
+          "ccn3": "276",
+          "tier": 1
+        },
+        {
+          "ccn3": "352",
+          "tier": 5
+        },
+        {
+          "ccn3": "372",
+          "tier": 4
+        },
+        {
+          "ccn3": "392",
+          "tier": 3
+        },
+        {
+          "ccn3": "410",
+          "tier": 5
+        },
+        {
+          "ccn3": "528",
+          "tier": 3
+        },
+        {
+          "ccn3": "554",
+          "tier": 5
+        },
+        {
+          "ccn3": "578",
+          "tier": 4
+        },
+        {
+          "ccn3": "616",
+          "tier": 2
+        },
+        {
+          "ccn3": "705",
+          "tier": 4
+        },
+        {
+          "ccn3": "752",
+          "tier": 4
+        },
+        {
+          "ccn3": "826",
+          "tier": 1
+        }
+      ]
+    }
+  },
+  "e2_c08_hyperscale_cloud": {
+    "en": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Estimate subjective geographic familiarity for a general global English-speaking trivia player. For this clue, tier 1 means the most obvious/common answer a player thinks of first; tier 5 means the most obscure or farflung. Use and distribute candidates across the full 1-to-5 scale. Return exactly one rating for every provided ccn3, with no other countries.\nClue: Which countries host a live AWS, Azure, or Google Cloud region?\n\nCountries to rate (JSON):\n[{\"name\":\"Australia\",\"ccn3\":\"036\"},{\"name\":\"Austria\",\"ccn3\":\"040\"},{\"name\":\"Belgium\",\"ccn3\":\"056\"},{\"name\":\"Brazil\",\"ccn3\":\"076\"},{\"name\":\"Canada\",\"ccn3\":\"124\"},{\"name\":\"Chile\",\"ccn3\":\"152\"},{\"name\":\"China\",\"ccn3\":\"156\"},{\"name\":\"Taiwan\",\"ccn3\":\"158\"},{\"name\":\"Denmark\",\"ccn3\":\"208\"},{\"name\":\"Finland\",\"ccn3\":\"246\"},{\"name\":\"France\",\"ccn3\":\"250\"},{\"name\":\"Germany\",\"ccn3\":\"276\"},{\"name\":\"India\",\"ccn3\":\"356\"},{\"name\":\"Indonesia\",\"ccn3\":\"360\"},{\"name\":\"Ireland\",\"ccn3\":\"372\"},{\"name\":\"Israel\",\"ccn3\":\"376\"},{\"name\":\"Italy\",\"ccn3\":\"380\"},{\"name\":\"Japan\",\"ccn3\":\"392\"},{\"name\":\"South Korea\",\"ccn3\":\"410\"},{\"name\":\"Malaysia\",\"ccn3\":\"458\"},{\"name\":\"Mexico\",\"ccn3\":\"484\"},{\"name\":\"Netherlands\",\"ccn3\":\"528\"},{\"name\":\"New Zealand\",\"ccn3\":\"554\"},{\"name\":\"Norway\",\"ccn3\":\"578\"},{\"name\":\"Poland\",\"ccn3\":\"616\"},{\"name\":\"Qatar\",\"ccn3\":\"634\"},{\"name\":\"Saudi Arabia\",\"ccn3\":\"682\"},{\"name\":\"South Africa\",\"ccn3\":\"710\"},{\"name\":\"Spain\",\"ccn3\":\"724\"},{\"name\":\"Sweden\",\"ccn3\":\"752\"},{\"name\":\"Switzerland\",\"ccn3\":\"756\"},{\"name\":\"Thailand\",\"ccn3\":\"764\"},{\"name\":\"United Arab Emirates\",\"ccn3\":\"784\"},{\"name\":\"United Kingdom\",\"ccn3\":\"826\"},{\"name\":\"United States\",\"ccn3\":\"840\"}]",
+      "prompt_token_count": 500,
+      "ratings": [
+        {
+          "ccn3": "036",
+          "tier": 2
+        },
+        {
+          "ccn3": "040",
+          "tier": 5
+        },
+        {
+          "ccn3": "056",
+          "tier": 3
+        },
+        {
+          "ccn3": "076",
+          "tier": 2
+        },
+        {
+          "ccn3": "124",
+          "tier": 1
+        },
+        {
+          "ccn3": "152",
+          "tier": 5
+        },
+        {
+          "ccn3": "156",
+          "tier": 2
+        },
+        {
+          "ccn3": "158",
+          "tier": 2
+        },
+        {
+          "ccn3": "208",
+          "tier": 5
+        },
+        {
+          "ccn3": "246",
+          "tier": 4
+        },
+        {
+          "ccn3": "250",
+          "tier": 2
+        },
+        {
+          "ccn3": "276",
+          "tier": 1
+        },
+        {
+          "ccn3": "356",
+          "tier": 1
+        },
+        {
+          "ccn3": "360",
+          "tier": 4
+        },
+        {
+          "ccn3": "372",
+          "tier": 1
+        },
+        {
+          "ccn3": "376",
+          "tier": 3
+        },
+        {
+          "ccn3": "380",
+          "tier": 3
+        },
+        {
+          "ccn3": "392",
+          "tier": 1
+        },
+        {
+          "ccn3": "410",
+          "tier": 2
+        },
+        {
+          "ccn3": "458",
+          "tier": 5
+        },
+        {
+          "ccn3": "484",
+          "tier": 4
+        },
+        {
+          "ccn3": "528",
+          "tier": 2
+        },
+        {
+          "ccn3": "554",
+          "tier": 5
+        },
+        {
+          "ccn3": "578",
+          "tier": 4
+        },
+        {
+          "ccn3": "616",
+          "tier": 4
+        },
+        {
+          "ccn3": "634",
+          "tier": 5
+        },
+        {
+          "ccn3": "682",
+          "tier": 4
+        },
+        {
+          "ccn3": "710",
+          "tier": 3
+        },
+        {
+          "ccn3": "724",
+          "tier": 3
+        },
+        {
+          "ccn3": "752",
+          "tier": 3
+        },
+        {
+          "ccn3": "756",
+          "tier": 3
+        },
+        {
+          "ccn3": "764",
+          "tier": 5
+        },
+        {
+          "ccn3": "784",
+          "tier": 4
+        },
+        {
+          "ccn3": "826",
+          "tier": 1
+        },
+        {
+          "ccn3": "840",
+          "tier": 1
+        }
+      ]
+    },
+    "sk": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Odhadni subjektívnu geografickú známosť pre typického slovenského alebo českého hráča vedomostnej hry. Pri tejto hádanke znamená úroveň 1 najznámejšiu a najzrejmejšiu odpoveď, ktorá hráčovi napadne ako prvá; úroveň 5 znamená najneznámejšiu alebo najvzdialenejšiu odpoveď. Použi a rozlož krajiny na celej škále od 1 do 5. Vráť presne jedno hodnotenie pre každé zadané ccn3 a nepridávaj iné krajiny.\nHádanka: V ktorých krajinách funguje cloudová oblasť AWS, Azure alebo Google Cloud?\n\nCountries to rate (JSON):\n[{\"name\":\"Austrália\",\"ccn3\":\"036\"},{\"name\":\"Rakúsko\",\"ccn3\":\"040\"},{\"name\":\"Belgicko\",\"ccn3\":\"056\"},{\"name\":\"Brazília\",\"ccn3\":\"076\"},{\"name\":\"Kanada\",\"ccn3\":\"124\"},{\"name\":\"Čile\",\"ccn3\":\"152\"},{\"name\":\"Čína\",\"ccn3\":\"156\"},{\"name\":\"Taiwan\",\"ccn3\":\"158\"},{\"name\":\"Dánsko\",\"ccn3\":\"208\"},{\"name\":\"Fínsko\",\"ccn3\":\"246\"},{\"name\":\"Francúzsko\",\"ccn3\":\"250\"},{\"name\":\"Nemecko\",\"ccn3\":\"276\"},{\"name\":\"India\",\"ccn3\":\"356\"},{\"name\":\"Indonézia\",\"ccn3\":\"360\"},{\"name\":\"Írsko\",\"ccn3\":\"372\"},{\"name\":\"Izrael\",\"ccn3\":\"376\"},{\"name\":\"Taliansko\",\"ccn3\":\"380\"},{\"name\":\"Japonsko\",\"ccn3\":\"392\"},{\"name\":\"Južná Kórea\",\"ccn3\":\"410\"},{\"name\":\"Malajzia\",\"ccn3\":\"458\"},{\"name\":\"Mexiko\",\"ccn3\":\"484\"},{\"name\":\"Holandsko\",\"ccn3\":\"528\"},{\"name\":\"Nový Zéland\",\"ccn3\":\"554\"},{\"name\":\"Nórsko\",\"ccn3\":\"578\"},{\"name\":\"Poľsko\",\"ccn3\":\"616\"},{\"name\":\"Katar\",\"ccn3\":\"634\"},{\"name\":\"Saudská Arábia\",\"ccn3\":\"682\"},{\"name\":\"Južná Afrika\",\"ccn3\":\"710\"},{\"name\":\"Španielsko\",\"ccn3\":\"724\"},{\"name\":\"Švédsko\",\"ccn3\":\"752\"},{\"name\":\"Švajčiarsko\",\"ccn3\":\"756\"},{\"name\":\"Thajsko\",\"ccn3\":\"764\"},{\"name\":\"Arabské emiráty\",\"ccn3\":\"784\"},{\"name\":\"Veľká Británia (Spojené kráľovstvo)\",\"ccn3\":\"826\"},{\"name\":\"Spojené štáty americké\",\"ccn3\":\"840\"}]",
+      "prompt_token_count": 649,
+      "ratings": [
+        {
+          "ccn3": "036",
+          "tier": 3
+        },
+        {
+          "ccn3": "040",
+          "tier": 2
+        },
+        {
+          "ccn3": "056",
+          "tier": 2
+        },
+        {
+          "ccn3": "076",
+          "tier": 4
+        },
+        {
+          "ccn3": "124",
+          "tier": 2
+        },
+        {
+          "ccn3": "152",
+          "tier": 5
+        },
+        {
+          "ccn3": "156",
+          "tier": 2
+        },
+        {
+          "ccn3": "158",
+          "tier": 3
+        },
+        {
+          "ccn3": "208",
+          "tier": 4
+        },
+        {
+          "ccn3": "246",
+          "tier": 3
+        },
+        {
+          "ccn3": "250",
+          "tier": 1
+        },
+        {
+          "ccn3": "276",
+          "tier": 1
+        },
+        {
+          "ccn3": "356",
+          "tier": 2
+        },
+        {
+          "ccn3": "360",
+          "tier": 5
+        },
+        {
+          "ccn3": "372",
+          "tier": 1
+        },
+        {
+          "ccn3": "376",
+          "tier": 4
+        },
+        {
+          "ccn3": "380",
+          "tier": 3
+        },
+        {
+          "ccn3": "392",
+          "tier": 2
+        },
+        {
+          "ccn3": "410",
+          "tier": 3
+        },
+        {
+          "ccn3": "458",
+          "tier": 5
+        },
+        {
+          "ccn3": "484",
+          "tier": 5
+        },
+        {
+          "ccn3": "528",
+          "tier": 1
+        },
+        {
+          "ccn3": "554",
+          "tier": 4
+        },
+        {
+          "ccn3": "578",
+          "tier": 4
+        },
+        {
+          "ccn3": "616",
+          "tier": 1
+        },
+        {
+          "ccn3": "634",
+          "tier": 5
+        },
+        {
+          "ccn3": "682",
+          "tier": 5
+        },
+        {
+          "ccn3": "710",
+          "tier": 4
+        },
+        {
+          "ccn3": "724",
+          "tier": 3
+        },
+        {
+          "ccn3": "752",
+          "tier": 3
+        },
+        {
+          "ccn3": "756",
+          "tier": 2
+        },
+        {
+          "ccn3": "764",
+          "tier": 5
+        },
+        {
+          "ccn3": "784",
+          "tier": 4
+        },
+        {
+          "ccn3": "826",
+          "tier": 1
+        },
+        {
+          "ccn3": "840",
+          "tier": 1
+        }
+      ]
+    }
+  },
+  "e2_c10_one_star_flag": {
+    "en": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Estimate subjective geographic familiarity for a general global English-speaking trivia player. For this clue, tier 1 means the most obvious/common answer a player thinks of first; tier 5 means the most obscure or farflung. Use and distribute candidates across the full 1-to-5 scale. Return exactly one rating for every provided ccn3, with no other countries.\nClue: Which UN member states have exactly one star on their national flag?\n\nCountries to rate (JSON):\n[{\"name\":\"Algeria\",\"ccn3\":\"012\"},{\"name\":\"Angola\",\"ccn3\":\"024\"},{\"name\":\"Azerbaijan\",\"ccn3\":\"031\"},{\"name\":\"Myanmar\",\"ccn3\":\"104\"},{\"name\":\"Cameroon\",\"ccn3\":\"120\"},{\"name\":\"Central African Republic\",\"ccn3\":\"140\"},{\"name\":\"Chile\",\"ccn3\":\"152\"},{\"name\":\"DR Congo\",\"ccn3\":\"180\"},{\"name\":\"Cuba\",\"ccn3\":\"192\"},{\"name\":\"Ethiopia\",\"ccn3\":\"231\"},{\"name\":\"Djibouti\",\"ccn3\":\"262\"},{\"name\":\"Ghana\",\"ccn3\":\"288\"},{\"name\":\"Israel\",\"ccn3\":\"376\"},{\"name\":\"Jordan\",\"ccn3\":\"400\"},{\"name\":\"North Korea\",\"ccn3\":\"408\"},{\"name\":\"Liberia\",\"ccn3\":\"430\"},{\"name\":\"Libya\",\"ccn3\":\"434\"},{\"name\":\"Malaysia\",\"ccn3\":\"458\"},{\"name\":\"Mauritania\",\"ccn3\":\"478\"},{\"name\":\"Morocco\",\"ccn3\":\"504\"},{\"name\":\"Mozambique\",\"ccn3\":\"508\"},{\"name\":\"Pakistan\",\"ccn3\":\"586\"},{\"name\":\"Guinea-Bissau\",\"ccn3\":\"624\"},{\"name\":\"Timor-Leste\",\"ccn3\":\"626\"},{\"name\":\"Senegal\",\"ccn3\":\"686\"},{\"name\":\"Vietnam\",\"ccn3\":\"704\"},{\"name\":\"Somalia\",\"ccn3\":\"706\"},{\"name\":\"Zimbabwe\",\"ccn3\":\"716\"},{\"name\":\"South Sudan\",\"ccn3\":\"728\"},{\"name\":\"Suriname\",\"ccn3\":\"740\"},{\"name\":\"Togo\",\"ccn3\":\"768\"},{\"name\":\"Tunisia\",\"ccn3\":\"788\"},{\"name\":\"Turkey\",\"ccn3\":\"792\"},{\"name\":\"Burkina Faso\",\"ccn3\":\"854\"}]",
+      "prompt_token_count": 512,
+      "ratings": [
+        {
+          "ccn3": "012",
+          "tier": 2
+        },
+        {
+          "ccn3": "024",
+          "tier": 4
+        },
+        {
+          "ccn3": "031",
+          "tier": 4
+        },
+        {
+          "ccn3": "104",
+          "tier": 2
+        },
+        {
+          "ccn3": "120",
+          "tier": 3
+        },
+        {
+          "ccn3": "140",
+          "tier": 5
+        },
+        {
+          "ccn3": "152",
+          "tier": 1
+        },
+        {
+          "ccn3": "180",
+          "tier": 3
+        },
+        {
+          "ccn3": "192",
+          "tier": 1
+        },
+        {
+          "ccn3": "231",
+          "tier": 2
+        },
+        {
+          "ccn3": "262",
+          "tier": 5
+        },
+        {
+          "ccn3": "288",
+          "tier": 2
+        },
+        {
+          "ccn3": "376",
+          "tier": 1
+        },
+        {
+          "ccn3": "400",
+          "tier": 3
+        },
+        {
+          "ccn3": "408",
+          "tier": 1
+        },
+        {
+          "ccn3": "430",
+          "tier": 2
+        },
+        {
+          "ccn3": "434",
+          "tier": 3
+        },
+        {
+          "ccn3": "458",
+          "tier": 2
+        },
+        {
+          "ccn3": "478",
+          "tier": 4
+        },
+        {
+          "ccn3": "504",
+          "tier": 2
+        },
+        {
+          "ccn3": "508",
+          "tier": 4
+        },
+        {
+          "ccn3": "586",
+          "tier": 1
+        },
+        {
+          "ccn3": "624",
+          "tier": 5
+        },
+        {
+          "ccn3": "626",
+          "tier": 5
+        },
+        {
+          "ccn3": "686",
+          "tier": 3
+        },
+        {
+          "ccn3": "704",
+          "tier": 1
+        },
+        {
+          "ccn3": "706",
+          "tier": 2
+        },
+        {
+          "ccn3": "716",
+          "tier": 3
+        },
+        {
+          "ccn3": "728",
+          "tier": 4
+        },
+        {
+          "ccn3": "740",
+          "tier": 5
+        },
+        {
+          "ccn3": "768",
+          "tier": 4
+        },
+        {
+          "ccn3": "788",
+          "tier": 3
+        },
+        {
+          "ccn3": "792",
+          "tier": 1
+        },
+        {
+          "ccn3": "854",
+          "tier": 4
+        }
+      ]
+    },
+    "sk": {
+      "model": "gemini-3.8-flash",
+      "prompt": "Odhadni subjektívnu geografickú známosť pre typického slovenského alebo českého hráča vedomostnej hry. Pri tejto hádanke znamená úroveň 1 najznámejšiu a najzrejmejšiu odpoveď, ktorá hráčovi napadne ako prvá; úroveň 5 znamená najneznámejšiu alebo najvzdialenejšiu odpoveď. Použi a rozlož krajiny na celej škále od 1 do 5. Vráť presne jedno hodnotenie pre každé zadané ccn3 a nepridávaj iné krajiny.\nHádanka: Ktoré členské štáty OSN majú na štátnej vlajke presne jednu hviezdu?\n\nCountries to rate (JSON):\n[{\"name\":\"Alžírsko\",\"ccn3\":\"012\"},{\"name\":\"Angola\",\"ccn3\":\"024\"},{\"name\":\"Azerbajdžan\",\"ccn3\":\"031\"},{\"name\":\"Mjanmarsko\",\"ccn3\":\"104\"},{\"name\":\"Kamerun\",\"ccn3\":\"120\"},{\"name\":\"Stredoafrická republika\",\"ccn3\":\"140\"},{\"name\":\"Čile\",\"ccn3\":\"152\"},{\"name\":\"Konžská demokratická republika\",\"ccn3\":\"180\"},{\"name\":\"Kuba\",\"ccn3\":\"192\"},{\"name\":\"Etiópia\",\"ccn3\":\"231\"},{\"name\":\"ǅibutsko\",\"ccn3\":\"262\"},{\"name\":\"Ghana\",\"ccn3\":\"288\"},{\"name\":\"Izrael\",\"ccn3\":\"376\"},{\"name\":\"Jordánsko\",\"ccn3\":\"400\"},{\"name\":\"Severná Kórea\",\"ccn3\":\"408\"},{\"name\":\"Libéria\",\"ccn3\":\"430\"},{\"name\":\"Líbya\",\"ccn3\":\"434\"},{\"name\":\"Malajzia\",\"ccn3\":\"458\"},{\"name\":\"Mauritánia\",\"ccn3\":\"478\"},{\"name\":\"Maroko\",\"ccn3\":\"504\"},{\"name\":\"Mozambik\",\"ccn3\":\"508\"},{\"name\":\"Pakistan\",\"ccn3\":\"586\"},{\"name\":\"Guinea-Bissau\",\"ccn3\":\"624\"},{\"name\":\"Východný Timor\",\"ccn3\":\"626\"},{\"name\":\"Senegal\",\"ccn3\":\"686\"},{\"name\":\"Vietnam\",\"ccn3\":\"704\"},{\"name\":\"Somálsko\",\"ccn3\":\"706\"},{\"name\":\"Zimbabwe\",\"ccn3\":\"716\"},{\"name\":\"Južný Sudán\",\"ccn3\":\"728\"},{\"name\":\"Surinam\",\"ccn3\":\"740\"},{\"name\":\"Togo\",\"ccn3\":\"768\"},{\"name\":\"Tunisko\",\"ccn3\":\"788\"},{\"name\":\"Turecko\",\"ccn3\":\"792\"},{\"name\":\"Burkina Faso\",\"ccn3\":\"854\"}]",
+      "prompt_token_count": 623,
+      "ratings": [
+        {
+          "ccn3": "012",
+          "tier": 2
+        },
+        {
+          "ccn3": "024",
+          "tier": 4
+        },
+        {
+          "ccn3": "031",
+          "tier": 3
+        },
+        {
+          "ccn3": "104",
+          "tier": 3
+        },
+        {
+          "ccn3": "120",
+          "tier": 3
+        },
+        {
+          "ccn3": "140",
+          "tier": 5
+        },
+        {
+          "ccn3": "152",
+          "tier": 2
+        },
+        {
+          "ccn3": "180",
+          "tier": 4
+        },
+        {
+          "ccn3": "192",
+          "tier": 1
+        },
+        {
+          "ccn3": "231",
+          "tier": 3
+        },
+        {
+          "ccn3": "262",
+          "tier": 5
+        },
+        {
+          "ccn3": "288",
+          "tier": 2
+        },
+        {
+          "ccn3": "376",
+          "tier": 1
+        },
+        {
+          "ccn3": "400",
+          "tier": 3
+        },
+        {
+          "ccn3": "408",
+          "tier": 1
+        },
+        {
+          "ccn3": "430",
+          "tier": 3
+        },
+        {
+          "ccn3": "434",
+          "tier": 3
+        },
+        {
+          "ccn3": "458",
+          "tier": 3
+        },
+        {
+          "ccn3": "478",
+          "tier": 4
+        },
+        {
+          "ccn3": "504",
+          "tier": 2
+        },
+        {
+          "ccn3": "508",
+          "tier": 4
+        },
+        {
+          "ccn3": "586",
+          "tier": 2
+        },
+        {
+          "ccn3": "624",
+          "tier": 5
+        },
+        {
+          "ccn3": "626",
+          "tier": 5
+        },
+        {
+          "ccn3": "686",
+          "tier": 4
+        },
+        {
+          "ccn3": "704",
+          "tier": 1
+        },
+        {
+          "ccn3": "706",
+          "tier": 3
+        },
+        {
+          "ccn3": "716",
+          "tier": 4
+        },
+        {
+          "ccn3": "728",
+          "tier": 5
+        },
+        {
+          "ccn3": "740",
+          "tier": 5
+        },
+        {
+          "ccn3": "768",
+          "tier": 4
+        },
+        {
+          "ccn3": "788",
+          "tier": 2
+        },
+        {
+          "ccn3": "792",
+          "tier": 1
+        },
+        {
+          "ccn3": "854",
+          "tier": 4
+        }
+      ]
+    }
   }
 }

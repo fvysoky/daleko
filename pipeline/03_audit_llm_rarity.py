@@ -25,7 +25,7 @@ PUBLIC_DIR = ROOT / "web" / "public"
 MODEL = "gemini-3.8-flash"
 CALL_INTERVAL_SECONDS = 7
 INITIAL_RETRY_DELAY_SECONDS = 10
-MAX_REQUEST_ATTEMPTS = 5
+MAX_REQUEST_ATTEMPTS = 2
 
 SLOVAK_NAME_PATCHES = {
     "300": "Grécko",
@@ -131,7 +131,9 @@ def build_prompt(clue: Dict[str, Any], countries: List[Dict[str, Any]], language
 
 
 def _is_retryable_error(error: Exception) -> bool:
-    if isinstance(error, errors.ServerError):
+    if isinstance(error, (errors.ServerError, TimeoutError)):
+        return True
+    if "timeout" in type(error).__name__.lower():
         return True
     candidates = [
         getattr(error, "code", None),
@@ -150,7 +152,7 @@ def _is_retryable_error(error: Exception) -> bool:
             status_code = int(candidate)
         except (TypeError, ValueError):
             continue
-        if status_code == 429 or 500 <= status_code <= 599:
+        if 500 <= status_code <= 599:
             return True
     return False
 
@@ -161,6 +163,13 @@ def request_ratings(
     sleep_fn: Callable[[float], None] = time.sleep,
 ) -> Tuple[RatingsResponse, int]:
     for attempt in range(1, MAX_REQUEST_ATTEMPTS + 1):
+        print(
+            "  -> calling {} (attempt {}/{})...".format(
+                MODEL, attempt, MAX_REQUEST_ATTEMPTS
+            ),
+            flush=True,
+        )
+        started = time.monotonic()
         try:
             response = client.models.generate_content(
                 model=MODEL,
@@ -171,9 +180,18 @@ def request_ratings(
                 ),
             )
         except Exception as error:
+            elapsed = time.monotonic() - started
+            print(
+                "  !! {} after {:.1f}s: {}".format(
+                    type(error).__name__, elapsed, error
+                ),
+                flush=True,
+            )
             if not _is_retryable_error(error) or attempt == MAX_REQUEST_ATTEMPTS:
                 raise
-            sleep_fn(INITIAL_RETRY_DELAY_SECONDS * (2 ** (attempt - 1)))
+            delay = INITIAL_RETRY_DELAY_SECONDS * (2 ** (attempt - 1))
+            print("  .. retrying in {}s".format(delay), flush=True)
+            sleep_fn(delay)
             continue
 
         parsed = getattr(response, "parsed", None)
@@ -600,7 +618,7 @@ def main() -> None:
 
     api_key = read_gemini_api_key(ROOT / ".env")
     os.environ["GEMINI_API_KEY"] = api_key
-    client = genai.Client()
+    client = genai.Client(http_options=types.HttpOptions(timeout=300_000))
     run_pipeline(client)
 
 

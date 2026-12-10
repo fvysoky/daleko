@@ -46,6 +46,36 @@ def test_clue_three_border_counts():
     assert "703" not in valid
 
 
+def test_clue_six_uw_exchange_partners():
+    clues, _ = _load_outputs()
+    clue = _clue_by_number(clues, 6)
+    valid = set(clue["valid_ccn3"])
+    assert clue["id"] == "e2_c06_uw_exchange"
+    assert {"203", "705", "392", "826"} <= valid
+    assert "703" not in valid
+    assert "840" not in valid
+
+
+def test_clue_eight_hyperscale_cloud_regions():
+    clues, _ = _load_outputs()
+    clue = _clue_by_number(clues, 8)
+    valid = set(clue["valid_ccn3"])
+    assert clue["id"] == "e2_c08_hyperscale_cloud"
+    assert {"840", "276", "616", "040", "710"} <= valid
+    assert "703" not in valid
+    assert "203" not in valid
+
+
+def test_clue_ten_one_star_flags():
+    clues, _ = _load_outputs()
+    clue = _clue_by_number(clues, 10)
+    valid = set(clue["valid_ccn3"])
+    assert clue["id"] == "e2_c10_one_star_flag"
+    assert {"704", "152", "504", "792"} <= valid
+    assert "840" not in valid
+    assert "392" not in valid
+
+
 def test_all_clues_have_balanced_answer_counts():
     clues, _ = _load_outputs()
     assert len(clues) == 10
